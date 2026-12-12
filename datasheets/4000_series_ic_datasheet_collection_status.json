@@ -1,7 +1,9 @@
 [
   {
     "PartNumber": "40x00",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4000BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x01",
@@ -17,7 +19,9 @@
   },
   {
     "PartNumber": "40x06",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4006BE": "TI(TexasInstruments)"
+    }
   },
   {
     "PartNumber": "40x07",
@@ -171,7 +175,9 @@
   },
   {
     "PartNumber": "40x32",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4032BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x33",
@@ -193,11 +199,15 @@
   },
   {
     "PartNumber": "40x37",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4037AE": "RCA"
+    }
   },
   {
     "PartNumber": "40x38",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4038BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x40",
@@ -303,7 +313,9 @@
   },
   {
     "PartNumber": "40x57",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4057AD": "RCA"
+    }
   },
   {
     "PartNumber": "40x59",
@@ -319,11 +331,15 @@
   },
   {
     "PartNumber": "40x61",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4061AD": "RCA"
+    }
   },
   {
     "PartNumber": "40x62",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4062AT": "RCA"
+    }
   },
   {
     "PartNumber": "40x63",
@@ -447,11 +463,15 @@
   },
   {
     "PartNumber": "40x95",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4095BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x96",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD4096BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x97",
@@ -473,7 +493,9 @@
   },
   {
     "PartNumber": "45x00",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "MC14500BCP": "Motorola"
+    }
   },
   {
     "PartNumber": "45x02",
@@ -573,7 +595,9 @@
   },
   {
     "PartNumber": "45x31",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "MC14531BCP": "Motorola"
+    }
   },
   {
     "PartNumber": "45x32",
@@ -607,11 +631,15 @@
   },
   {
     "PartNumber": "45x53",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "MC14553BCP": "Motorola"
+    }
   },
   {
     "PartNumber": "45x54",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "MC14554BCP": "Motorola"
+    }
   },
   {
     "PartNumber": "45x55",
@@ -633,7 +661,9 @@
   },
   {
     "PartNumber": "45x80",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "MC14580BCP": "Motorola"
+    }
   },
   {
     "PartNumber": "45x84",
@@ -655,11 +685,15 @@
   },
   {
     "PartNumber": "40x100",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40100BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x101",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40101BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x102",
@@ -675,7 +709,9 @@
   },
   {
     "PartNumber": "40x104",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40104BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x105",
@@ -697,7 +733,9 @@
   },
   {
     "PartNumber": "40x108",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40108BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x109",
@@ -737,11 +775,15 @@
   },
   {
     "PartNumber": "40x162",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40162BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x163",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40163BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x174",
@@ -757,11 +799,15 @@
   },
   {
     "PartNumber": "40x181",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40181BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x182",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40182BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x192",
@@ -783,7 +829,9 @@
   },
   {
     "PartNumber": "40x208",
-    "GottenItems_MakerOfDataSheet": {}
+    "GottenItems_MakerOfDataSheet": {
+      "CD40208BE": "RCA"
+    }
   },
   {
     "PartNumber": "40x257",

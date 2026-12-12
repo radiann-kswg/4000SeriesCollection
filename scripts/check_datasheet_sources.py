@@ -1,6 +1,7 @@
 """登録済み資料を取得してSHA-256を照合する。PDFはGit管理外に保存する。"""
 import argparse
 import hashlib
+from urllib.parse import urldefrag
 from urllib.request import urlopen
 
 from sync_collection import ROOT, load
@@ -50,9 +51,10 @@ def main():
         parser.error("--page は --part と --download または --cached を併用")
     _, sources = load()
     if args.part and args.part not in sources:
-        parser.error("この型番に個別資料の登録はありません")
+        parser.error("この型番に資料の登録はありません")
     errors = 0
     count = 0
+    checked = {}
     for pn, refs in sources.items():
         if args.part and pn != args.part:
             continue
@@ -60,7 +62,11 @@ def main():
             count += 1
             if args.download or args.cached:
                 try:
-                    path = get_pdf(s, args.download)
+                    # 同じデータブックの別ページは、全冊を一度だけ取得・検査する。
+                    key = (urldefrag(s["Url"]).url, s["Sha256"])
+                    if key not in checked:
+                        checked[key] = get_pdf(s, args.download)
+                    path = checked[key]
                     print(pn, s["ExactPartNumber"], path.relative_to(ROOT))
                     if args.page is not None:
                         render(path, args.page)

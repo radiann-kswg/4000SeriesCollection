@@ -23,10 +23,10 @@
 > |---|---|
 > | 収録している汎用型番 | 140 |
 > | レア度を記入した型番 | 140 |
-> | 個別 PDF の出典を登録した型番 | 116 |
+> | 個別資料またはデータブックを登録した型番 | 140 |
 > | 機能・分類・回路数・ピン数を一次資料で照合した型番 | 116 |
 >
-> 照合の記録は[ゲート類 28 件](work-in-progress/2026-12-12_gates_verification.md)と[残り 88 件](work-in-progress/2026-12-12_remaining_verification.md)です。出典の無い 24 型番は[未照合の一覧](overview/categories/_unverified.json)にあります。未照合の参考分類、回路数、ピン数は[英語版 Wikipedia の一覧](https://en.wikipedia.org/wiki/List_of_4000-series_integrated_circuits)が出発点です。配線や電気特性は別途確認が必要です。
+> 照合の記録は[ゲート類 28 件](work-in-progress/2026-12-12_gates_verification.md)と[残り 88 件](work-in-progress/2026-12-12_remaining_verification.md)です。[出典を追加した 24 型番](work-in-progress/2026-12-12_missing_sources.md)は[未照合の一覧](overview/categories/_unverified.json)にあります。未照合の参考分類、回路数、ピン数は[英語版 Wikipedia の一覧](https://en.wikipedia.org/wiki/List_of_4000-series_integrated_circuits)が出発点です。配線や電気特性は別途確認が必要です。
 
 ## まず試す
 

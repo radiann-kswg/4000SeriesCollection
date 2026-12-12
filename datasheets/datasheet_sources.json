@@ -1,5 +1,20 @@
 [
   {
+    "PartNumber": "40x00",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4000BE",
+        "Package": "PDIP-14",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=51",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 985",
+        "Revision": "1980-09（印刷 50 頁、PDF 51 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x01",
     "Sources": [
       {
@@ -26,6 +41,21 @@
         "Revision": "2003-08",
         "AccessedOn": "2026-12-12",
         "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x06",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4006BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.electrokit.com/upload/product/40360/40360016/cd4006b.pdf",
+        "DocumentId": "SCHS017",
+        "Revision": "改訂記号なし（PDF 1 頁、付録 2005-09-26、PDF 5 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "674b42d89f421e8c5ee6a5e79f68741c416ff380cf4903b9268dd2c9370344d8"
       }
     ]
   },
@@ -405,6 +435,21 @@
     ]
   },
   {
+    "PartNumber": "40x32",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4032BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=147",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1081",
+        "Revision": "1980-09（印刷 146 頁、PDF 147 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x33",
     "Sources": [
       {
@@ -446,6 +491,36 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "6d36203df9840ba764b9e50ee141f4248b74ac53f5b3a8589edeea67f1c414ad"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x37",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4037AE",
+        "Package": "PDIP-14",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=521",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 576",
+        "Revision": "1980-09（印刷 520 頁、PDF 521 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x38",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4038BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=147",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1081",
+        "Revision": "1980-09（印刷 146 頁、PDF 147 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },
@@ -705,6 +780,21 @@
     ]
   },
   {
+    "PartNumber": "40x57",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4057AD",
+        "Package": "CDIP-28",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=558",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 635",
+        "Revision": "1980-09（印刷 557 頁、PDF 558 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x59",
     "Sources": [
       {
@@ -731,6 +821,36 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "c4170b17f1e1316a43bd4ebf2789aaea5217f25b12e80acfe8827a3216598b01"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x61",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4061AD",
+        "Package": "CDIP-16",
+        "Url": "https://www.cryptomuseum.com/burst/speicher/files/CD4061A_datasheet.pdf",
+        "DocumentId": "CD4061A",
+        "Revision": "抜粋に改訂記号なし（印刷 383 頁、PDF 1 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "8909dbb2f4db4136623a96b4ce8dc6f33b45a7edfa77a83966032e71c39622d4"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x62",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4062AT",
+        "Package": "TO-5-12",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=577",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 816",
+        "Revision": "1980-09（印刷 576 頁、PDF 577 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },
@@ -1035,6 +1155,36 @@
     ]
   },
   {
+    "PartNumber": "40x95",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4095BE",
+        "Package": "PDIP-14",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=275",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 879",
+        "Revision": "1980-09（印刷 274 頁、PDF 275 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x96",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD4096BE",
+        "Package": "PDIP-14",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=275",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 879",
+        "Revision": "1980-09（印刷 274 頁、PDF 275 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x97",
     "Sources": [
       {
@@ -1076,6 +1226,21 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "31b860075515c0b85d52125ca4f3b213c0e65a0051af3596311e6f531bff8136"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x00",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC14500BCP",
+        "Package": "PDIP-16",
+        "Url": "https://files.tholin.dev/Public/Datasheets/CPUs/MC14500B.pdf",
+        "DocumentId": "MC14500B",
+        "Revision": "Rev. 3, 1994-01（PDF 1 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "63079f7a96f01337c0beba620b56af7b8132afafce963e08d9a7e5f5e260b111"
       }
     ]
   },
@@ -1320,6 +1485,21 @@
     ]
   },
   {
+    "PartNumber": "45x31",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC14531BCP",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=517",
+        "DocumentId": "CMOS Integrated Circuits DL-105",
+        "Revision": "1978（印刷 7-468、PDF 517 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+      }
+    ]
+  },
+  {
     "PartNumber": "45x32",
     "Sources": [
       {
@@ -1395,6 +1575,36 @@
     ]
   },
   {
+    "PartNumber": "45x53",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC14553BCP",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=600",
+        "DocumentId": "CMOS Integrated Circuits DL-105",
+        "Revision": "1978（印刷 7-551、PDF 600 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x54",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC14554BCP",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=606",
+        "DocumentId": "CMOS Integrated Circuits DL-105",
+        "Revision": "1978（印刷 7-557、PDF 606 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+      }
+    ]
+  },
+  {
     "PartNumber": "45x55",
     "Sources": [
       {
@@ -1436,6 +1646,21 @@
         "Revision": "Rev. 11",
         "AccessedOn": "2026-12-12",
         "Sha256": "bb98720292aa4c033a63183182a8cd0562366dedf244cf269bffb2ca4ec3c594"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x80",
+    "Sources": [
+      {
+        "Manufacturer": "Motorola",
+        "ExactPartNumber": "MC14580BCP",
+        "Package": "PDIP-24",
+        "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=664",
+        "DocumentId": "CMOS Integrated Circuits DL-105",
+        "Revision": "1978（印刷 7-615、PDF 664 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
       }
     ]
   },
@@ -1485,6 +1710,36 @@
     ]
   },
   {
+    "PartNumber": "40x100",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40100BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=358",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 980",
+        "Revision": "1980-09（印刷 357 頁、PDF 358 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x101",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40101BE",
+        "Package": "PDIP-14",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=363",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1000",
+        "Revision": "1980-09（印刷 362 頁、PDF 363 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x102",
     "Sources": [
       {
@@ -1511,6 +1766,21 @@
         "Revision": "2003-07",
         "AccessedOn": "2026-12-12",
         "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x104",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40104BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=373",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1220",
+        "Revision": "1980-09（印刷 372 頁、PDF 373 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },
@@ -1556,6 +1826,21 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "a1fcce8f3aec6ac51977ebdaf9e48de0f8a0496d69638012548e15fb0559df90"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x108",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40108BE",
+        "Package": "PDIP-24",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=392",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1011",
+        "Revision": "1980-09（印刷 391 頁、PDF 392 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },
@@ -1650,6 +1935,36 @@
     ]
   },
   {
+    "PartNumber": "40x162",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40162BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=409",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1047",
+        "Revision": "1980-09（印刷 408 頁、PDF 409 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x163",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40163BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=409",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1047",
+        "Revision": "1980-09（印刷 408 頁、PDF 409 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x174",
     "Sources": [
       {
@@ -1676,6 +1991,36 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "f0854652fb727905de3451c688257688f19f6fcb8d6cec80172e144416b0f6f0"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x181",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40181BE",
+        "Package": "PDIP-24",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=420",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 989",
+        "Revision": "1980-09（印刷 419 頁、PDF 420 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x182",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40182BE",
+        "Package": "PDIP-16",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=425",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1008",
+        "Revision": "1980-09（印刷 424 頁、PDF 425 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },
@@ -1721,6 +2066,21 @@
         "Revision": "2003-07",
         "AccessedOn": "2026-12-12",
         "Sha256": "370852a62ea1edb7e8a872dea87d2cb57f0b70d3902a38c11ad1ec806bd1d8b7"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x208",
+    "Sources": [
+      {
+        "Manufacturer": "RCA",
+        "ExactPartNumber": "CD40208BE",
+        "Package": "PDIP-24",
+        "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=434",
+        "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1007",
+        "Revision": "1980-09（印刷 433 頁、PDF 434 頁）",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
       }
     ]
   },

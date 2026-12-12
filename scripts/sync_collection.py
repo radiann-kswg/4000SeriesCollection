@@ -117,7 +117,7 @@ def outputs(items, sources):
         yield Path(f"overview/categories/{category}.json"), formatted(group)
         title = "機能未照合" if category == PENDING else category
         usage += [f"## [{title}](../overview/categories/{category}.json)（{len(group)}件）", "",
-                  "| 型番 | 機能または参考分類 | レア度 | 個別資料数 |", "|---|---|---|---:|"]
+                  "| 型番 | 機能または参考分類 | レア度 | 出典数 |", "|---|---|---|---:|"]
         for item in group:
             pn = item["PartNumber"]
             label = item["Description_JP"] if item["Verified"] else item["WikipediaCategory"] or "—"
