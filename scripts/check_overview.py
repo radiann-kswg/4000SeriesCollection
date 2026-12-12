@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""マスター（overview/4000_series_ic_overview.json）の形を検査する。
+
+- PartNumber は `40x02`・`45x11`・`40x103` の形で、重複が無く、番号の昇順に並んでいる
+- Rarity は空か、決められた 9 区分のどれか
+- Verified が true の要素は Category・Description・Description_JP・Rarity が埋まっている
+- --crossref に 7400SeriesCollection のマスターを渡すと、互換番号が両側で一致するかを確かめる
+
+使い方（リポジトリのルートで）:
+    python3 scripts/check_overview.py
+    python3 scripts/check_overview.py --crossref ../7400SeriesCollection/overview/7400_series_ic_overview.json
+"""
+import argparse
+import json
+import os
+import re
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OVERVIEW = os.path.join(BASE_DIR, "overview", "4000_series_ic_overview.json")
+RARITIES = {
+    "Commons", "Normal", "Normal+", "Rare", "SuperRare",
+    "Abolition(R+)", "Maniac(SR+)", "ManiacRare(SSR)", "VeryNerd(UR)",
+}
+PART_RE = re.compile(r"^4\dx\d{2,3}$")
+
+
+def number_of(part):
+    """`40x103` → 40103"""
+    return int(part.replace("x", ""))
+
+
+def check(items):
+    errors = []
+    seen = set()
+    previous = -1
+    for item in items:
+        part = item.get("PartNumber", "")
+        if not PART_RE.match(part):
+            errors.append(f"{part!r}: PartNumber の形が違う")
+            continue
+        if part in seen:
+            errors.append(f"{part}: 重複")
+        seen.add(part)
+        if number_of(part) <= previous:
+            errors.append(f"{part}: 番号の昇順になっていない")
+        previous = number_of(part)
+        rarity = item.get("Rarity", "")
+        if rarity and rarity not in RARITIES:
+            errors.append(f"{part}: Rarity {rarity!r} は区分に無い")
+        if item.get("Verified"):
+            for key in ("Category", "Description", "Description_JP", "Rarity"):
+                if not item.get(key):
+                    errors.append(f"{part}: Verified なのに {key} が空")
+    return errors
+
+
+def crossref(items, path):
+    """7400 側の `40x..` と 4000 側の `74x..` が対になっているかを確かめる。"""
+    with open(path, encoding="utf-8") as f:
+        seven = json.load(f)
+    from_7400 = set()
+    for item in seven:
+        for other in item.get("CompatiblePartNumbers") or []:
+            if PART_RE.match(other):
+                from_7400.add((other, item["PartNumber"]))
+    from_4000 = set()
+    for item in items:
+        for other in item.get("CompatiblePartNumbers") or []:
+            if other.startswith("74x"):
+                from_4000.add((item["PartNumber"], other))
+    errors = []
+    for pair in sorted(from_7400 - from_4000):
+        errors.append(f"7400 側だけにある対応: {pair[1]} → {pair[0]}")
+    for pair in sorted(from_4000 - from_7400):
+        errors.append(f"4000 側だけにある対応: {pair[0]} → {pair[1]}")
+    return errors, len(from_7400 & from_4000)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--crossref", help="7400SeriesCollection のマスター JSON のパス")
+    args = parser.parse_args()
+    with open(OVERVIEW, encoding="utf-8") as f:
+        items = json.load(f)
+    errors = check(items)
+    verified = sum(1 for item in items if item.get("Verified"))
+    print(f"{len(items)} 件（照合済み {verified} 件）")
+    if args.crossref:
+        cross_errors, matched = crossref(items, args.crossref)
+        print(f"7400 側との対応: 一致 {matched} 組")
+        errors += cross_errors
+    for error in errors:
+        print("NG:", error)
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
