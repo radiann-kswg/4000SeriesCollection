@@ -22,6 +22,26 @@ class CollectionTest(unittest.TestCase):
         self.assertTrue(check(self.items[:2][::-1]))
         self.assertTrue(check(self.items[:1] * 2))
 
+    def test_numeric_part_numbers(self):
+        parts = [{"PartNumber": pn} for pn in ("4002", "4511", "4724", "40103", "40257")]
+        self.assertEqual(check(parts), [])
+        self.assertTrue(check([parts[3], parts[1]]))
+        for pn in ("40x02", "45x11", "40x103", "74x4002", "400", "400000", "4０02", 4002):
+            with self.subTest(pn=pn):
+                self.assertTrue(check([{"PartNumber": pn}]))
+
+    def test_numeric_crossref(self):
+        items = [{"PartNumber": "40103", "CompatiblePartNumbers": ["74x40103"]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "seven.json"
+            for refs, valid in [(["40103"], True), (["40103", "40x103"], False),
+                                (["40102"], False), ([40103], False)]:
+                path.write_text(json.dumps([{"PartNumber": "74x40103",
+                                             "CompatiblePartNumbers": refs}]), encoding="utf-8")
+                errors, count = crossref(items, path)
+                self.assertEqual(not errors, valid, refs)
+                self.assertEqual(count, int("40103" in refs))
+
     def test_crossref(self):
         sibling = ROOT.parent / "7400SeriesCollection/overview/7400_series_ic_overview.json"
         if not sibling.exists():
@@ -56,7 +76,7 @@ class CollectionTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(self.items, [record, record])
         with self.assertRaises(ValueError):
-            validate(self.items, [dict(record, PartNumber="40x999")])
+            validate(self.items, [dict(record, PartNumber="49999")])
         with self.assertRaises(ValueError):
             validate(self.items, [dict(record, Sources=[dict(record["Sources"][0], Sha256="")])])
 

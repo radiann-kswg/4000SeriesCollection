@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "45x31",
+    "PartNumber": "4531",
     "Category": "11_error_detection_correction",
     "Description": "12-bit parity tree",
     "Description_JP": "12ビットパリティツリー",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x101",
+    "PartNumber": "40101",
     "Category": "11_error_detection_correction",
     "Description": "9-bit parity generator/checker",
     "Description_JP": "9ビットパリティジェネレータ/チェッカ",

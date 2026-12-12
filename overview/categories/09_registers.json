@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x06",
+    "PartNumber": "4006",
     "Category": "09_registers",
     "Description": "18-stage static shift register (four sections of 4 and 5 stages)",
     "Description_JP": "18段スタティックシフトレジスタ（4段・5段の4区画）",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x14",
+    "PartNumber": "4014",
     "Category": "09_registers",
     "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力）",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x15",
+    "PartNumber": "4015",
     "Category": "09_registers",
     "Description": "Dual 4-stage static shift register, serial input, parallel output",
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
@@ -37,7 +37,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。A系とB系のクロックは9・1番で、HCの1CP・2CPに対応する。推奨電源はCD4015BEが3～18 V、CD74HC4015Eが2～6 V。"
   },
   {
-    "PartNumber": "40x21",
+    "PartNumber": "4021",
     "Category": "09_registers",
     "Description": "8-stage static shift register, asynchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力）",
@@ -48,7 +48,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x31",
+    "PartNumber": "4031",
     "Category": "09_registers",
     "Description": "64-stage static shift register",
     "Description_JP": "64段スタティックシフトレジスタ",
@@ -59,7 +59,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x34",
+    "PartNumber": "4034",
     "Category": "09_registers",
     "Description": "8-stage bidirectional parallel/serial input/output bus register",
     "Description_JP": "8段双方向バスレジスタ（パラレル/シリアル入出力）",
@@ -70,7 +70,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x35",
+    "PartNumber": "4035",
     "Category": "09_registers",
     "Description": "4-stage parallel-in/parallel-out shift register with J-K serial inputs and true/complement outputs",
     "Description_JP": "4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力）",
@@ -81,7 +81,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x62",
+    "PartNumber": "4062",
     "Category": "09_registers",
     "Description": "200-stage dynamic shift register",
     "Description_JP": "200段ダイナミックシフトレジスタ",
@@ -92,7 +92,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x76",
+    "PartNumber": "4076",
     "Category": "09_registers",
     "Description": "4-bit D-type register with 3-state outputs",
     "Description_JP": "4ビットDレジスタ（3状態出力）",
@@ -103,7 +103,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x94",
+    "PartNumber": "4094",
     "Category": "09_registers",
     "Description": "8-stage shift-and-store bus register with 3-state outputs",
     "Description_JP": "8段シフト＆ストアバスレジスタ（3状態出力）",
@@ -118,7 +118,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。ストローブ1番、データ2番、クロック3番、出力許可15番。直列出力は9・10番。推奨電源はCD4094BEが3～18 V、CD74HC4094Eが2～6 V。"
   },
   {
-    "PartNumber": "45x17",
+    "PartNumber": "4517",
     "Category": "09_registers",
     "Description": "Dual 64-stage static shift register",
     "Description_JP": "2回路64段スタティックシフトレジスタ",
@@ -129,7 +129,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x100",
+    "PartNumber": "40100",
     "Category": "09_registers",
     "Description": "32-stage static left/right shift register",
     "Description_JP": "32段スタティック左右シフトレジスタ",
@@ -140,7 +140,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x104",
+    "PartNumber": "40104",
     "Category": "09_registers",
     "Description": "4-bit bidirectional universal shift register with 3-state outputs",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ（3状態出力）",
@@ -155,7 +155,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。出力制御1番、右・左シフト用直列入力は2・7番、クロック11番。推奨電源はCD40104BEが3～18 V、CD74HC40104Eが2～6 V。"
   },
   {
-    "PartNumber": "40x194",
+    "PartNumber": "40194",
     "Category": "09_registers",
     "Description": "4-bit bidirectional universal shift register",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",

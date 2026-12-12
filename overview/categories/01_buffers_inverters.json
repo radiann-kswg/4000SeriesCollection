@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x09",
+    "PartNumber": "4009",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x10",
+    "PartNumber": "4010",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x41",
+    "PartNumber": "4041",
     "Category": "01_buffers_inverters",
     "Description": "Quad true/complement buffer (unbuffered)",
     "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
@@ -33,7 +33,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x49",
+    "PartNumber": "4049",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
@@ -48,7 +48,7 @@
     "CompatibilityNotes": "両品とも正電源は1番、接地は8番。反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4049UBEが3～18 V、CD74HC4049Eが2～6 V。"
   },
   {
-    "PartNumber": "40x50",
+    "PartNumber": "4050",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
@@ -63,7 +63,7 @@
     "CompatibilityNotes": "両品とも正電源は1番、接地は8番。非反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4050BEが3～18 V、CD74HC4050Eが2～6 V。"
   },
   {
-    "PartNumber": "40x69",
+    "PartNumber": "4069",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter (unbuffered)",
     "Description_JP": "6回路インバータ（アンバッファ）",
@@ -74,7 +74,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x02",
+    "PartNumber": "4502",
     "Category": "01_buffers_inverters",
     "Description": "Strobed hex inverter/buffer with 3-state outputs",
     "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
@@ -85,7 +85,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x03",
+    "PartNumber": "4503",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
@@ -96,7 +96,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x04",
+    "PartNumber": "4504",
     "Category": "01_buffers_inverters",
     "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
     "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
@@ -107,7 +107,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x72",
+    "PartNumber": "4572",
     "Category": "01_buffers_inverters",
     "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
     "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
@@ -118,7 +118,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x84",
+    "PartNumber": "4584",
     "Category": "01_buffers_inverters",
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
@@ -129,7 +129,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x106",
+    "PartNumber": "40106",
     "Category": "01_buffers_inverters",
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
@@ -140,7 +140,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x109",
+    "PartNumber": "40109",
     "Category": "01_buffers_inverters",
     "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
     "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",

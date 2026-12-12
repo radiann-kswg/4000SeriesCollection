@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x17",
+    "PartNumber": "4017",
     "Category": "08_counters",
     "Description": "Decade (Johnson) counter with 10 decoded outputs",
     "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
@@ -15,7 +15,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番、0出力3番。推奨電源はCD4017BEが3～18 V、CD74HC4017Eが2～6 V。"
   },
   {
-    "PartNumber": "40x18",
+    "PartNumber": "4018",
     "Category": "08_counters",
     "Description": "Presettable divide-by-N counter (5-stage Johnson)",
     "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
@@ -26,7 +26,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x20",
+    "PartNumber": "4020",
     "Category": "08_counters",
     "Description": "14-stage binary ripple counter",
     "Description_JP": "14段2進リップルカウンタ",
@@ -41,7 +41,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は3番。推奨電源はCD4020BEが3～18 V、SN74HC4020Nが2～6 V。"
   },
   {
-    "PartNumber": "40x22",
+    "PartNumber": "4022",
     "Category": "08_counters",
     "Description": "Octal (Johnson) counter with 8 decoded outputs",
     "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
@@ -56,7 +56,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番。6・9番は未接続。推奨電源はCD4022BEが3～18 V、HD74HC4022Pが2～6 V。"
   },
   {
-    "PartNumber": "40x24",
+    "PartNumber": "4024",
     "Category": "08_counters",
     "Description": "7-stage binary ripple counter",
     "Description_JP": "7段2進リップルカウンタ",
@@ -71,7 +71,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。クロック1番、リセット2番、最終段出力3番。8・10・13番は未接続。推奨電源はCD4024BEが3～18 V、CD74HC4024Eが2～6 V。"
   },
   {
-    "PartNumber": "40x26",
+    "PartNumber": "4026",
     "Category": "08_counters",
     "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
@@ -82,7 +82,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x29",
+    "PartNumber": "4029",
     "Category": "08_counters",
     "Description": "Presettable up/down counter, binary or BCD-decade",
     "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
@@ -93,7 +93,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x33",
+    "PartNumber": "4033",
     "Category": "08_counters",
     "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
@@ -104,7 +104,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x40",
+    "PartNumber": "4040",
     "Category": "08_counters",
     "Description": "12-stage binary ripple counter",
     "Description_JP": "12段2進リップルカウンタ",
@@ -119,7 +119,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は1番。推奨電源はCD4040BEが3～18 V、SN74HC4040Nが2～6 V。"
   },
   {
-    "PartNumber": "40x45",
+    "PartNumber": "4045",
     "Category": "08_counters",
     "Description": "21-stage counter with crystal oscillator",
     "Description_JP": "水晶発振回路付き21段カウンタ",
@@ -130,7 +130,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x59",
+    "PartNumber": "4059",
     "Category": "08_counters",
     "Description": "Programmable divide-by-N counter",
     "Description_JP": "プログラマブルN分周カウンタ",
@@ -145,7 +145,7 @@
     "CompatibilityNotes": "両品とも正電源は24番、接地は12番。クロック1番、ラッチ制御2番、分周出力23番。4000側はA品。推奨電源はCD4059AMが3～12 V、CD74HC4059M96が2～6 V。"
   },
   {
-    "PartNumber": "40x60",
+    "PartNumber": "4060",
     "Category": "08_counters",
     "Description": "14-stage ripple-carry binary counter/divider with oscillator",
     "Description_JP": "発振回路付き14段2進リップルカウンタ",
@@ -160,7 +160,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。リセット12番、クロック入力11番、発振回路の出力は9・10番。外付け発振定数は再確認する。推奨電源はCD4060BEが3～18 V、SN74HC4060Nが2～6 V。"
   },
   {
-    "PartNumber": "45x10",
+    "PartNumber": "4510",
     "Category": "08_counters",
     "Description": "Presettable BCD up/down counter",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
@@ -171,7 +171,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x16",
+    "PartNumber": "4516",
     "Category": "08_counters",
     "Description": "Presettable binary up/down counter",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
@@ -182,7 +182,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x18",
+    "PartNumber": "4518",
     "Category": "08_counters",
     "Description": "Dual BCD up-counter",
     "Description_JP": "2回路BCDアップカウンタ",
@@ -193,7 +193,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x20",
+    "PartNumber": "4520",
     "Category": "08_counters",
     "Description": "Dual binary up-counter",
     "Description_JP": "2回路2進アップカウンタ",
@@ -204,7 +204,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x21",
+    "PartNumber": "4521",
     "Category": "08_counters",
     "Description": "24-stage frequency divider with oscillator",
     "Description_JP": "発振回路付き24段分周器",
@@ -215,7 +215,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x22",
+    "PartNumber": "4522",
     "Category": "08_counters",
     "Description": "Programmable BCD divide-by-N counter",
     "Description_JP": "プログラマブルBCD N分周カウンタ",
@@ -226,7 +226,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x53",
+    "PartNumber": "4553",
     "Category": "08_counters",
     "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
     "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
@@ -237,7 +237,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x102",
+    "PartNumber": "40102",
     "Category": "08_counters",
     "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
@@ -252,7 +252,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCDカウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40102BEが3～18 V、CD74HC40102Eが2～6 V。"
   },
   {
-    "PartNumber": "40x103",
+    "PartNumber": "40103",
     "Category": "08_counters",
     "Description": "8-stage presettable synchronous down counter, 8-bit binary",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
@@ -267,7 +267,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。2進カウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40103BEが3～18 V、CD74HC40103Eが2～6 V。"
   },
   {
-    "PartNumber": "40x110",
+    "PartNumber": "40110",
     "Category": "08_counters",
     "Description": "Decade up/down counter with latch and 7-segment display driver",
     "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
@@ -278,7 +278,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x160",
+    "PartNumber": "40160",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
@@ -289,7 +289,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x161",
+    "PartNumber": "40161",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
@@ -300,7 +300,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x162",
+    "PartNumber": "40162",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
@@ -311,7 +311,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x163",
+    "PartNumber": "40163",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
@@ -322,7 +322,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x192",
+    "PartNumber": "40192",
     "Category": "08_counters",
     "Description": "Presettable BCD up/down counter, dual clock with reset",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
@@ -333,7 +333,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x193",
+    "PartNumber": "40193",
     "Category": "08_counters",
     "Description": "Presettable binary up/down counter, dual clock with reset",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",

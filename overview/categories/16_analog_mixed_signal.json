@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x16",
+    "PartNumber": "4016",
     "Category": "16_analog_mixed_signal",
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
@@ -15,7 +15,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間のスイッチは13番で制御し、残る制御入力は5・6・12番。CD4016BEの推奨電源は3～18 V。CD74HC4016EはSCHS199Cの動作条件に2～10 V、絶対最大定格に上限7 Vとあり矛盾する。10 V動作を前提に置換せず、許容範囲をTIに確認する。"
   },
   {
-    "PartNumber": "40x46",
+    "PartNumber": "4046",
     "Category": "16_analog_mixed_signal",
     "Description": "Micropower phase-locked loop with VCO",
     "Description_JP": "低消費電力PLL（VCO内蔵）",
@@ -30,7 +30,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は位相比較パルス出力。15番は4000側のツェナー端子からHC側の第3位相比較器出力に変わる。ツェナー用配線を流用しない。CD4046BEのVCOはPLL動作で5～18 V、固定発振で3～18 V。CD74HC4046AEはVCO部3～6 V、デジタル部2～6 V。"
   },
   {
-    "PartNumber": "40x47",
+    "PartNumber": "4047",
     "Category": "16_analog_mixed_signal",
     "Description": "Low-power monostable/astable multivibrator",
     "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
@@ -41,7 +41,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x66",
+    "PartNumber": "4066",
     "Category": "16_analog_mixed_signal",
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
@@ -56,7 +56,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間の制御は13番。HCは2 V以下でオン抵抗の非線形性が大きく、TIはデジタル信号のみを推奨する。推奨電源はCD4066BEが3～18 V、SN74HC4066Nが1～6 V。"
   },
   {
-    "PartNumber": "40x98",
+    "PartNumber": "4098",
     "Category": "16_analog_mixed_signal",
     "Description": "Dual retriggerable monostable multivibrator with reset",
     "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
@@ -67,7 +67,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x38",
+    "PartNumber": "4538",
     "Category": "16_analog_mixed_signal",
     "Description": "Dual precision retriggerable/resettable monostable multivibrator",
     "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",

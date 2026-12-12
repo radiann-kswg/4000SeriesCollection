@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x13",
+    "PartNumber": "4013",
     "Category": "05_flipflops_latches",
     "Description": "Dual D-type flip-flop with set and reset",
     "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x27",
+    "PartNumber": "4027",
     "Category": "05_flipflops_latches",
     "Description": "Dual J-K master-slave flip-flop with set and reset",
     "Description_JP": "2回路JKマスタスレーブフリップフロップ（セット・リセット付き）",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x42",
+    "PartNumber": "4042",
     "Category": "05_flipflops_latches",
     "Description": "Quad clocked D latch",
     "Description_JP": "4回路クロック付きDラッチ",
@@ -33,7 +33,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x43",
+    "PartNumber": "4043",
     "Category": "05_flipflops_latches",
     "Description": "Quad NOR R/S latch with 3-state outputs",
     "Description_JP": "4回路NOR型RSラッチ（3状態出力）",
@@ -44,7 +44,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x44",
+    "PartNumber": "4044",
     "Category": "05_flipflops_latches",
     "Description": "Quad NAND R/S latch with 3-state outputs",
     "Description_JP": "4回路NAND型RSラッチ（3状態出力）",
@@ -55,7 +55,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x95",
+    "PartNumber": "4095",
     "Category": "05_flipflops_latches",
     "Description": "Gated J-K master-slave flip-flop with set and reset, non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力）",
@@ -66,7 +66,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x96",
+    "PartNumber": "4096",
     "Category": "05_flipflops_latches",
     "Description": "Gated J-K master-slave flip-flop with set and reset, inverting and non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力）",
@@ -77,7 +77,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x99",
+    "PartNumber": "4099",
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
@@ -88,7 +88,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x08",
+    "PartNumber": "4508",
     "Category": "05_flipflops_latches",
     "Description": "Dual 4-bit latch with 3-state outputs",
     "Description_JP": "2回路4ビットラッチ（3状態出力）",
@@ -99,7 +99,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "47x24",
+    "PartNumber": "4724",
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
@@ -110,7 +110,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x174",
+    "PartNumber": "40174",
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路Dフリップフロップ",
@@ -121,7 +121,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x175",
+    "PartNumber": "40175",
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路Dフリップフロップ",

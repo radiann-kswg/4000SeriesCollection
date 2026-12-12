@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """マスター（overview/4000_series_ic_overview.json）の形を検査する。
 
-- PartNumber は `40x02`・`45x11`・`40x103` の形で、重複が無く、番号の昇順に並んでいる
+- PartNumber は `4002`・`4511`・`40103` の形で、重複が無く、番号の昇順に並んでいる
 - Rarity は空か、決められた 9 区分のどれか
 - Verified が true の要素は Category・Description・Description_JP が埋まっている（Rarity は別の調査で埋める）
 - --crossref に 7400SeriesCollection のマスターを渡すと、互換番号が両側で一致するかを確かめる
@@ -22,12 +22,7 @@ RARITIES = {
     "Commons", "Normal", "Normal+", "Rare", "SuperRare",
     "Abolition(R+)", "Maniac(SR+)", "ManiacRare(SSR)", "VeryNerd(UR)",
 }
-PART_RE = re.compile(r"^4\dx\d{2,3}$")
-
-
-def number_of(part):
-    """`40x103` → 40103"""
-    return int(part.replace("x", ""))
+PART_RE = re.compile(r"4[0-9]{3,4}")
 
 
 def check(items):
@@ -36,15 +31,15 @@ def check(items):
     previous = -1
     for item in items:
         part = item.get("PartNumber", "")
-        if not PART_RE.match(part):
+        if not isinstance(part, str) or not PART_RE.fullmatch(part):
             errors.append(f"{part!r}: PartNumber の形が違う")
             continue
         if part in seen:
             errors.append(f"{part}: 重複")
         seen.add(part)
-        if number_of(part) <= previous:
+        if int(part) <= previous:
             errors.append(f"{part}: 番号の昇順になっていない")
-        previous = number_of(part)
+        previous = int(part)
         rarity = item.get("Rarity", "")
         if rarity and rarity not in RARITIES:
             errors.append(f"{part}: Rarity {rarity!r} は区分に無い")
@@ -56,20 +51,22 @@ def check(items):
 
 
 def crossref(items, path):
-    """7400 側の `40x..` と 4000 側の `74x..` が対になっているかを確かめる。"""
+    """7400 側の `4002` と 4000 側の `74x4002` が対になっているかを確かめる。"""
     with open(path, encoding="utf-8") as f:
         seven = json.load(f)
+    errors = []
     from_7400 = set()
     for item in seven:
         for other in item.get("CompatiblePartNumbers") or []:
-            if PART_RE.match(other):
+            if not isinstance(other, str) or re.fullmatch(r"4[0-9]x[0-9]{2,3}", other):
+                errors.append(f"{item['PartNumber']}: 互換番号の形式を確認 {other!r}")
+            elif PART_RE.fullmatch(other):
                 from_7400.add((other, item["PartNumber"]))
     from_4000 = set()
     for item in items:
         for other in item.get("CompatiblePartNumbers") or []:
             if other.startswith("74x"):
                 from_4000.add((item["PartNumber"], other))
-    errors = []
     for pair in sorted(from_7400 - from_4000):
         errors.append(f"7400 側だけにある対応: {pair[1]} → {pair[0]}")
     for pair in sorted(from_4000 - from_7400):

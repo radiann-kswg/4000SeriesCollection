@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif">
   <title id="t">CMOS ロジックIC 収集の道すじ</title>
-  <desc id="d">左に汎用型番 40x11 と書かれた DIP IC の上面図。そこから一本の配線がのび、分類・レア度、データシート、配線チェック、展示基板の準備の四つへ枝分かれしている。</desc>
+  <desc id="d">左に汎用型番 4011 と書かれた DIP IC の上面図。そこから一本の配線がのび、分類・レア度、データシート、配線チェック、展示基板の準備の四つへ枝分かれしている。</desc>
 
   <rect x="0.5" y="0.5" width="959" height="299" rx="12" fill="#FFFFFF" stroke="#E3E8EF"/>
 
@@ -25,7 +25,7 @@
   </g>
   <rect x="80" y="95" width="180" height="110" rx="8" fill="#1B2A4A"/>
   <path d="M80 138 A12 12 0 0 1 80 162 Z" fill="#FFFFFF"/>
-  <text x="172" y="164" text-anchor="middle" font-size="40" font-weight="700" font-family="ui-monospace, 'SF Mono', Consolas, Menlo, monospace" fill="#FFFFFF" letter-spacing="1">40x11</text>
+  <text x="172" y="164" text-anchor="middle" font-size="40" font-weight="700" font-family="ui-monospace, 'SF Mono', Consolas, Menlo, monospace" fill="#FFFFFF" letter-spacing="1">4011</text>
 
   <text x="170" y="252" text-anchor="middle" font-size="20" font-weight="700" fill="#1B2A4A">汎用型番</text>
   <text x="170" y="276" text-anchor="middle" font-size="13" fill="#51637A">CD4011BE などをまとめた番号</text>

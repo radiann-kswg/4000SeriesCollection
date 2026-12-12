@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x08",
+    "PartNumber": "4008",
     "Category": "10_arithmetic",
     "Description": "4-bit full adder with parallel carry out",
     "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x32",
+    "PartNumber": "4032",
     "Category": "10_arithmetic",
     "Description": "Triple serial adder, positive logic",
     "Description_JP": "3回路シリアル加算器（正論理）",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x38",
+    "PartNumber": "4038",
     "Category": "10_arithmetic",
     "Description": "Triple serial adder, negative logic",
     "Description_JP": "3回路シリアル加算器（負論理）",
@@ -33,7 +33,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x57",
+    "PartNumber": "4057",
     "Category": "10_arithmetic",
     "Description": "4-bit arithmetic logic unit (LSI)",
     "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
@@ -44,7 +44,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x63",
+    "PartNumber": "4063",
     "Category": "10_arithmetic",
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
@@ -55,7 +55,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x54",
+    "PartNumber": "4554",
     "Category": "10_arithmetic",
     "Description": "2-bit by 2-bit parallel binary multiplier",
     "Description_JP": "2ビット×2ビット並列2進乗算器",
@@ -66,7 +66,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x85",
+    "PartNumber": "4585",
     "Category": "10_arithmetic",
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
@@ -77,7 +77,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x181",
+    "PartNumber": "40181",
     "Category": "10_arithmetic",
     "Description": "4-bit arithmetic logic unit",
     "Description_JP": "4ビット算術論理演算ユニット（ALU）",

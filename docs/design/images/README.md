@@ -5,7 +5,7 @@
 | ファイル | 内容 |
 |---|---|
 | `collection_features.png` | 汎用型番 1 つから、機能・レア度・資料・配線の確認先・展示基板の準備・74 系の対応品へたどれること |
-| `series7400_link.png` | 7400SeriesCollection との互換番号の相互参照と、サブモジュールの向き（予定） |
+| `series7400_link.png` | 7400SeriesCollection との互換番号の相互参照と、サブモジュールの向き |
 
 ## 作り方
 

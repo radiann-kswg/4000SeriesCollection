@@ -18,7 +18,7 @@
 python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/7400_series_ic_overview.json
 python scripts/sync_collection.py --apply
 python scripts/sync_collection.py
-python scripts/check_datasheet_sources.py --part 40x11 --download --page 1
+python scripts/check_datasheet_sources.py --part 4011 --download --page 1
 python scripts/check_datasheet_sources.py --cached
 python -m unittest discover -s scripts -v
 ```
@@ -28,7 +28,7 @@ python -m unittest discover -s scripts -v
 ## 検証結果
 
 - マスター140件、レア度140件、調査表との相違0件、7400側と一致27組。分類6種28件、機能未照合112件。型番別ページ140件。再生成差分0件。
-- 出典116件、SHA-256でまとめたPDF87冊。キャッシュ照合エラー0件。40x11 でダウンロードと1ページ目のPNG出力を確認した。
+- 出典116件、SHA-256でまとめたPDF87冊。キャッシュ照合エラー0件。4011 でダウンロードと1ページ目のPNG出力を確認した。
 - `scripts/test_collection.py` の8テストが成功。型番、互換番号、分類と収集状況、未照合の表示、出典、ハッシュ、手書き記録の保護、ローカルリンクを検査した。
 - KiCad 10.0.3 で空の雛形のERC・DRCとも違反0件。実行環境でレジストリの作成・参照が拒否されたが、両方ともレポートを出力できた。実回路の試験は含まない。
 - 展示基板の準備図はレンダリングし、型番の文字が重ならないよう修正した。ルートのREADMEには姉妹リポジトリと共通の基板風の概要図・互換番号図（docs/design/images）を配置した。

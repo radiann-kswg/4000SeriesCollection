@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x00",
+    "PartNumber": "4000",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -15,7 +15,7 @@
     ]
   },
   {
-    "PartNumber": "40x01",
+    "PartNumber": "4001",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "PartNumber": "40x02",
+    "PartNumber": "4002",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -45,7 +45,7 @@
     ]
   },
   {
-    "PartNumber": "40x06",
+    "PartNumber": "4006",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "PartNumber": "40x07",
+    "PartNumber": "4007",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "PartNumber": "40x08",
+    "PartNumber": "4008",
     "Sources": [
       {
         "Manufacturer": "onsemi",
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "PartNumber": "40x09",
+    "PartNumber": "4009",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "PartNumber": "40x10",
+    "PartNumber": "4010",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "PartNumber": "40x11",
+    "PartNumber": "4011",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -135,7 +135,7 @@
     ]
   },
   {
-    "PartNumber": "40x12",
+    "PartNumber": "4012",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "PartNumber": "40x13",
+    "PartNumber": "4013",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -165,7 +165,7 @@
     ]
   },
   {
-    "PartNumber": "40x14",
+    "PartNumber": "4014",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "PartNumber": "40x15",
+    "PartNumber": "4015",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -195,7 +195,7 @@
     ]
   },
   {
-    "PartNumber": "40x16",
+    "PartNumber": "4016",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -210,7 +210,7 @@
     ]
   },
   {
-    "PartNumber": "40x17",
+    "PartNumber": "4017",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -225,7 +225,7 @@
     ]
   },
   {
-    "PartNumber": "40x18",
+    "PartNumber": "4018",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -240,7 +240,7 @@
     ]
   },
   {
-    "PartNumber": "40x19",
+    "PartNumber": "4019",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -255,7 +255,7 @@
     ]
   },
   {
-    "PartNumber": "40x20",
+    "PartNumber": "4020",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "PartNumber": "40x21",
+    "PartNumber": "4021",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -285,7 +285,7 @@
     ]
   },
   {
-    "PartNumber": "40x22",
+    "PartNumber": "4022",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -300,7 +300,7 @@
     ]
   },
   {
-    "PartNumber": "40x23",
+    "PartNumber": "4023",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -315,7 +315,7 @@
     ]
   },
   {
-    "PartNumber": "40x24",
+    "PartNumber": "4024",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -330,7 +330,7 @@
     ]
   },
   {
-    "PartNumber": "40x25",
+    "PartNumber": "4025",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -345,7 +345,7 @@
     ]
   },
   {
-    "PartNumber": "40x26",
+    "PartNumber": "4026",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "PartNumber": "40x27",
+    "PartNumber": "4027",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -375,7 +375,7 @@
     ]
   },
   {
-    "PartNumber": "40x28",
+    "PartNumber": "4028",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -390,7 +390,7 @@
     ]
   },
   {
-    "PartNumber": "40x29",
+    "PartNumber": "4029",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -405,7 +405,7 @@
     ]
   },
   {
-    "PartNumber": "40x30",
+    "PartNumber": "4030",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "PartNumber": "40x31",
+    "PartNumber": "4031",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -435,7 +435,7 @@
     ]
   },
   {
-    "PartNumber": "40x32",
+    "PartNumber": "4032",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -450,7 +450,7 @@
     ]
   },
   {
-    "PartNumber": "40x33",
+    "PartNumber": "4033",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -465,7 +465,7 @@
     ]
   },
   {
-    "PartNumber": "40x34",
+    "PartNumber": "4034",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -480,7 +480,7 @@
     ]
   },
   {
-    "PartNumber": "40x35",
+    "PartNumber": "4035",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -495,7 +495,7 @@
     ]
   },
   {
-    "PartNumber": "40x37",
+    "PartNumber": "4037",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -510,7 +510,7 @@
     ]
   },
   {
-    "PartNumber": "40x38",
+    "PartNumber": "4038",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -525,7 +525,7 @@
     ]
   },
   {
-    "PartNumber": "40x40",
+    "PartNumber": "4040",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -540,7 +540,7 @@
     ]
   },
   {
-    "PartNumber": "40x41",
+    "PartNumber": "4041",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -555,7 +555,7 @@
     ]
   },
   {
-    "PartNumber": "40x42",
+    "PartNumber": "4042",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -570,7 +570,7 @@
     ]
   },
   {
-    "PartNumber": "40x43",
+    "PartNumber": "4043",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -585,7 +585,7 @@
     ]
   },
   {
-    "PartNumber": "40x44",
+    "PartNumber": "4044",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -600,7 +600,7 @@
     ]
   },
   {
-    "PartNumber": "40x45",
+    "PartNumber": "4045",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -615,7 +615,7 @@
     ]
   },
   {
-    "PartNumber": "40x46",
+    "PartNumber": "4046",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -630,7 +630,7 @@
     ]
   },
   {
-    "PartNumber": "40x47",
+    "PartNumber": "4047",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -645,7 +645,7 @@
     ]
   },
   {
-    "PartNumber": "40x48",
+    "PartNumber": "4048",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -660,7 +660,7 @@
     ]
   },
   {
-    "PartNumber": "40x49",
+    "PartNumber": "4049",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -675,7 +675,7 @@
     ]
   },
   {
-    "PartNumber": "40x50",
+    "PartNumber": "4050",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -690,7 +690,7 @@
     ]
   },
   {
-    "PartNumber": "40x51",
+    "PartNumber": "4051",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -705,7 +705,7 @@
     ]
   },
   {
-    "PartNumber": "40x52",
+    "PartNumber": "4052",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -720,7 +720,7 @@
     ]
   },
   {
-    "PartNumber": "40x53",
+    "PartNumber": "4053",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -735,7 +735,7 @@
     ]
   },
   {
-    "PartNumber": "40x54",
+    "PartNumber": "4054",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -750,7 +750,7 @@
     ]
   },
   {
-    "PartNumber": "40x55",
+    "PartNumber": "4055",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -765,7 +765,7 @@
     ]
   },
   {
-    "PartNumber": "40x56",
+    "PartNumber": "4056",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -780,7 +780,7 @@
     ]
   },
   {
-    "PartNumber": "40x57",
+    "PartNumber": "4057",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -795,7 +795,7 @@
     ]
   },
   {
-    "PartNumber": "40x59",
+    "PartNumber": "4059",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -810,7 +810,7 @@
     ]
   },
   {
-    "PartNumber": "40x60",
+    "PartNumber": "4060",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -825,7 +825,7 @@
     ]
   },
   {
-    "PartNumber": "40x61",
+    "PartNumber": "4061",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -840,7 +840,7 @@
     ]
   },
   {
-    "PartNumber": "40x62",
+    "PartNumber": "4062",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -855,7 +855,7 @@
     ]
   },
   {
-    "PartNumber": "40x63",
+    "PartNumber": "4063",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -870,7 +870,7 @@
     ]
   },
   {
-    "PartNumber": "40x66",
+    "PartNumber": "4066",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -885,7 +885,7 @@
     ]
   },
   {
-    "PartNumber": "40x67",
+    "PartNumber": "4067",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -900,7 +900,7 @@
     ]
   },
   {
-    "PartNumber": "40x68",
+    "PartNumber": "4068",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -915,7 +915,7 @@
     ]
   },
   {
-    "PartNumber": "40x69",
+    "PartNumber": "4069",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -930,7 +930,7 @@
     ]
   },
   {
-    "PartNumber": "40x70",
+    "PartNumber": "4070",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -945,7 +945,7 @@
     ]
   },
   {
-    "PartNumber": "40x71",
+    "PartNumber": "4071",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -960,7 +960,7 @@
     ]
   },
   {
-    "PartNumber": "40x72",
+    "PartNumber": "4072",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -975,7 +975,7 @@
     ]
   },
   {
-    "PartNumber": "40x73",
+    "PartNumber": "4073",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -990,7 +990,7 @@
     ]
   },
   {
-    "PartNumber": "40x75",
+    "PartNumber": "4075",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1005,7 +1005,7 @@
     ]
   },
   {
-    "PartNumber": "40x76",
+    "PartNumber": "4076",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1020,7 +1020,7 @@
     ]
   },
   {
-    "PartNumber": "40x77",
+    "PartNumber": "4077",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1035,7 +1035,7 @@
     ]
   },
   {
-    "PartNumber": "40x78",
+    "PartNumber": "4078",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1050,7 +1050,7 @@
     ]
   },
   {
-    "PartNumber": "40x81",
+    "PartNumber": "4081",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1065,7 +1065,7 @@
     ]
   },
   {
-    "PartNumber": "40x82",
+    "PartNumber": "4082",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1080,7 +1080,7 @@
     ]
   },
   {
-    "PartNumber": "40x85",
+    "PartNumber": "4085",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1095,7 +1095,7 @@
     ]
   },
   {
-    "PartNumber": "40x86",
+    "PartNumber": "4086",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1110,7 +1110,7 @@
     ]
   },
   {
-    "PartNumber": "40x89",
+    "PartNumber": "4089",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1125,7 +1125,7 @@
     ]
   },
   {
-    "PartNumber": "40x93",
+    "PartNumber": "4093",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1140,7 +1140,7 @@
     ]
   },
   {
-    "PartNumber": "40x94",
+    "PartNumber": "4094",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1155,7 +1155,7 @@
     ]
   },
   {
-    "PartNumber": "40x95",
+    "PartNumber": "4095",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1170,7 +1170,7 @@
     ]
   },
   {
-    "PartNumber": "40x96",
+    "PartNumber": "4096",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1185,7 +1185,7 @@
     ]
   },
   {
-    "PartNumber": "40x97",
+    "PartNumber": "4097",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1200,7 +1200,7 @@
     ]
   },
   {
-    "PartNumber": "40x98",
+    "PartNumber": "4098",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1215,7 +1215,7 @@
     ]
   },
   {
-    "PartNumber": "40x99",
+    "PartNumber": "4099",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1230,7 +1230,7 @@
     ]
   },
   {
-    "PartNumber": "45x00",
+    "PartNumber": "4500",
     "Sources": [
       {
         "Manufacturer": "Motorola",
@@ -1245,7 +1245,7 @@
     ]
   },
   {
-    "PartNumber": "45x02",
+    "PartNumber": "4502",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1260,7 +1260,7 @@
     ]
   },
   {
-    "PartNumber": "45x03",
+    "PartNumber": "4503",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1275,7 +1275,7 @@
     ]
   },
   {
-    "PartNumber": "45x04",
+    "PartNumber": "4504",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1290,7 +1290,7 @@
     ]
   },
   {
-    "PartNumber": "45x08",
+    "PartNumber": "4508",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1305,7 +1305,7 @@
     ]
   },
   {
-    "PartNumber": "45x10",
+    "PartNumber": "4510",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1320,7 +1320,7 @@
     ]
   },
   {
-    "PartNumber": "45x11",
+    "PartNumber": "4511",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1335,7 +1335,7 @@
     ]
   },
   {
-    "PartNumber": "45x12",
+    "PartNumber": "4512",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1350,7 +1350,7 @@
     ]
   },
   {
-    "PartNumber": "45x14",
+    "PartNumber": "4514",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1365,7 +1365,7 @@
     ]
   },
   {
-    "PartNumber": "45x15",
+    "PartNumber": "4515",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1380,7 +1380,7 @@
     ]
   },
   {
-    "PartNumber": "45x16",
+    "PartNumber": "4516",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1395,7 +1395,7 @@
     ]
   },
   {
-    "PartNumber": "45x17",
+    "PartNumber": "4517",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1410,7 +1410,7 @@
     ]
   },
   {
-    "PartNumber": "45x18",
+    "PartNumber": "4518",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1425,7 +1425,7 @@
     ]
   },
   {
-    "PartNumber": "45x20",
+    "PartNumber": "4520",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1440,7 +1440,7 @@
     ]
   },
   {
-    "PartNumber": "45x21",
+    "PartNumber": "4521",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1455,7 +1455,7 @@
     ]
   },
   {
-    "PartNumber": "45x22",
+    "PartNumber": "4522",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1470,7 +1470,7 @@
     ]
   },
   {
-    "PartNumber": "45x27",
+    "PartNumber": "4527",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1485,7 +1485,7 @@
     ]
   },
   {
-    "PartNumber": "45x31",
+    "PartNumber": "4531",
     "Sources": [
       {
         "Manufacturer": "Motorola",
@@ -1500,7 +1500,7 @@
     ]
   },
   {
-    "PartNumber": "45x32",
+    "PartNumber": "4532",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1515,7 +1515,7 @@
     ]
   },
   {
-    "PartNumber": "45x36",
+    "PartNumber": "4536",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1530,7 +1530,7 @@
     ]
   },
   {
-    "PartNumber": "45x38",
+    "PartNumber": "4538",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1545,7 +1545,7 @@
     ]
   },
   {
-    "PartNumber": "45x41",
+    "PartNumber": "4541",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1560,7 +1560,7 @@
     ]
   },
   {
-    "PartNumber": "45x43",
+    "PartNumber": "4543",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1575,7 +1575,7 @@
     ]
   },
   {
-    "PartNumber": "45x53",
+    "PartNumber": "4553",
     "Sources": [
       {
         "Manufacturer": "Motorola",
@@ -1590,7 +1590,7 @@
     ]
   },
   {
-    "PartNumber": "45x54",
+    "PartNumber": "4554",
     "Sources": [
       {
         "Manufacturer": "Motorola",
@@ -1605,7 +1605,7 @@
     ]
   },
   {
-    "PartNumber": "45x55",
+    "PartNumber": "4555",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1620,7 +1620,7 @@
     ]
   },
   {
-    "PartNumber": "45x56",
+    "PartNumber": "4556",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1635,7 +1635,7 @@
     ]
   },
   {
-    "PartNumber": "45x72",
+    "PartNumber": "4572",
     "Sources": [
       {
         "Manufacturer": "onsemi",
@@ -1650,7 +1650,7 @@
     ]
   },
   {
-    "PartNumber": "45x80",
+    "PartNumber": "4580",
     "Sources": [
       {
         "Manufacturer": "Motorola",
@@ -1665,7 +1665,7 @@
     ]
   },
   {
-    "PartNumber": "45x84",
+    "PartNumber": "4584",
     "Sources": [
       {
         "Manufacturer": "onsemi",
@@ -1680,7 +1680,7 @@
     ]
   },
   {
-    "PartNumber": "45x85",
+    "PartNumber": "4585",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1695,7 +1695,7 @@
     ]
   },
   {
-    "PartNumber": "47x24",
+    "PartNumber": "4724",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1710,7 +1710,7 @@
     ]
   },
   {
-    "PartNumber": "40x100",
+    "PartNumber": "40100",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1725,7 +1725,7 @@
     ]
   },
   {
-    "PartNumber": "40x101",
+    "PartNumber": "40101",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1740,7 +1740,7 @@
     ]
   },
   {
-    "PartNumber": "40x102",
+    "PartNumber": "40102",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1755,7 +1755,7 @@
     ]
   },
   {
-    "PartNumber": "40x103",
+    "PartNumber": "40103",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1770,7 +1770,7 @@
     ]
   },
   {
-    "PartNumber": "40x104",
+    "PartNumber": "40104",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1785,7 +1785,7 @@
     ]
   },
   {
-    "PartNumber": "40x105",
+    "PartNumber": "40105",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1800,7 +1800,7 @@
     ]
   },
   {
-    "PartNumber": "40x106",
+    "PartNumber": "40106",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1815,7 +1815,7 @@
     ]
   },
   {
-    "PartNumber": "40x107",
+    "PartNumber": "40107",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1830,7 +1830,7 @@
     ]
   },
   {
-    "PartNumber": "40x108",
+    "PartNumber": "40108",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1845,7 +1845,7 @@
     ]
   },
   {
-    "PartNumber": "40x109",
+    "PartNumber": "40109",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1860,7 +1860,7 @@
     ]
   },
   {
-    "PartNumber": "40x110",
+    "PartNumber": "40110",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1875,7 +1875,7 @@
     ]
   },
   {
-    "PartNumber": "40x117",
+    "PartNumber": "40117",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1890,7 +1890,7 @@
     ]
   },
   {
-    "PartNumber": "40x147",
+    "PartNumber": "40147",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1905,7 +1905,7 @@
     ]
   },
   {
-    "PartNumber": "40x160",
+    "PartNumber": "40160",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1920,7 +1920,7 @@
     ]
   },
   {
-    "PartNumber": "40x161",
+    "PartNumber": "40161",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1935,7 +1935,7 @@
     ]
   },
   {
-    "PartNumber": "40x162",
+    "PartNumber": "40162",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1950,7 +1950,7 @@
     ]
   },
   {
-    "PartNumber": "40x163",
+    "PartNumber": "40163",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -1965,7 +1965,7 @@
     ]
   },
   {
-    "PartNumber": "40x174",
+    "PartNumber": "40174",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1980,7 +1980,7 @@
     ]
   },
   {
-    "PartNumber": "40x175",
+    "PartNumber": "40175",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -1995,7 +1995,7 @@
     ]
   },
   {
-    "PartNumber": "40x181",
+    "PartNumber": "40181",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -2010,7 +2010,7 @@
     ]
   },
   {
-    "PartNumber": "40x182",
+    "PartNumber": "40182",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -2025,7 +2025,7 @@
     ]
   },
   {
-    "PartNumber": "40x192",
+    "PartNumber": "40192",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -2040,7 +2040,7 @@
     ]
   },
   {
-    "PartNumber": "40x193",
+    "PartNumber": "40193",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -2055,7 +2055,7 @@
     ]
   },
   {
-    "PartNumber": "40x194",
+    "PartNumber": "40194",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",
@@ -2070,7 +2070,7 @@
     ]
   },
   {
-    "PartNumber": "40x208",
+    "PartNumber": "40208",
     "Sources": [
       {
         "Manufacturer": "RCA",
@@ -2085,7 +2085,7 @@
     ]
   },
   {
-    "PartNumber": "40x257",
+    "PartNumber": "40257",
     "Sources": [
       {
         "Manufacturer": "TI(TexasInstruments)",

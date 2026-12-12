@@ -1,6 +1,6 @@
 # 4000SeriesCollection
 
-**CMOS 4000 シリーズ（4000B・4000UB、4500 番台、40100 番台）のロジック IC を、型番ひとつから調べられる収集データベース。** 機能、小口での入手のしやすさ（レア度）、メーカー資料の出典、配線の確認先、同じ番号を引き継いだ 74 系品との対応を、汎用型番 `40xNN` でつなぎます。**[型番一覧を開く](usage/index.md)**
+**CMOS 4000 シリーズ（4000B・4000UB、4500 番台、40100 番台）のロジック IC を、型番ひとつから調べられる収集データベース。** 機能、小口での入手のしやすさ（レア度）、メーカー資料の出典、配線の確認先、同じ番号を引き継いだ 74 系品との対応を、数字だけの汎用型番（4011 など）でつなぎます。**[型番一覧を開く](usage/index.md)**
 
 ![汎用型番ひとつから、機能・レア度・資料・配線の確認先・展示基板の準備・74 系の対応品へたどれる](docs/design/images/collection_features.png)
 
@@ -11,7 +11,7 @@
 | 型番や機能で探す | [型番別ページの一覧](usage/index.md) · [分類別 JSON](overview/categories/) · [マスター](overview/4000_series_ic_overview.json) |
 | レア度の根拠を見る | [ゲート類 28 件](work-in-progress/2026-12-12_gates_rarity.md) · [残り 112 件](work-in-progress/2026-12-12_rarity.md) |
 | 実型番から資料を探す | [収集状況](datasheets/4000_series_ic_datasheet_collection_status.json) · [出典・版・SHA-256](datasheets/datasheet_sources.json) |
-| 配線を確認する | [照合記録の雛形](usage/checklist.md) · [40x11 の例](usage/parts/40x11/40x11.md) |
+| 配線を確認する | [照合記録の雛形](usage/checklist.md) · [4011 の例](usage/parts/4011/4011.md) |
 | 展示基板を準備する | [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
 | 74 系の対応品を探す | マスターの `CompatiblePartNumbers` · 姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) |
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/4000SeriesStructure)（サブモジュール 4000SeriesStructure。4000B / 4000UB の内部構造の図と型番ごとの補足） |
@@ -49,13 +49,13 @@ git submodule update --init
 <details>
 <summary><b>型番の書き方</b></summary>
 
-番号の先頭 2 桁の後に `x` を入れ、メーカーや世代（A / B / UB）が違う品をまとめます。
+4000 系のロジック番号は4 桁または 5 桁の数字だけで表します。JSON の `PartNumber` は文字列です。メーカーや世代（A / B / UB）が違う品も同じ番号で引けます。
 
 | 汎用型番 | 実型番の例 | 型番別ページ |
 |---|---|---|
-| `40x11` | CD4011BE、HEF4011BP、MC14011BCP | [4011](usage/parts/40x11/40x11.md) |
-| `45x11` | CD4511BE、MC14511BCP | [4511](usage/parts/45x11/45x11.md) |
-| `40x106` | CD40106BE、HEF40106BP | [40106](usage/parts/40x106/40x106.md) |
+| `4011` | CD4011BE、HEF4011BP、MC14011BCP | [4011](usage/parts/4011/4011.md) |
+| `4511` | CD4511BE、MC14511BCP | [4511](usage/parts/4511/4511.md) |
+| `40106` | CD40106BE、HEF40106BP | [40106](usage/parts/40106/40106.md) |
 
 </details>
 
@@ -69,9 +69,9 @@ git submodule update --init
 <details>
 <summary><b>7400 シリーズとの対応</b></summary>
 
-74HC4051 などの 74 系品は姉妹リポジトリが管理します。対応候補は双方の `CompatiblePartNumbers` に記録しています。4000 側の `CompatibilityNotes` と[27 組の比較資料](work-in-progress/2026-12-12_compatibility.md)で、実型番ごとの端子配置と電源範囲を確認できます。同番号でも機能・端子・定格が異なることがあり、例えば 4061 は対応に含めていません。
+たとえば `4002` に対応する 74 系の汎用型番は `74x4002` です。74HC4051 などの 74 系品は姉妹リポジトリが管理します。対応候補は双方の `CompatiblePartNumbers` に記録しています。4000 側の `CompatibilityNotes` と[27 組の比較資料](work-in-progress/2026-12-12_compatibility.md)で、実型番ごとの端子配置と電源範囲を確認できます。同番号でも機能・端子・定格が異なることがあり、例えば 4061 は対応に含めていません。
 
-![40x02 と 74x4002 を例にした互換番号の相互参照と、予定しているサブモジュールの向き](docs/design/images/series7400_link.png)
+![4002 と 74x4002 を例にした互換番号の相互参照とサブモジュールの向き](docs/design/images/series7400_link.png)
 
 7400 側の作業コピーが隣にある場合は、互換番号を両方向から検査できます。
 
@@ -98,8 +98,8 @@ python -m unittest discover -s scripts -v
 <summary><b>メーカー資料の取得とページの目視確認</b></summary>
 
 ```sh
-python scripts/check_datasheet_sources.py --part 40x11 --download
-python scripts/check_datasheet_sources.py --part 40x11 --cached
+python scripts/check_datasheet_sources.py --part 4011 --download
+python scripts/check_datasheet_sources.py --part 4011 --cached
 ```
 
 引数なしでは出典の形式を検査します。`--download` は PDF 形式と SHA-256 を照合し、一致した資料だけを `datasheets/.cache/` に保存します。版や付録の更新でハッシュが変わった場合は差を調べてから出典を更新してください。収集状況は出典に登録した実型番と発行元の一覧です。各端末のダウンロード状況は `--cached` で検査します。
@@ -108,7 +108,7 @@ python scripts/check_datasheet_sources.py --part 40x11 --cached
 
 ```sh
 python -m pip install pymupdf
-python scripts/check_datasheet_sources.py --part 40x11 --cached --page 1
+python scripts/check_datasheet_sources.py --part 4011 --cached --page 1
 ```
 
 </details>

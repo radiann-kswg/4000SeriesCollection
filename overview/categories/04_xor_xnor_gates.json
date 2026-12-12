@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x30",
+    "PartNumber": "4030",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x70",
+    "PartNumber": "4070",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x77",
+    "PartNumber": "4077",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-NOR gate",
     "Description_JP": "4回路XNORゲート",

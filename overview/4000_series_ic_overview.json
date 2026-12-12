@@ -1,6 +1,6 @@
 [
   {
-    "PartNumber": "40x00",
+    "PartNumber": "4000",
     "Category": "03_nor_or_gates",
     "Description": "Dual 3-input NOR gate plus inverter",
     "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
@@ -11,7 +11,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x01",
+    "PartNumber": "4001",
     "Category": "03_nor_or_gates",
     "Description": "Quad 2-input NOR gate",
     "Description_JP": "4回路2入力NORゲート",
@@ -22,7 +22,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x02",
+    "PartNumber": "4002",
     "Category": "03_nor_or_gates",
     "Description": "Dual 4-input NOR gate",
     "Description_JP": "2回路4入力NORゲート",
@@ -37,7 +37,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番、未接続は6・8番。推奨電源はCD4002BEが3～18 V、CD74HC4002Eが2～6 V。"
   },
   {
-    "PartNumber": "40x06",
+    "PartNumber": "4006",
     "Category": "09_registers",
     "Description": "18-stage static shift register (four sections of 4 and 5 stages)",
     "Description_JP": "18段スタティックシフトレジスタ（4段・5段の4区画）",
@@ -48,7 +48,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x07",
+    "PartNumber": "4007",
     "Category": "99_other",
     "Description": "Dual complementary pair plus inverter",
     "Description_JP": "相補対トランジスタ2組＋インバータ1回路",
@@ -59,7 +59,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x08",
+    "PartNumber": "4008",
     "Category": "10_arithmetic",
     "Description": "4-bit full adder with parallel carry out",
     "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
@@ -70,7 +70,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x09",
+    "PartNumber": "4009",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
@@ -81,7 +81,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x10",
+    "PartNumber": "4010",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
@@ -92,7 +92,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x11",
+    "PartNumber": "4011",
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
@@ -103,7 +103,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x12",
+    "PartNumber": "4012",
     "Category": "02_nand_and_gates",
     "Description": "Dual 4-input NAND gate",
     "Description_JP": "2回路4入力NANDゲート",
@@ -114,7 +114,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x13",
+    "PartNumber": "4013",
     "Category": "05_flipflops_latches",
     "Description": "Dual D-type flip-flop with set and reset",
     "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
@@ -125,7 +125,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x14",
+    "PartNumber": "4014",
     "Category": "09_registers",
     "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力）",
@@ -136,7 +136,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x15",
+    "PartNumber": "4015",
     "Category": "09_registers",
     "Description": "Dual 4-stage static shift register, serial input, parallel output",
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
@@ -151,7 +151,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。A系とB系のクロックは9・1番で、HCの1CP・2CPに対応する。推奨電源はCD4015BEが3～18 V、CD74HC4015Eが2～6 V。"
   },
   {
-    "PartNumber": "40x16",
+    "PartNumber": "4016",
     "Category": "16_analog_mixed_signal",
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
@@ -166,7 +166,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間のスイッチは13番で制御し、残る制御入力は5・6・12番。CD4016BEの推奨電源は3～18 V。CD74HC4016EはSCHS199Cの動作条件に2～10 V、絶対最大定格に上限7 Vとあり矛盾する。10 V動作を前提に置換せず、許容範囲をTIに確認する。"
   },
   {
-    "PartNumber": "40x17",
+    "PartNumber": "4017",
     "Category": "08_counters",
     "Description": "Decade (Johnson) counter with 10 decoded outputs",
     "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
@@ -181,7 +181,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番、0出力3番。推奨電源はCD4017BEが3～18 V、CD74HC4017Eが2～6 V。"
   },
   {
-    "PartNumber": "40x18",
+    "PartNumber": "4018",
     "Category": "08_counters",
     "Description": "Presettable divide-by-N counter (5-stage Johnson)",
     "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
@@ -192,7 +192,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x19",
+    "PartNumber": "4019",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Quad AND/OR select gate",
     "Description_JP": "4回路AND/ORセレクトゲート",
@@ -203,7 +203,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x20",
+    "PartNumber": "4020",
     "Category": "08_counters",
     "Description": "14-stage binary ripple counter",
     "Description_JP": "14段2進リップルカウンタ",
@@ -218,7 +218,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は3番。推奨電源はCD4020BEが3～18 V、SN74HC4020Nが2～6 V。"
   },
   {
-    "PartNumber": "40x21",
+    "PartNumber": "4021",
     "Category": "09_registers",
     "Description": "8-stage static shift register, asynchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力）",
@@ -229,7 +229,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x22",
+    "PartNumber": "4022",
     "Category": "08_counters",
     "Description": "Octal (Johnson) counter with 8 decoded outputs",
     "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
@@ -244,7 +244,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番。6・9番は未接続。推奨電源はCD4022BEが3～18 V、HD74HC4022Pが2～6 V。"
   },
   {
-    "PartNumber": "40x23",
+    "PartNumber": "4023",
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
@@ -255,7 +255,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x24",
+    "PartNumber": "4024",
     "Category": "08_counters",
     "Description": "7-stage binary ripple counter",
     "Description_JP": "7段2進リップルカウンタ",
@@ -270,7 +270,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。クロック1番、リセット2番、最終段出力3番。8・10・13番は未接続。推奨電源はCD4024BEが3～18 V、CD74HC4024Eが2～6 V。"
   },
   {
-    "PartNumber": "40x25",
+    "PartNumber": "4025",
     "Category": "03_nor_or_gates",
     "Description": "Triple 3-input NOR gate",
     "Description_JP": "3回路3入力NORゲート",
@@ -281,7 +281,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x26",
+    "PartNumber": "4026",
     "Category": "08_counters",
     "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
@@ -292,7 +292,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x27",
+    "PartNumber": "4027",
     "Category": "05_flipflops_latches",
     "Description": "Dual J-K master-slave flip-flop with set and reset",
     "Description_JP": "2回路JKマスタスレーブフリップフロップ（セット・リセット付き）",
@@ -303,7 +303,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x28",
+    "PartNumber": "4028",
     "Category": "06_encoders_decoders",
     "Description": "BCD-to-decimal decoder",
     "Description_JP": "BCD→10進デコーダ",
@@ -318,7 +318,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCD入力A・B・C・Dは10・13・12・11番、0出力は3番。推奨電源はCD4028BEが3～18 V、TC74HC4028Pが2～6 V。"
   },
   {
-    "PartNumber": "40x29",
+    "PartNumber": "4029",
     "Category": "08_counters",
     "Description": "Presettable up/down counter, binary or BCD-decade",
     "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
@@ -329,7 +329,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x30",
+    "PartNumber": "4030",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
@@ -340,7 +340,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x31",
+    "PartNumber": "4031",
     "Category": "09_registers",
     "Description": "64-stage static shift register",
     "Description_JP": "64段スタティックシフトレジスタ",
@@ -351,7 +351,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x32",
+    "PartNumber": "4032",
     "Category": "10_arithmetic",
     "Description": "Triple serial adder, positive logic",
     "Description_JP": "3回路シリアル加算器（正論理）",
@@ -362,7 +362,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x33",
+    "PartNumber": "4033",
     "Category": "08_counters",
     "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
@@ -373,7 +373,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x34",
+    "PartNumber": "4034",
     "Category": "09_registers",
     "Description": "8-stage bidirectional parallel/serial input/output bus register",
     "Description_JP": "8段双方向バスレジスタ（パラレル/シリアル入出力）",
@@ -384,7 +384,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x35",
+    "PartNumber": "4035",
     "Category": "09_registers",
     "Description": "4-stage parallel-in/parallel-out shift register with J-K serial inputs and true/complement outputs",
     "Description_JP": "4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力）",
@@ -395,7 +395,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x37",
+    "PartNumber": "4037",
     "Category": "99_other",
     "Description": "Triple AND/OR bi-phase pair (split-phase coding and decoding)",
     "Description_JP": "3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用）",
@@ -406,7 +406,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x38",
+    "PartNumber": "4038",
     "Category": "10_arithmetic",
     "Description": "Triple serial adder, negative logic",
     "Description_JP": "3回路シリアル加算器（負論理）",
@@ -417,7 +417,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x40",
+    "PartNumber": "4040",
     "Category": "08_counters",
     "Description": "12-stage binary ripple counter",
     "Description_JP": "12段2進リップルカウンタ",
@@ -432,7 +432,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は1番。推奨電源はCD4040BEが3～18 V、SN74HC4040Nが2～6 V。"
   },
   {
-    "PartNumber": "40x41",
+    "PartNumber": "4041",
     "Category": "01_buffers_inverters",
     "Description": "Quad true/complement buffer (unbuffered)",
     "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
@@ -443,7 +443,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x42",
+    "PartNumber": "4042",
     "Category": "05_flipflops_latches",
     "Description": "Quad clocked D latch",
     "Description_JP": "4回路クロック付きDラッチ",
@@ -454,7 +454,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x43",
+    "PartNumber": "4043",
     "Category": "05_flipflops_latches",
     "Description": "Quad NOR R/S latch with 3-state outputs",
     "Description_JP": "4回路NOR型RSラッチ（3状態出力）",
@@ -465,7 +465,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x44",
+    "PartNumber": "4044",
     "Category": "05_flipflops_latches",
     "Description": "Quad NAND R/S latch with 3-state outputs",
     "Description_JP": "4回路NAND型RSラッチ（3状態出力）",
@@ -476,7 +476,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x45",
+    "PartNumber": "4045",
     "Category": "08_counters",
     "Description": "21-stage counter with crystal oscillator",
     "Description_JP": "水晶発振回路付き21段カウンタ",
@@ -487,7 +487,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x46",
+    "PartNumber": "4046",
     "Category": "16_analog_mixed_signal",
     "Description": "Micropower phase-locked loop with VCO",
     "Description_JP": "低消費電力PLL（VCO内蔵）",
@@ -502,7 +502,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は位相比較パルス出力。15番は4000側のツェナー端子からHC側の第3位相比較器出力に変わる。ツェナー用配線を流用しない。CD4046BEのVCOはPLL動作で5～18 V、固定発振で3～18 V。CD74HC4046AEはVCO部3～6 V、デジタル部2～6 V。"
   },
   {
-    "PartNumber": "40x47",
+    "PartNumber": "4047",
     "Category": "16_analog_mixed_signal",
     "Description": "Low-power monostable/astable multivibrator",
     "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
@@ -513,7 +513,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x48",
+    "PartNumber": "4048",
     "Category": "99_other",
     "Description": "Multifunction expandable 8-input gate, 3-state output",
     "Description_JP": "機能切替式の拡張可能8入力ゲート（3状態出力）",
@@ -524,7 +524,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x49",
+    "PartNumber": "4049",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
@@ -539,7 +539,7 @@
     "CompatibilityNotes": "両品とも正電源は1番、接地は8番。反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4049UBEが3～18 V、CD74HC4049Eが2～6 V。"
   },
   {
-    "PartNumber": "40x50",
+    "PartNumber": "4050",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
@@ -554,7 +554,7 @@
     "CompatibilityNotes": "両品とも正電源は1番、接地は8番。非反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4050BEが3～18 V、CD74HC4050Eが2～6 V。"
   },
   {
-    "PartNumber": "40x51",
+    "PartNumber": "4051",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Single 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
@@ -569,7 +569,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。共通端子3番、選択入力は11・10・9番。CD4051BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4051Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
-    "PartNumber": "40x52",
+    "PartNumber": "4052",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Differential 4-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
@@ -584,7 +584,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。2組の共通端子は13・3番、選択入力は10・9番。CD4052BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4052Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
-    "PartNumber": "40x53",
+    "PartNumber": "4053",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Triple 2-channel analog multiplexer/demultiplexer",
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
@@ -599,7 +599,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。3組の共通端子は14・15・4番、選択入力は順に11・10・9番。CD4053BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4053Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
-    "PartNumber": "40x54",
+    "PartNumber": "4054",
     "Category": "06_encoders_decoders",
     "Description": "4-segment liquid-crystal display driver with strobed latch",
     "Description_JP": "4セグメント液晶ドライバ（ストローブ付きラッチ）",
@@ -610,7 +610,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x55",
+    "PartNumber": "4055",
     "Category": "06_encoders_decoders",
     "Description": "BCD-to-7-segment decoder/driver with display-frequency output",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（表示周波数出力付き）",
@@ -621,7 +621,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x56",
+    "PartNumber": "4056",
     "Category": "06_encoders_decoders",
     "Description": "BCD-to-7-segment decoder/driver with strobed latch",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（ストローブ付きラッチ）",
@@ -632,7 +632,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x57",
+    "PartNumber": "4057",
     "Category": "10_arithmetic",
     "Description": "4-bit arithmetic logic unit (LSI)",
     "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
@@ -643,7 +643,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x59",
+    "PartNumber": "4059",
     "Category": "08_counters",
     "Description": "Programmable divide-by-N counter",
     "Description_JP": "プログラマブルN分周カウンタ",
@@ -658,7 +658,7 @@
     "CompatibilityNotes": "両品とも正電源は24番、接地は12番。クロック1番、ラッチ制御2番、分周出力23番。4000側はA品。推奨電源はCD4059AMが3～12 V、CD74HC4059M96が2～6 V。"
   },
   {
-    "PartNumber": "40x60",
+    "PartNumber": "4060",
     "Category": "08_counters",
     "Description": "14-stage ripple-carry binary counter/divider with oscillator",
     "Description_JP": "発振回路付き14段2進リップルカウンタ",
@@ -673,7 +673,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。リセット12番、クロック入力11番、発振回路の出力は9・10番。外付け発振定数は再確認する。推奨電源はCD4060BEが3～18 V、SN74HC4060Nが2～6 V。"
   },
   {
-    "PartNumber": "40x61",
+    "PartNumber": "4061",
     "Category": "12_memory_storage",
     "Description": "256-word by 1-bit static RAM",
     "Description_JP": "256ワード×1ビットスタティックRAM",
@@ -684,7 +684,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x62",
+    "PartNumber": "4062",
     "Category": "09_registers",
     "Description": "200-stage dynamic shift register",
     "Description_JP": "200段ダイナミックシフトレジスタ",
@@ -695,7 +695,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x63",
+    "PartNumber": "4063",
     "Category": "10_arithmetic",
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
@@ -706,7 +706,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x66",
+    "PartNumber": "4066",
     "Category": "16_analog_mixed_signal",
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
@@ -721,7 +721,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間の制御は13番。HCは2 V以下でオン抵抗の非線形性が大きく、TIはデジタル信号のみを推奨する。推奨電源はCD4066BEが3～18 V、SN74HC4066Nが1～6 V。"
   },
   {
-    "PartNumber": "40x67",
+    "PartNumber": "4067",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Single 16-channel analog multiplexer/demultiplexer",
     "Description_JP": "16チャネルアナログマルチプレクサ/デマルチプレクサ",
@@ -736,7 +736,7 @@
     "CompatibilityNotes": "両品とも正電源は24番、接地は12番。共通端子1番、禁止入力15番。選択入力の下位から10・11・14・13番。推奨電源はCD4067BM96が3～18 V、CD74HC4067M96が2～6 V。"
   },
   {
-    "PartNumber": "40x68",
+    "PartNumber": "4068",
     "Category": "02_nand_and_gates",
     "Description": "8-input NAND/AND gate",
     "Description_JP": "8入力NAND/ANDゲート",
@@ -747,7 +747,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x69",
+    "PartNumber": "4069",
     "Category": "01_buffers_inverters",
     "Description": "Hex inverter (unbuffered)",
     "Description_JP": "6回路インバータ（アンバッファ）",
@@ -758,7 +758,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x70",
+    "PartNumber": "4070",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
@@ -769,7 +769,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x71",
+    "PartNumber": "4071",
     "Category": "03_nor_or_gates",
     "Description": "Quad 2-input OR gate",
     "Description_JP": "4回路2入力ORゲート",
@@ -780,7 +780,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x72",
+    "PartNumber": "4072",
     "Category": "03_nor_or_gates",
     "Description": "Dual 4-input OR gate",
     "Description_JP": "2回路4入力ORゲート",
@@ -795,7 +795,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番。第1ゲートの入力は2～5番。推奨電源はCD4072BEが3～18 V、TC74HC4072APが2～6 V。"
   },
   {
-    "PartNumber": "40x73",
+    "PartNumber": "4073",
     "Category": "02_nand_and_gates",
     "Description": "Triple 3-input AND gate",
     "Description_JP": "3回路3入力ANDゲート",
@@ -806,7 +806,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x75",
+    "PartNumber": "4075",
     "Category": "03_nor_or_gates",
     "Description": "Triple 3-input OR gate",
     "Description_JP": "3回路3入力ORゲート",
@@ -821,7 +821,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は6・9・10番。1・2・8番の入力は9番出力に対応する。推奨電源はCD4075BEが3～18 V、CD74HC4075Eが2～6 V。"
   },
   {
-    "PartNumber": "40x76",
+    "PartNumber": "4076",
     "Category": "09_registers",
     "Description": "4-bit D-type register with 3-state outputs",
     "Description_JP": "4ビットDレジスタ（3状態出力）",
@@ -832,7 +832,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x77",
+    "PartNumber": "4077",
     "Category": "04_xor_xnor_gates",
     "Description": "Quad exclusive-NOR gate",
     "Description_JP": "4回路XNORゲート",
@@ -843,7 +843,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x78",
+    "PartNumber": "4078",
     "Category": "03_nor_or_gates",
     "Description": "8-input NOR/OR gate",
     "Description_JP": "8入力NOR/ORゲート",
@@ -858,7 +858,7 @@
     "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1番がOR出力、13番がNOR出力。6・8番は未接続。推奨電源はCD4078BEが3～18 V、MM74HC4078Nが2～6 V。"
   },
   {
-    "PartNumber": "40x81",
+    "PartNumber": "4081",
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input AND gate",
     "Description_JP": "4回路2入力ANDゲート",
@@ -869,7 +869,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x82",
+    "PartNumber": "4082",
     "Category": "02_nand_and_gates",
     "Description": "Dual 4-input AND gate",
     "Description_JP": "2回路4入力ANDゲート",
@@ -880,7 +880,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x85",
+    "PartNumber": "4085",
     "Category": "02_nand_and_gates",
     "Description": "Dual 2-wide 2-input AND-OR-Invert gate",
     "Description_JP": "2回路2ワイド2入力AND-OR-インバートゲート",
@@ -891,7 +891,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x86",
+    "PartNumber": "4086",
     "Category": "02_nand_and_gates",
     "Description": "Expandable 4-wide 2-input AND-OR-Invert gate",
     "Description_JP": "拡張可能4ワイド2入力AND-OR-インバートゲート",
@@ -902,7 +902,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x89",
+    "PartNumber": "4089",
     "Category": "14_system_controllers_timing",
     "Description": "Binary rate multiplier",
     "Description_JP": "2進レートマルチプライヤ",
@@ -913,7 +913,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x93",
+    "PartNumber": "4093",
     "Category": "02_nand_and_gates",
     "Description": "Quad 2-input NAND Schmitt trigger",
     "Description_JP": "4回路2入力NANDシュミットトリガ",
@@ -924,7 +924,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x94",
+    "PartNumber": "4094",
     "Category": "09_registers",
     "Description": "8-stage shift-and-store bus register with 3-state outputs",
     "Description_JP": "8段シフト＆ストアバスレジスタ（3状態出力）",
@@ -939,7 +939,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。ストローブ1番、データ2番、クロック3番、出力許可15番。直列出力は9・10番。推奨電源はCD4094BEが3～18 V、CD74HC4094Eが2～6 V。"
   },
   {
-    "PartNumber": "40x95",
+    "PartNumber": "4095",
     "Category": "05_flipflops_latches",
     "Description": "Gated J-K master-slave flip-flop with set and reset, non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力）",
@@ -950,7 +950,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x96",
+    "PartNumber": "4096",
     "Category": "05_flipflops_latches",
     "Description": "Gated J-K master-slave flip-flop with set and reset, inverting and non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力）",
@@ -961,7 +961,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x97",
+    "PartNumber": "4097",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Differential 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動8チャネルアナログマルチプレクサ/デマルチプレクサ",
@@ -972,7 +972,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x98",
+    "PartNumber": "4098",
     "Category": "16_analog_mixed_signal",
     "Description": "Dual retriggerable monostable multivibrator with reset",
     "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
@@ -983,7 +983,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x99",
+    "PartNumber": "4099",
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
@@ -994,7 +994,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x00",
+    "PartNumber": "4500",
     "Category": "99_other",
     "Description": "Industrial control unit (1-bit processor)",
     "Description_JP": "工業用制御ユニット（1ビットプロセッサ）",
@@ -1005,7 +1005,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x02",
+    "PartNumber": "4502",
     "Category": "01_buffers_inverters",
     "Description": "Strobed hex inverter/buffer with 3-state outputs",
     "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
@@ -1016,7 +1016,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x03",
+    "PartNumber": "4503",
     "Category": "01_buffers_inverters",
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
@@ -1027,7 +1027,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x04",
+    "PartNumber": "4504",
     "Category": "01_buffers_inverters",
     "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
     "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
@@ -1038,7 +1038,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x08",
+    "PartNumber": "4508",
     "Category": "05_flipflops_latches",
     "Description": "Dual 4-bit latch with 3-state outputs",
     "Description_JP": "2回路4ビットラッチ（3状態出力）",
@@ -1049,7 +1049,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x10",
+    "PartNumber": "4510",
     "Category": "08_counters",
     "Description": "Presettable BCD up/down counter",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
@@ -1060,7 +1060,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x11",
+    "PartNumber": "4511",
     "Category": "06_encoders_decoders",
     "Description": "BCD-to-7-segment latch/decoder/driver",
     "Description_JP": "BCD→7セグメントラッチ/デコーダ/ドライバ",
@@ -1071,7 +1071,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x12",
+    "PartNumber": "4512",
     "Category": "07_data_selectors_mux_demux",
     "Description": "8-channel data selector with 3-state output",
     "Description_JP": "8チャネルデータセレクタ（3状態出力）",
@@ -1082,7 +1082,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x14",
+    "PartNumber": "4514",
     "Category": "06_encoders_decoders",
     "Description": "4-bit latch/4-to-16 line decoder, outputs high on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がH）",
@@ -1093,7 +1093,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x15",
+    "PartNumber": "4515",
     "Category": "06_encoders_decoders",
     "Description": "4-bit latch/4-to-16 line decoder, outputs low on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がL）",
@@ -1104,7 +1104,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x16",
+    "PartNumber": "4516",
     "Category": "08_counters",
     "Description": "Presettable binary up/down counter",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
@@ -1115,7 +1115,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x17",
+    "PartNumber": "4517",
     "Category": "09_registers",
     "Description": "Dual 64-stage static shift register",
     "Description_JP": "2回路64段スタティックシフトレジスタ",
@@ -1126,7 +1126,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x18",
+    "PartNumber": "4518",
     "Category": "08_counters",
     "Description": "Dual BCD up-counter",
     "Description_JP": "2回路BCDアップカウンタ",
@@ -1137,7 +1137,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x20",
+    "PartNumber": "4520",
     "Category": "08_counters",
     "Description": "Dual binary up-counter",
     "Description_JP": "2回路2進アップカウンタ",
@@ -1148,7 +1148,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x21",
+    "PartNumber": "4521",
     "Category": "08_counters",
     "Description": "24-stage frequency divider with oscillator",
     "Description_JP": "発振回路付き24段分周器",
@@ -1159,7 +1159,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x22",
+    "PartNumber": "4522",
     "Category": "08_counters",
     "Description": "Programmable BCD divide-by-N counter",
     "Description_JP": "プログラマブルBCD N分周カウンタ",
@@ -1170,7 +1170,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x27",
+    "PartNumber": "4527",
     "Category": "14_system_controllers_timing",
     "Description": "BCD rate multiplier",
     "Description_JP": "BCDレートマルチプライヤ",
@@ -1181,7 +1181,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x31",
+    "PartNumber": "4531",
     "Category": "11_error_detection_correction",
     "Description": "12-bit parity tree",
     "Description_JP": "12ビットパリティツリー",
@@ -1192,7 +1192,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x32",
+    "PartNumber": "4532",
     "Category": "06_encoders_decoders",
     "Description": "8-bit priority encoder",
     "Description_JP": "8ビットプライオリティエンコーダ",
@@ -1203,7 +1203,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x36",
+    "PartNumber": "4536",
     "Category": "14_system_controllers_timing",
     "Description": "Programmable timer (24 ripple-binary stages)",
     "Description_JP": "プログラマブルタイマ（24段2進リップル）",
@@ -1214,7 +1214,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x38",
+    "PartNumber": "4538",
     "Category": "16_analog_mixed_signal",
     "Description": "Dual precision retriggerable/resettable monostable multivibrator",
     "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",
@@ -1225,7 +1225,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x41",
+    "PartNumber": "4541",
     "Category": "14_system_controllers_timing",
     "Description": "Programmable timer with RC oscillator",
     "Description_JP": "プログラマブルタイマ（RC発振回路内蔵）",
@@ -1236,7 +1236,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x43",
+    "PartNumber": "4543",
     "Category": "06_encoders_decoders",
     "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
     "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
@@ -1247,7 +1247,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x53",
+    "PartNumber": "4553",
     "Category": "08_counters",
     "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
     "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
@@ -1258,7 +1258,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x54",
+    "PartNumber": "4554",
     "Category": "10_arithmetic",
     "Description": "2-bit by 2-bit parallel binary multiplier",
     "Description_JP": "2ビット×2ビット並列2進乗算器",
@@ -1269,7 +1269,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x55",
+    "PartNumber": "4555",
     "Category": "06_encoders_decoders",
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
@@ -1280,7 +1280,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x56",
+    "PartNumber": "4556",
     "Category": "06_encoders_decoders",
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs low on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がL）",
@@ -1291,7 +1291,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x72",
+    "PartNumber": "4572",
     "Category": "01_buffers_inverters",
     "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
     "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
@@ -1302,7 +1302,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x80",
+    "PartNumber": "4580",
     "Category": "12_memory_storage",
     "Description": "4 x 4 multiport register with 3-state outputs",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力）",
@@ -1313,7 +1313,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x84",
+    "PartNumber": "4584",
     "Category": "01_buffers_inverters",
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
@@ -1324,7 +1324,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "45x85",
+    "PartNumber": "4585",
     "Category": "10_arithmetic",
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
@@ -1335,7 +1335,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "47x24",
+    "PartNumber": "4724",
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
@@ -1346,7 +1346,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x100",
+    "PartNumber": "40100",
     "Category": "09_registers",
     "Description": "32-stage static left/right shift register",
     "Description_JP": "32段スタティック左右シフトレジスタ",
@@ -1357,7 +1357,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x101",
+    "PartNumber": "40101",
     "Category": "11_error_detection_correction",
     "Description": "9-bit parity generator/checker",
     "Description_JP": "9ビットパリティジェネレータ/チェッカ",
@@ -1368,7 +1368,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x102",
+    "PartNumber": "40102",
     "Category": "08_counters",
     "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
@@ -1383,7 +1383,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCDカウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40102BEが3～18 V、CD74HC40102Eが2～6 V。"
   },
   {
-    "PartNumber": "40x103",
+    "PartNumber": "40103",
     "Category": "08_counters",
     "Description": "8-stage presettable synchronous down counter, 8-bit binary",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
@@ -1398,7 +1398,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。2進カウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40103BEが3～18 V、CD74HC40103Eが2～6 V。"
   },
   {
-    "PartNumber": "40x104",
+    "PartNumber": "40104",
     "Category": "09_registers",
     "Description": "4-bit bidirectional universal shift register with 3-state outputs",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ（3状態出力）",
@@ -1413,7 +1413,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。出力制御1番、右・左シフト用直列入力は2・7番、クロック11番。推奨電源はCD40104BEが3～18 V、CD74HC40104Eが2～6 V。"
   },
   {
-    "PartNumber": "40x105",
+    "PartNumber": "40105",
     "Category": "12_memory_storage",
     "Description": "4-bit by 16-word FIFO register",
     "Description_JP": "4ビット×16ワードFIFOレジスタ",
@@ -1428,7 +1428,7 @@
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は3ステート制御、15番はシフトアウト。4000側は15番がLのときに1番をHからLへ変えると先頭語を失う。HC側ではシフトアウトが独立し、この制約がない。推奨電源はCD40105BEが3～18 V、CD74HC40105Eが2～6 V。"
   },
   {
-    "PartNumber": "40x106",
+    "PartNumber": "40106",
     "Category": "01_buffers_inverters",
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
@@ -1439,7 +1439,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x107",
+    "PartNumber": "40107",
     "Category": "02_nand_and_gates",
     "Description": "Dual 2-input NAND buffer/driver with open-drain outputs",
     "Description_JP": "2回路2入力NANDバッファ/ドライバ（オープンドレイン出力）",
@@ -1450,7 +1450,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x108",
+    "PartNumber": "40108",
     "Category": "12_memory_storage",
     "Description": "4 x 4 multiport register with 3-state outputs (3-STATE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力）",
@@ -1461,7 +1461,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x109",
+    "PartNumber": "40109",
     "Category": "01_buffers_inverters",
     "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
     "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",
@@ -1472,7 +1472,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x110",
+    "PartNumber": "40110",
     "Category": "08_counters",
     "Description": "Decade up/down counter with latch and 7-segment display driver",
     "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
@@ -1483,7 +1483,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x117",
+    "PartNumber": "40117",
     "Category": "15_interfaces_links",
     "Description": "Programmable dual 4-bit bus terminator",
     "Description_JP": "プログラマブル2回路4ビットバスターミネータ",
@@ -1494,7 +1494,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x147",
+    "PartNumber": "40147",
     "Category": "06_encoders_decoders",
     "Description": "10-line to 4-line BCD priority encoder",
     "Description_JP": "10→4ライン BCDプライオリティエンコーダ",
@@ -1505,7 +1505,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x160",
+    "PartNumber": "40160",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
@@ -1516,7 +1516,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x161",
+    "PartNumber": "40161",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
@@ -1527,7 +1527,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x162",
+    "PartNumber": "40162",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
@@ -1538,7 +1538,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x163",
+    "PartNumber": "40163",
     "Category": "08_counters",
     "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
@@ -1549,7 +1549,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x174",
+    "PartNumber": "40174",
     "Category": "05_flipflops_latches",
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路Dフリップフロップ",
@@ -1560,7 +1560,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x175",
+    "PartNumber": "40175",
     "Category": "05_flipflops_latches",
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路Dフリップフロップ",
@@ -1571,7 +1571,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x181",
+    "PartNumber": "40181",
     "Category": "10_arithmetic",
     "Description": "4-bit arithmetic logic unit",
     "Description_JP": "4ビット算術論理演算ユニット（ALU）",
@@ -1582,7 +1582,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x182",
+    "PartNumber": "40182",
     "Category": "18_carry_generators",
     "Description": "Look-ahead carry generator",
     "Description_JP": "桁上げ先見ジェネレータ",
@@ -1593,7 +1593,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x192",
+    "PartNumber": "40192",
     "Category": "08_counters",
     "Description": "Presettable BCD up/down counter, dual clock with reset",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
@@ -1604,7 +1604,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x193",
+    "PartNumber": "40193",
     "Category": "08_counters",
     "Description": "Presettable binary up/down counter, dual clock with reset",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",
@@ -1615,7 +1615,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x194",
+    "PartNumber": "40194",
     "Category": "09_registers",
     "Description": "4-bit bidirectional universal shift register",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",
@@ -1626,7 +1626,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x208",
+    "PartNumber": "40208",
     "Category": "12_memory_storage",
     "Description": "4 x 4 multiport register with 3-state outputs (ENABLE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力）",
@@ -1637,7 +1637,7 @@
     "Verified": true
   },
   {
-    "PartNumber": "40x257",
+    "PartNumber": "40257",
     "Category": "07_data_selectors_mux_demux",
     "Description": "Quad 2-line-to-1-line data selector/multiplexer with 3-state outputs",
     "Description_JP": "4回路2→1データセレクタ/マルチプレクサ（3状態出力）",
