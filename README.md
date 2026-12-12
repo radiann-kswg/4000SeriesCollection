@@ -14,7 +14,7 @@
 | 配線を確認する | [照合記録の雛形](usage/checklist.md) · [40x11 の例](usage/parts/40x11/40x11.md) |
 | 展示基板を準備する | [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
 | 74 系の対応品を探す | マスターの `CompatiblePartNumbers` · 姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) |
-| 構造資料や仮想 IC の開発状況を見る | [7400SeriesStructures](https://github.com/radiann-kswg/7400SeriesStructures)（別リポジトリ。4000 系の各型番への対応は個別に確認） |
+| 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/4000SeriesStructure)（サブモジュール 4000SeriesStructure。4000B / 4000UB の内部構造の図と型番ごとの補足） |
 | 個人の入手履歴を付ける | [台帳の雛形](getstarting.example/README.md) |
 
 > **いまの状態（2026-12-12 の初回調査）**
@@ -37,6 +37,12 @@ python scripts/check_overview.py
 ```
 
 マスターの形を検査し、件数（照合済み、レア度あり）を表示します。
+
+回路構造の資料（`structures/`）はサブモジュールです。取得していないときは次を実行します。
+
+```sh
+git submodule update --init
+```
 
 ## 詳しく
 
@@ -115,6 +121,7 @@ python scripts/check_datasheet_sources.py --part 40x11 --cached --page 1
 ├── overview/                 # マスター（140 型番）と、分類ごとの一覧
 ├── datasheets/               # 出典の記録と収集状況（PDF 本体は Git 管理外）
 ├── usage/                    # 型番別ページ、配線の照合記録の雛形
+├── structures/               # 【サブモジュール】回路構造の資料（4000SeriesStructure）
 ├── pcb-demo/                 # 展示基板の準備（型番とパッケージ、KiCad の雛形）
 ├── docs/design/              # 概要の図
 ├── scripts/                  # 検査、一覧の生成、出典の確認、テスト

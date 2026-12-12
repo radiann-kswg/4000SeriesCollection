@@ -105,8 +105,17 @@ CMOS 4000 シリーズ（4000B・4000UB と、同じ番号体系の 4500 番台�
 
 - 対応は両方のマスターに持つ。7400 側の `CompatiblePartNumbers` に `40x02`、こちらの `CompatiblePartNumbers` に `74x4002`。片方を変えたら、もう片方も同じ作業で直す。
 - 突き合わせは `python3 scripts/check_overview.py --crossref <7400 側のマスター>` で行う。
-- 7400SeriesCollection はこのリポジトリを `series4000/` にサブモジュールとして持つ（片方向）。このリポジトリは 7400SeriesCollection も 7400SeriesStructures もサブモジュールにしない（入れ子の重複を避ける）。構造資料は URL で参照する。
+- 7400SeriesCollection はこのリポジトリを `series4000/` にサブモジュールとして持つ（片方向）。このリポジトリは 7400SeriesCollection と 7400SeriesStructures をサブモジュールにしない（入れ子の重複を避ける）。7400 系の構造資料は URL で参照する。
 - 同じ番号でも機能・端子・定格が違うことがある（例: 4061、4046、40105）。置き換えの可否は実型番の資料で照合し、違いは `CompatibilityNotes` に書く。
+
+---
+
+## 回路構造資料（`structures/` サブモジュール）
+
+- `structures/` は別リポジトリ [4000SeriesStructure](https://github.com/radiann-kswg/4000SeriesStructure) の git サブモジュール（片方向。Structure 側はこのリポジトリを持たない）。4000B / 4000UB の内部構造（トランジスタレベルの図、構造の型、型番ごとの補足）を収める。ピン配置・真理値表・定格は引き続き `usage/` が担当する。
+- 参照先は Structure の push 済みの `main` のコミットにする。Structure 側が進んだら、このリポジトリで `structures/` の参照先を進めるコミットを作る。
+- `usage/` から構造を参照するときは `../../../structures/...` への相対リンクを使う。型番別の補足は `structures/parts/{40xNN}.md`。
+- 7400SeriesCollection からは `series4000/structures/` の入れ子になる。7400 側で取得するときは `git submodule update --init --recursive`。
 
 ---
 
