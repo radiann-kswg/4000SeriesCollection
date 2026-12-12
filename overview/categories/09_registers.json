@@ -1,0 +1,118 @@
+[
+  {
+    "PartNumber": "40x14",
+    "Category": "09_registers",
+    "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
+    "Description_JP": "8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x15",
+    "Category": "09_registers",
+    "Description": "Dual 4-stage static shift register, serial input, parallel output",
+    "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4015"
+    ]
+  },
+  {
+    "PartNumber": "40x21",
+    "Category": "09_registers",
+    "Description": "8-stage static shift register, asynchronous parallel or serial input, serial output",
+    "Description_JP": "8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x31",
+    "Category": "09_registers",
+    "Description": "64-stage static shift register",
+    "Description_JP": "64段スタティックシフトレジスタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x34",
+    "Category": "09_registers",
+    "Description": "8-stage bidirectional parallel/serial input/output bus register",
+    "Description_JP": "8段双方向バスレジスタ（パラレル/シリアル入出力）",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x35",
+    "Category": "09_registers",
+    "Description": "4-stage parallel-in/parallel-out shift register with J-K serial inputs and true/complement outputs",
+    "Description_JP": "4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x76",
+    "Category": "09_registers",
+    "Description": "4-bit D-type register with 3-state outputs",
+    "Description_JP": "4ビットDレジスタ（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x94",
+    "Category": "09_registers",
+    "Description": "8-stage shift-and-store bus register with 3-state outputs",
+    "Description_JP": "8段シフト＆ストアバスレジスタ（3状態出力）",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4094"
+    ]
+  },
+  {
+    "PartNumber": "45x17",
+    "Category": "09_registers",
+    "Description": "Dual 64-stage static shift register",
+    "Description_JP": "2回路64段スタティックシフトレジスタ",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x194",
+    "Category": "09_registers",
+    "Description": "4-bit bidirectional universal shift register",
+    "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  }
+]

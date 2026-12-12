@@ -9,5 +9,94 @@
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
     "Verified": true
+  },
+  {
+    "PartNumber": "40x51",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4051"
+    ]
+  },
+  {
+    "PartNumber": "40x52",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 4-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Commons",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4052"
+    ]
+  },
+  {
+    "PartNumber": "40x53",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Triple 2-channel analog multiplexer/demultiplexer",
+    "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Commons",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4053"
+    ]
+  },
+  {
+    "PartNumber": "40x67",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 16-channel analog multiplexer/demultiplexer",
+    "Description_JP": "16チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4067"
+    ]
+  },
+  {
+    "PartNumber": "40x97",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動8チャネルアナログマルチプレクサ/デマルチプレクサ",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x12",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-channel data selector with 3-state output",
+    "Description_JP": "8チャネルデータセレクタ（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x257",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-line-to-1-line data selector/multiplexer with 3-state outputs",
+    "Description_JP": "4回路2→1データセレクタ/マルチプレクサ（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": true
   }
 ]

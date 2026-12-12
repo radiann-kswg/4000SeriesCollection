@@ -1,0 +1,46 @@
+[
+  {
+    "PartNumber": "40x89",
+    "Category": "14_system_controllers_timing",
+    "Description": "Binary rate multiplier",
+    "Description_JP": "2進レートマルチプライヤ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Rate multipliers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x27",
+    "Category": "14_system_controllers_timing",
+    "Description": "BCD rate multiplier",
+    "Description_JP": "BCDレートマルチプライヤ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x36",
+    "Category": "14_system_controllers_timing",
+    "Description": "Programmable timer (24 ripple-binary stages)",
+    "Description_JP": "プログラマブルタイマ（24段2進リップル）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x41",
+    "Category": "14_system_controllers_timing",
+    "Description": "Programmable timer with RC oscillator",
+    "Description_JP": "プログラマブルタイマ（RC発振回路内蔵）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": true
+  }
+]

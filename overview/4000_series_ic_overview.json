@@ -48,25 +48,25 @@
   },
   {
     "PartNumber": "40x07",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "99_other",
+    "Description": "Dual complementary pair plus inverter",
+    "Description_JP": "相補対トランジスタ2組＋インバータ1回路",
     "Rarity": "Normal",
-    "Units": 2,
+    "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Analog/digital",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x08",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "4-bit full adder with parallel carry out",
+    "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x09",
@@ -114,78 +114,78 @@
   },
   {
     "PartNumber": "40x13",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual D-type flip-flop with set and reset",
+    "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
     "Rarity": "Commons",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x14",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
+    "Description_JP": "8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x15",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "Dual 4-stage static shift register, serial input, parallel output",
+    "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4015"
     ]
   },
   {
     "PartNumber": "40x16",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4016"
     ]
   },
   {
     "PartNumber": "40x17",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Decade (Johnson) counter with 10 decoded outputs",
+    "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4017"
     ]
   },
   {
     "PartNumber": "40x18",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable divide-by-N counter (5-stage Johnson)",
+    "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x19",
@@ -200,39 +200,39 @@
   },
   {
     "PartNumber": "40x20",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "14-stage binary ripple counter",
+    "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4020"
     ]
   },
   {
     "PartNumber": "40x21",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "8-stage static shift register, asynchronous parallel or serial input, serial output",
+    "Description_JP": "8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x22",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Octal (Johnson) counter with 8 decoded outputs",
+    "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4022"
     ]
@@ -250,14 +250,14 @@
   },
   {
     "PartNumber": "40x24",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "7-stage binary ripple counter",
+    "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4024"
     ]
@@ -275,50 +275,50 @@
   },
   {
     "PartNumber": "40x26",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
+    "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "7-Segment decoders",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x27",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual J-K master-slave flip-flop with set and reset",
+    "Description_JP": "2回路JKマスタスレーブフリップフロップ（セット・リセット付き）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x28",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-decimal decoder",
+    "Description_JP": "BCD→10進デコーダ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4028"
     ]
   },
   {
     "PartNumber": "40x29",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable up/down counter, binary or BCD-decade",
+    "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x30",
@@ -333,14 +333,14 @@
   },
   {
     "PartNumber": "40x31",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "64-stage static shift register",
+    "Description_JP": "64段スタティックシフトレジスタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x32",
@@ -355,36 +355,36 @@
   },
   {
     "PartNumber": "40x33",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
+    "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "7-Segment decoders",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x34",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "8-stage bidirectional parallel/serial input/output bus register",
+    "Description_JP": "8段双方向バスレジスタ（パラレル/シリアル入出力）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x35",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "4-stage parallel-in/parallel-out shift register with J-K serial inputs and true/complement outputs",
+    "Description_JP": "4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x37",
@@ -410,14 +410,14 @@
   },
   {
     "PartNumber": "40x40",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "12-stage binary ripple counter",
+    "Description_JP": "12段2進リップルカウンタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4040"
     ]
@@ -435,72 +435,72 @@
   },
   {
     "PartNumber": "40x42",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad clocked D latch",
+    "Description_JP": "4回路クロック付きDラッチ",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Latches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x43",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad NOR R/S latch with 3-state outputs",
+    "Description_JP": "4回路NOR型RSラッチ（3状態出力）",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Latches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x44",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad NAND R/S latch with 3-state outputs",
+    "Description_JP": "4回路NAND型RSラッチ（3状態出力）",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Latches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x45",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "21-stage counter with crystal oscillator",
+    "Description_JP": "水晶発振回路付き21段カウンタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x46",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Micropower phase-locked loop with VCO",
+    "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "PLL",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4046"
     ]
   },
   {
     "PartNumber": "40x47",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Low-power monostable/astable multivibrator",
+    "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Timers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x48",
@@ -543,78 +543,78 @@
   },
   {
     "PartNumber": "40x51",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4051"
     ]
   },
   {
     "PartNumber": "40x52",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 4-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4052"
     ]
   },
   {
     "PartNumber": "40x53",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Triple 2-channel analog multiplexer/demultiplexer",
+    "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
     "Units": 3,
     "Pins": 16,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4053"
     ]
   },
   {
     "PartNumber": "40x54",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "4-segment liquid-crystal display driver with strobed latch",
+    "Description_JP": "4セグメント液晶ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "LCD drivers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x55",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment decoder/driver with display-frequency output",
+    "Description_JP": "BCD→7セグメントデコーダ/ドライバ（表示周波数出力付き）",
     "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "LCD drivers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x56",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment decoder/driver with strobed latch",
+    "Description_JP": "BCD→7セグメントデコーダ/ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "LCD drivers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x57",
@@ -629,28 +629,28 @@
   },
   {
     "PartNumber": "40x59",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Programmable divide-by-N counter",
+    "Description_JP": "プログラマブルN分周カウンタ",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4059"
     ]
   },
   {
     "PartNumber": "40x60",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "14-stage ripple-carry binary counter/divider with oscillator",
+    "Description_JP": "発振回路付き14段2進リップルカウンタ",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Timers / Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4060"
     ]
@@ -679,39 +679,39 @@
   },
   {
     "PartNumber": "40x63",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "4-bit magnitude comparator",
+    "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x66",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Commons",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4066"
     ]
   },
   {
     "PartNumber": "40x67",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Single 16-channel analog multiplexer/demultiplexer",
+    "Description_JP": "16チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Analog switches",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4067"
     ]
@@ -801,14 +801,14 @@
   },
   {
     "PartNumber": "40x76",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "4-bit D-type register with 3-state outputs",
+    "Description_JP": "4ビットDレジスタ（3状態出力）",
     "Rarity": "Normal",
-    "Units": 4,
+    "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x77",
@@ -881,14 +881,14 @@
   },
   {
     "PartNumber": "40x89",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "14_system_controllers_timing",
+    "Description": "Binary rate multiplier",
+    "Description_JP": "2進レートマルチプライヤ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Rate multipliers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x93",
@@ -903,14 +903,14 @@
   },
   {
     "PartNumber": "40x94",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "8-stage shift-and-store bus register with 3-state outputs",
+    "Description_JP": "8段シフト＆ストアバスレジスタ（3状態出力）",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4094"
     ]
@@ -939,36 +939,36 @@
   },
   {
     "PartNumber": "40x97",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Differential 8-channel analog multiplexer/demultiplexer",
+    "Description_JP": "差動8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Analog switches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x98",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Dual retriggerable monostable multivibrator with reset",
+    "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Timers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x99",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit addressable latch",
+    "Description_JP": "8ビットアドレス指定ラッチ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Latches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x00",
@@ -983,179 +983,179 @@
   },
   {
     "PartNumber": "45x02",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Strobed hex inverter/buffer with 3-state outputs",
+    "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
     "Rarity": "Normal",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x03",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer with 3-state outputs",
+    "Description_JP": "6回路非反転バッファ（3状態出力）",
     "Rarity": "Normal",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x04",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
+    "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
     "Rarity": "Normal",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Voltage translator",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x08",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Dual 4-bit latch with 3-state outputs",
+    "Description_JP": "2回路4ビットラッチ（3状態出力）",
     "Rarity": "Normal+",
     "Units": 2,
     "Pins": 24,
     "WikipediaCategory": "Latches",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x10",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable BCD up/down counter",
+    "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x11",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment latch/decoder/driver",
+    "Description_JP": "BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Commons",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "7-Segment decoders",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x12",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "8-channel data selector with 3-state output",
+    "Description_JP": "8チャネルデータセレクタ（3状態出力）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x14",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "4-bit latch/4-to-16 line decoder, outputs high on select",
+    "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がH）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x15",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "4-bit latch/4-to-16 line decoder, outputs low on select",
+    "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がL）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x16",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x17",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "Dual 64-stage static shift register",
+    "Description_JP": "2回路64段スタティックシフトレジスタ",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x18",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Dual BCD up-counter",
+    "Description_JP": "2回路BCDアップカウンタ",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x20",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Dual binary up-counter",
+    "Description_JP": "2回路2進アップカウンタ",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x21",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "24-stage frequency divider with oscillator",
+    "Description_JP": "発振回路付き24段分周器",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Timers / Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x22",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Programmable BCD divide-by-N counter",
+    "Description_JP": "プログラマブルBCD N分周カウンタ",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x27",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "14_system_controllers_timing",
+    "Description": "BCD rate multiplier",
+    "Description_JP": "BCDレートマルチプライヤ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x31",
@@ -1170,58 +1170,58 @@
   },
   {
     "PartNumber": "45x32",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "8-bit priority encoder",
+    "Description_JP": "8ビットプライオリティエンコーダ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x36",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "14_system_controllers_timing",
+    "Description": "Programmable timer (24 ripple-binary stages)",
+    "Description_JP": "プログラマブルタイマ（24段2進リップル）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Timers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x38",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Dual precision retriggerable/resettable monostable multivibrator",
+    "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Timers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x41",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "14_system_controllers_timing",
+    "Description": "Programmable timer with RC oscillator",
+    "Description_JP": "プログラマブルタイマ（RC発振回路内蔵）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Timers / Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x43",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
+    "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "LCD drivers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x53",
@@ -1247,36 +1247,36 @@
   },
   {
     "PartNumber": "45x55",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
+    "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
     "Rarity": "Normal+",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x56",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs low on select",
+    "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がL）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x72",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
+    "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
     "Rarity": "Normal+",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x80",
@@ -1291,36 +1291,36 @@
   },
   {
     "PartNumber": "45x84",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex Schmitt-trigger inverter",
+    "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Normal+",
     "Units": 6,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x85",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "4-bit magnitude comparator",
+    "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "47x24",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "8-bit addressable latch",
+    "Description_JP": "8ビットアドレス指定ラッチ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x100",
@@ -1346,28 +1346,28 @@
   },
   {
     "PartNumber": "40x102",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
+    "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x40102"
     ]
   },
   {
     "PartNumber": "40x103",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "8-stage presettable synchronous down counter, 8-bit binary",
+    "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x40103"
     ]
@@ -1388,39 +1388,39 @@
   },
   {
     "PartNumber": "40x105",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "12_memory_storage",
+    "Description": "4-bit by 16-word FIFO register",
+    "Description_JP": "4ビット×16ワードFIFOレジスタ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Memory",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x40105"
     ]
   },
   {
     "PartNumber": "40x106",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex Schmitt-trigger inverter",
+    "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Commons",
     "Units": 6,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x107",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 2-input NAND buffer/driver with open-drain outputs",
+    "Description_JP": "2回路2入力NANDバッファ/ドライバ（オープンドレイン出力）",
     "Rarity": "Normal",
     "Units": 2,
     "Pins": 8,
     "WikipediaCategory": "Logic gates/driver",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x108",
@@ -1435,69 +1435,69 @@
   },
   {
     "PartNumber": "40x109",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
+    "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Voltage translator",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x110",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Decade up/down counter with latch and 7-segment display driver",
+    "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "7-Segment decoders",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x117",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable dual 4-bit bus terminator",
+    "Description_JP": "プログラマブル2回路4ビットバスターミネータ",
     "Rarity": "Normal+",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x147",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "06_encoders_decoders",
+    "Description": "10-line to 4-line BCD priority encoder",
+    "Description_JP": "10→4ライン BCDプライオリティエンコーダ",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x160",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
+    "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x161",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
+    "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x162",
@@ -1523,25 +1523,25 @@
   },
   {
     "PartNumber": "40x174",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Hex D-type flip-flop",
+    "Description_JP": "6回路Dフリップフロップ",
     "Rarity": "Normal",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x175",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Quad D-type flip-flop",
+    "Description_JP": "4回路Dフリップフロップ",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x181",
@@ -1567,36 +1567,36 @@
   },
   {
     "PartNumber": "40x192",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable BCD up/down counter, dual clock with reset",
+    "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x193",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter, dual clock with reset",
+    "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x194",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "4-bit bidirectional universal shift register",
+    "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",
     "Rarity": "Normal+",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x208",
@@ -1611,13 +1611,13 @@
   },
   {
     "PartNumber": "40x257",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad 2-line-to-1-line data selector/multiplexer with 3-state outputs",
+    "Description_JP": "4回路2→1データセレクタ/マルチプレクサ（3状態出力）",
     "Rarity": "Normal",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Multiplexers",
-    "Verified": false
+    "Verified": true
   }
 ]

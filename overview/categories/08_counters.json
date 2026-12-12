@@ -1,0 +1,304 @@
+[
+  {
+    "PartNumber": "40x17",
+    "Category": "08_counters",
+    "Description": "Decade (Johnson) counter with 10 decoded outputs",
+    "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4017"
+    ]
+  },
+  {
+    "PartNumber": "40x18",
+    "Category": "08_counters",
+    "Description": "Presettable divide-by-N counter (5-stage Johnson)",
+    "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x20",
+    "Category": "08_counters",
+    "Description": "14-stage binary ripple counter",
+    "Description_JP": "14段2進リップルカウンタ",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4020"
+    ]
+  },
+  {
+    "PartNumber": "40x22",
+    "Category": "08_counters",
+    "Description": "Octal (Johnson) counter with 8 decoded outputs",
+    "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4022"
+    ]
+  },
+  {
+    "PartNumber": "40x24",
+    "Category": "08_counters",
+    "Description": "7-stage binary ripple counter",
+    "Description_JP": "7段2進リップルカウンタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4024"
+    ]
+  },
+  {
+    "PartNumber": "40x26",
+    "Category": "08_counters",
+    "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
+    "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x29",
+    "Category": "08_counters",
+    "Description": "Presettable up/down counter, binary or BCD-decade",
+    "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x33",
+    "Category": "08_counters",
+    "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
+    "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x40",
+    "Category": "08_counters",
+    "Description": "12-stage binary ripple counter",
+    "Description_JP": "12段2進リップルカウンタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4040"
+    ]
+  },
+  {
+    "PartNumber": "40x45",
+    "Category": "08_counters",
+    "Description": "21-stage counter with crystal oscillator",
+    "Description_JP": "水晶発振回路付き21段カウンタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x59",
+    "Category": "08_counters",
+    "Description": "Programmable divide-by-N counter",
+    "Description_JP": "プログラマブルN分周カウンタ",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4059"
+    ]
+  },
+  {
+    "PartNumber": "40x60",
+    "Category": "08_counters",
+    "Description": "14-stage ripple-carry binary counter/divider with oscillator",
+    "Description_JP": "発振回路付き14段2進リップルカウンタ",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4060"
+    ]
+  },
+  {
+    "PartNumber": "45x10",
+    "Category": "08_counters",
+    "Description": "Presettable BCD up/down counter",
+    "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x16",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter",
+    "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x18",
+    "Category": "08_counters",
+    "Description": "Dual BCD up-counter",
+    "Description_JP": "2回路BCDアップカウンタ",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x20",
+    "Category": "08_counters",
+    "Description": "Dual binary up-counter",
+    "Description_JP": "2回路2進アップカウンタ",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x21",
+    "Category": "08_counters",
+    "Description": "24-stage frequency divider with oscillator",
+    "Description_JP": "発振回路付き24段分周器",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x22",
+    "Category": "08_counters",
+    "Description": "Programmable BCD divide-by-N counter",
+    "Description_JP": "プログラマブルBCD N分周カウンタ",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x102",
+    "Category": "08_counters",
+    "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
+    "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x40102"
+    ]
+  },
+  {
+    "PartNumber": "40x103",
+    "Category": "08_counters",
+    "Description": "8-stage presettable synchronous down counter, 8-bit binary",
+    "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x40103"
+    ]
+  },
+  {
+    "PartNumber": "40x110",
+    "Category": "08_counters",
+    "Description": "Decade up/down counter with latch and 7-segment display driver",
+    "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x160",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
+    "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x161",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
+    "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x192",
+    "Category": "08_counters",
+    "Description": "Presettable BCD up/down counter, dual clock with reset",
+    "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x193",
+    "Category": "08_counters",
+    "Description": "Presettable binary up/down counter, dual clock with reset",
+    "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  }
+]

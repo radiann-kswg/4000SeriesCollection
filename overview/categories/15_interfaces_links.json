@@ -1,0 +1,13 @@
+[
+  {
+    "PartNumber": "40x117",
+    "Category": "15_interfaces_links",
+    "Description": "Programmable dual 4-bit bus terminator",
+    "Description_JP": "プログラマブル2回路4ビットバスターミネータ",
+    "Rarity": "Normal+",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "",
+    "Verified": true
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "PartNumber": "40x16",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4016"
+    ]
+  },
+  {
+    "PartNumber": "40x46",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Micropower phase-locked loop with VCO",
+    "Description_JP": "低消費電力PLL（VCO内蔵）",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "PLL",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4046"
+    ]
+  },
+  {
+    "PartNumber": "40x47",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Low-power monostable/astable multivibrator",
+    "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Timers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x66",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Quad bilateral analog switch",
+    "Description_JP": "4回路双方向アナログスイッチ",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Analog switches",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4066"
+    ]
+  },
+  {
+    "PartNumber": "40x98",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Dual retriggerable monostable multivibrator with reset",
+    "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x38",
+    "Category": "16_analog_mixed_signal",
+    "Description": "Dual precision retriggerable/resettable monostable multivibrator",
+    "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": true
+  }
+]

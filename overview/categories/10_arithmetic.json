@@ -1,0 +1,35 @@
+[
+  {
+    "PartNumber": "40x08",
+    "Category": "10_arithmetic",
+    "Description": "4-bit full adder with parallel carry out",
+    "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x63",
+    "Category": "10_arithmetic",
+    "Description": "4-bit magnitude comparator",
+    "Description_JP": "4ビット大小比較器",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x85",
+    "Category": "10_arithmetic",
+    "Description": "4-bit magnitude comparator",
+    "Description_JP": "4ビット大小比較器",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  }
+]

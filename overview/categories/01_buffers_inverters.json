@@ -70,5 +70,82 @@
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
     "Verified": true
+  },
+  {
+    "PartNumber": "45x02",
+    "Category": "01_buffers_inverters",
+    "Description": "Strobed hex inverter/buffer with 3-state outputs",
+    "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x03",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer with 3-state outputs",
+    "Description_JP": "6回路非反転バッファ（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x04",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
+    "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Voltage translator",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x72",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
+    "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
+    "Rarity": "Normal+",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x84",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex Schmitt-trigger inverter",
+    "Description_JP": "6回路シュミットトリガインバータ",
+    "Rarity": "Normal+",
+    "Units": 6,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x106",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex Schmitt-trigger inverter",
+    "Description_JP": "6回路シュミットトリガインバータ",
+    "Rarity": "Commons",
+    "Units": 6,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x109",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
+    "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Voltage translator",
+    "Verified": true
   }
 ]

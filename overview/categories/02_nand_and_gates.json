@@ -108,5 +108,16 @@
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
     "Verified": true
+  },
+  {
+    "PartNumber": "40x107",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 2-input NAND buffer/driver with open-drain outputs",
+    "Description_JP": "2回路2入力NANDバッファ/ドライバ（オープンドレイン出力）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 8,
+    "WikipediaCategory": "Logic gates/driver",
+    "Verified": true
   }
 ]
