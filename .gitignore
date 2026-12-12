@@ -1,0 +1,18 @@
+.[pP]rivate/
+.[tT]emp/
+
+# 手元のデータシート（PDF は公開しない。参照情報は datasheets/datasheet_sources.json に書く）
+datasheets/_download/
+datasheets/**/*.pdf
+datasheets/**/*.PDF
+datasheets/.cache/
+
+# 私物の台帳（入手履歴・購入計画・ウィッシュリスト）。追跡しない。雛形は getstarting.example/
+getstarting/
+
+.history/
+*_temp.json
+.DS_Store
+**/__pycache__/
+*.pyc
+.venv/
