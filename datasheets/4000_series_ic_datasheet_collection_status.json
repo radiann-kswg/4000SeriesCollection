@@ -1,0 +1,794 @@
+[
+  {
+    "PartNumber": "40x00",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x01",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4001BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x02",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4002BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x06",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x07",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4007UBE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x08",
+    "GottenItems_MakerOfDataSheet": {
+      "MC14008BDR2G": "onsemi"
+    }
+  },
+  {
+    "PartNumber": "40x09",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4009UBE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x10",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4010BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x11",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4011BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x12",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4012BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x13",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4013BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x14",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4014BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x15",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4015BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x16",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4016BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x17",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4017BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x18",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4018BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x19",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4019BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x20",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4020BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x21",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4021BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x22",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4022BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x23",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4023BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x24",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4024BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x25",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4025BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x26",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4026BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x27",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4027BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x28",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4028BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x29",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4029BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x30",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4030BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x31",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4031BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x33",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4033BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x34",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4034BM": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x35",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4035BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x40",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4040BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x41",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4041UBE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x42",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4042BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x43",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4043BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x44",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4044BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x45",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4045BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x46",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4046BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x47",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4047BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x48",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4048BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x49",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4049UBE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x50",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4050BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x51",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4051BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x52",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4052BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x53",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4053BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x54",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4054BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x55",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4055BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x56",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4056BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x57",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x59",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4059AM": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x60",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4060BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x61",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x62",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x63",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4063BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x66",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4066BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x67",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4067BM96": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x68",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4068BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x69",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4069UBE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x70",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4070BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x71",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4071BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x72",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4072BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x73",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4073BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x75",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4075BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x76",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4076BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x77",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4077BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x78",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4078BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x81",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4081BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x82",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4082BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x85",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4085BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x86",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4086BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x89",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4089BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x93",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4093BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x94",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4094BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x95",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x96",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x97",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4097BM": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x98",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4098BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x99",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4099BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x00",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "45x02",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4502BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x03",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4503BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x04",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4504BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x08",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4508BM96": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x10",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4510BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x11",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4511BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x12",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4512BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x14",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4514BM96": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x15",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4515BM96": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x16",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4516BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x17",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4517BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x18",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4518BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x20",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4520BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x21",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4521BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x22",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4522BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x27",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4527BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x31",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "45x32",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4532BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x36",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4536BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x38",
+    "GottenItems_MakerOfDataSheet": {
+      "CD14538BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x41",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4541BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x43",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4543BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x53",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "45x54",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "45x55",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4555BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x56",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4556BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "45x72",
+    "GottenItems_MakerOfDataSheet": {
+      "MC14572UBDG": "onsemi"
+    }
+  },
+  {
+    "PartNumber": "45x80",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "45x84",
+    "GottenItems_MakerOfDataSheet": {
+      "MC14584BDG": "onsemi"
+    }
+  },
+  {
+    "PartNumber": "45x85",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4585BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "47x24",
+    "GottenItems_MakerOfDataSheet": {
+      "CD4724BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x100",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x101",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x102",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40102BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x103",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40103BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x104",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x105",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40105BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x106",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40106BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x107",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40107BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x108",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x109",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40109BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x110",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40110BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x117",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40117BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x147",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40147BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x160",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40160BF3A": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x161",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40161BPWR": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x162",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x163",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x174",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40174BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x175",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40175BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x181",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x182",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x192",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40192BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x193",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40193BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x194",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40194BE": "TI(TexasInstruments)"
+    }
+  },
+  {
+    "PartNumber": "40x208",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "40x257",
+    "GottenItems_MakerOfDataSheet": {
+      "CD40257BE": "TI(TexasInstruments)"
+    }
+  }
+]

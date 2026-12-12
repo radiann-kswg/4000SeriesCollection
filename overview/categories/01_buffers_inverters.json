@@ -1,0 +1,74 @@
+[
+  {
+    "PartNumber": "40x09",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverting buffer/converter (unbuffered)",
+    "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x10",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x41",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad true/complement buffer (unbuffered)",
+    "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x49",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverting buffer/converter (unbuffered)",
+    "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
+    "Rarity": "Commons",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4049"
+    ]
+  },
+  {
+    "PartNumber": "40x50",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
+    "Rarity": "Commons",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4050"
+    ]
+  },
+  {
+    "PartNumber": "40x69",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter (unbuffered)",
+    "Description_JP": "6回路インバータ（アンバッファ）",
+    "Rarity": "Commons",
+    "Units": 6,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

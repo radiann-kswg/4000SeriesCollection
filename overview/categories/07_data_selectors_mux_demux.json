@@ -1,0 +1,13 @@
+[
+  {
+    "PartNumber": "40x19",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad AND/OR select gate",
+    "Description_JP": "4回路AND/ORセレクトゲート",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

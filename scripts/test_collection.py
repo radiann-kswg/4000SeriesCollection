@@ -1,0 +1,90 @@
+import hashlib
+import json
+import tempfile
+import unittest
+import re
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
+
+from check_datasheet_sources import verify
+from check_overview import check, crossref
+from sync_collection import ROOT, STATUS, load, outputs, sync, validate
+
+
+class CollectionTest(unittest.TestCase):
+    def setUp(self):
+        self.items, self.sources = load()
+
+    def test_parts_and_ratings(self):
+        self.assertTrue(all(i["Rarity"] for i in self.items))
+        self.assertTrue(check([dict(self.items[0], Rarity="Unknown")]))
+        self.assertTrue(check(self.items[:2][::-1]))
+        self.assertTrue(check(self.items[:1] * 2))
+
+    def test_crossref(self):
+        sibling = ROOT.parent / "7400SeriesCollection/overview/7400_series_ic_overview.json"
+        if not sibling.exists():
+            self.skipTest("7400側の作業コピーなし")
+        errors, count = crossref(self.items, sibling)
+        self.assertEqual(errors, [])
+        self.assertGreater(count, 0)
+
+    def test_partition_and_sources(self):
+        files = dict(outputs(self.items, self.sources))
+        groups = [i for path, text in files.items() if path.parent == Path("overview/categories")
+                  for i in json.loads(text)]
+        self.assertCountEqual(self.items, groups)
+        self.assertEqual([i["PartNumber"] for i in self.items],
+                         [i["PartNumber"] for i in json.loads(files[STATUS])])
+        for path, expected in files.items():
+            self.assertEqual((ROOT / path).read_text(encoding="utf-8"), expected, path)
+
+    def test_unverified(self):
+        item = dict(self.items[0], Verified=False, Description_JP="非表示の仮説")
+        pages = dict(outputs([item], {}))
+        self.assertIn(Path("overview/categories/_unverified.json"), pages)
+        for path, text in pages.items():
+            if path.suffix == ".md":
+                self.assertNotIn("非表示の仮説", text)
+        with self.assertRaises(ValueError):
+            validate([dict(item, Verified=True)], [])
+
+    def test_sources(self):
+        pn = next(iter(self.sources))
+        record = {"PartNumber": pn, "Sources": self.sources[pn]}
+        with self.assertRaises(ValueError):
+            validate(self.items, [record, record])
+        with self.assertRaises(ValueError):
+            validate(self.items, [dict(record, PartNumber="40x999")])
+        with self.assertRaises(ValueError):
+            validate(self.items, [dict(record, Sources=[dict(record["Sources"][0], Sha256="")])])
+
+    def test_hash_and_format(self):
+        data = b"%PDF-test"
+        expected = hashlib.sha256(data).hexdigest()
+        verify(data, expected)
+        with self.assertRaises(ValueError):
+            verify(data + b"x", expected)
+        with self.assertRaises(ValueError):
+            verify(b"html", hashlib.sha256(b"html").hexdigest())
+
+    def test_sync_preserves_notes(self):
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            base = Path(tmp)
+            items = self.items[:1]
+            notes = base / "usage/parts" / items[0]["PartNumber"] / "verification.md"
+            notes.parent.mkdir(parents=True)
+            notes.write_text("memo", encoding="utf-8")
+            self.assertTrue(sync(base, items, self.sources))
+            self.assertFalse((base / STATUS).exists())
+            self.assertFalse(sync(base, items, self.sources, apply=True))
+            self.assertFalse(sync(base, items, self.sources))
+            self.assertEqual(notes.read_text(encoding="utf-8"), "memo")
+
+    def test_links(self):
+        for path in [ROOT / "README.md", ROOT / "pcb-demo/README.md",
+                     *(ROOT / p for p, _ in outputs(self.items, self.sources) if p.suffix == ".md")]:
+            for url in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
+                if not url.startswith(("http:", "https:", "#")):
+                    self.assertTrue((path.parent / url.split("#")[0]).exists(), (path, url))

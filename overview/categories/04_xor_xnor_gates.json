@@ -1,0 +1,35 @@
+[
+  {
+    "PartNumber": "40x30",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x70",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x77",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-NOR gate",
+    "Description_JP": "4回路XNORゲート",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

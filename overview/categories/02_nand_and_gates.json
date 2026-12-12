@@ -1,0 +1,112 @@
+[
+  {
+    "PartNumber": "40x11",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x12",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x23",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x68",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND/AND gate",
+    "Description_JP": "8入力NAND/ANDゲート",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x73",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input AND gate",
+    "Description_JP": "3回路3入力ANDゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x81",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x82",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input AND gate",
+    "Description_JP": "2回路4入力ANDゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x85",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 2-wide 2-input AND-OR-Invert gate",
+    "Description_JP": "2回路2ワイド2入力AND-OR-インバートゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x86",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable 4-wide 2-input AND-OR-Invert gate",
+    "Description_JP": "拡張可能4ワイド2入力AND-OR-インバートゲート",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x93",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND Schmitt trigger",
+    "Description_JP": "4回路2入力NANDシュミットトリガ",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

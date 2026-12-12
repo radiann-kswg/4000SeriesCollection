@@ -1,0 +1,13 @@
+[
+  {
+    "PartNumber": "40x48",
+    "Category": "99_other",
+    "Description": "Multifunction expandable 8-input gate, 3-state output",
+    "Description_JP": "機能切替式の拡張可能8入力ゲート（3状態出力）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

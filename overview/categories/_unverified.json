@@ -1,0 +1,1297 @@
+[
+  {
+    "PartNumber": "40x00",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x06",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x07",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Analog/digital",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x08",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x13",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x14",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x15",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4015"
+    ]
+  },
+  {
+    "PartNumber": "40x16",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4016"
+    ]
+  },
+  {
+    "PartNumber": "40x17",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4017"
+    ]
+  },
+  {
+    "PartNumber": "40x18",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x20",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4020"
+    ]
+  },
+  {
+    "PartNumber": "40x21",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x22",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4022"
+    ]
+  },
+  {
+    "PartNumber": "40x24",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4024"
+    ]
+  },
+  {
+    "PartNumber": "40x26",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x27",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x28",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4028"
+    ]
+  },
+  {
+    "PartNumber": "40x29",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x31",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x32",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x33",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x34",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x35",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x37",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x38",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x40",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4040"
+    ]
+  },
+  {
+    "PartNumber": "40x42",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Latches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x43",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Latches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x44",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Latches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x45",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x46",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "PLL",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4046"
+    ]
+  },
+  {
+    "PartNumber": "40x47",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Timers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x51",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4051"
+    ]
+  },
+  {
+    "PartNumber": "40x52",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4052"
+    ]
+  },
+  {
+    "PartNumber": "40x53",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4053"
+    ]
+  },
+  {
+    "PartNumber": "40x54",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "LCD drivers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x55",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "LCD drivers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x56",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "LCD drivers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x57",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 28,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x59",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4059"
+    ]
+  },
+  {
+    "PartNumber": "40x60",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4060"
+    ]
+  },
+  {
+    "PartNumber": "40x61",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Memory",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x62",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x63",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x66",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4066"
+    ]
+  },
+  {
+    "PartNumber": "40x67",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4067"
+    ]
+  },
+  {
+    "PartNumber": "40x76",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x89",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Rate multipliers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x94",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x4094"
+    ]
+  },
+  {
+    "PartNumber": "40x95",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x96",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x97",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Analog switches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x98",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x99",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Latches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x00",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x02",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x03",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x04",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Voltage translator",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x08",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 2,
+    "Pins": 24,
+    "WikipediaCategory": "Latches",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x10",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x11",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x12",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x14",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x15",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x16",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x17",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x18",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x20",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x21",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x22",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x27",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x31",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x32",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x36",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x38",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Timers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x41",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Timers / Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x43",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "LCD drivers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x53",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x54",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x55",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x56",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x72",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x80",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x84",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 6,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "45x85",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "47x24",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x100",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x101",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x102",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x40102"
+    ]
+  },
+  {
+    "PartNumber": "40x103",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x40103"
+    ]
+  },
+  {
+    "PartNumber": "40x104",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x40104"
+    ]
+  },
+  {
+    "PartNumber": "40x105",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Memory",
+    "Verified": false,
+    "CompatiblePartNumbers": [
+      "74x40105"
+    ]
+  },
+  {
+    "PartNumber": "40x106",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Commons",
+    "Units": 6,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x107",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 8,
+    "WikipediaCategory": "Logic gates/driver",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x108",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x109",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Voltage translator",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x110",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "7-Segment decoders",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x117",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x147",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x160",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x161",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x162",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x163",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x174",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 6,
+    "Pins": 16,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x175",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x181",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x182",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x192",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x193",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x194",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x208",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": false
+  },
+  {
+    "PartNumber": "40x257",
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 16,
+    "WikipediaCategory": "Multiplexers",
+    "Verified": false
+  }
+]

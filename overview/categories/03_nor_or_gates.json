@@ -1,0 +1,91 @@
+[
+  {
+    "PartNumber": "40x01",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x02",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4002"
+    ]
+  },
+  {
+    "PartNumber": "40x25",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input NOR gate",
+    "Description_JP": "3回路3入力NORゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x71",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input OR gate",
+    "Description_JP": "4回路2入力ORゲート",
+    "Rarity": "Commons",
+    "Units": 4,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x72",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input OR gate",
+    "Description_JP": "2回路4入力ORゲート",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4072"
+    ]
+  },
+  {
+    "PartNumber": "40x75",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input OR gate",
+    "Description_JP": "3回路3入力ORゲート",
+    "Rarity": "Normal",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4075"
+    ]
+  },
+  {
+    "PartNumber": "40x78",
+    "Category": "03_nor_or_gates",
+    "Description": "8-input NOR/OR gate",
+    "Description_JP": "8入力NOR/ORゲート",
+    "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x4078"
+    ]
+  }
+]
