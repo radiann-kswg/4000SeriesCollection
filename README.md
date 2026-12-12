@@ -2,7 +2,7 @@
 
 CMOS 4000 シリーズの型番から、小口での入手性、メーカー資料、配線の確認先を探せます。**[型番一覧を開く](usage/index.md)**
 
-![汎用型番40x11から分類とレア度、メーカー資料、配線の確認、展示基板の準備をたどる](docs/design/collection.svg)
+![汎用型番から機能・レア度・資料・74系の対応品をたどる](docs/design/images/collection_features.png)
 
 ## どこから調べるか
 
@@ -32,6 +32,8 @@ CMOS 4000 シリーズの型番から、小口での入手性、メーカー資�
 
 74HC4051 などの74系品は姉妹リポジトリが管理します。対応候補は双方の `CompatiblePartNumbers` に記録しています。同番号でも機能・端子・定格が異なることがあり、例えば4061は対応に含めていません。
 
+![40x02 と 74x4002 を例にした互換番号の相互参照と、予定しているサブモジュールの向き](docs/design/images/series7400_link.png)
+
 ## データの更新と検査
 
 Python 3.10 以降でリポジトリのルートから実行します。通常の検査と一覧生成には標準ライブラリだけを使います。
@@ -50,7 +52,9 @@ python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/740
 
 [作業規則](AGENTS.md)に従ってマスターと出典を編集し、`python scripts/sync_collection.py --apply` で分類別JSON、収集状況、型番別ページ、usageとpcb-demoの目次を更新します。引数なしでは差分を表示します。手書きの配線記録は型番別ページの隣に `verification.md` として残します。分類が変わっても `usage/parts/{汎用型番}/` は移動しません。
 
-### メーカー資料を確かめる
+<details>
+<summary>メーカー資料の取得とページの目視確認</summary>
+
 
 ```sh
 python scripts/check_datasheet_sources.py --part 40x11 --download
@@ -65,6 +69,8 @@ python scripts/check_datasheet_sources.py --part 40x11 --cached
 python -m pip install pymupdf
 python scripts/check_datasheet_sources.py --part 40x11 --cached --page 1
 ```
+
+</details>
 
 ## ライセンス
 
