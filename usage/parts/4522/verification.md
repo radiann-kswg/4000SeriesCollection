@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4522　計数を止めて再開する](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。CLOCK(6)、CLOCK INHIBIT(4)、MASTER RESET(10)、ゼロ検出(12) → PRESET ENABLE(3)。
 - **操作と期待結果**　単段ではゼロ検出出力を PRESET ENABLE に帰還し、有効な BCD 値で起動する。CLOCK INHIBIT を H にすると計数が止まり、解除すると再開する。
 - **確認のポイント**　ゼロ検出の繰り返しを測る。MASTER RESET は非同期で働くので、計数中に変化していないかを見る。

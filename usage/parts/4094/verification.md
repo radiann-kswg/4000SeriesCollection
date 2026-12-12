@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4094　転送と出力更新を分ける](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。DATA(2)、CLOCK(3)、STROBE(1)、OUTPUT ENABLE(15) → Q1(4)、Q8(11)。
 - **操作と期待結果**　OUTPUT ENABLE=H とし STROBE=L の間にデータを8回の立ち上がりで送る。クロック停止後に STROBE を H にすると並列出力が更新される。
 - **確認のポイント**　STROBE=H のまま次のデータを送ると途中経過も見える。更新後は L に戻す。

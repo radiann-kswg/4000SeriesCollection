@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4099　指定した1ビットの更新](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。RESET(2)、DATA(3)、WRITE DISABLE(4)、A0〜A2(5〜7) → Q3(12)。
 - **操作と期待結果**　RESET と WRITE DISABLE をともに H にして消去する。RESET を L にし、アドレス3と DATA=H を設定して WRITE DISABLE を L → H と操作する。出力3だけが H で残る。
 - **確認のポイント**　次のアドレスは書き込み禁止中に変える。RESET=H のまま書き込むと非選択ビットが消去される。

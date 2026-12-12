@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4502　反転と固定とバス解放](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。OUTPUT DISABLE(4)、INHIBIT(12)、D1(3) → Q1(5)。
 - **操作と期待結果**　OUTPUT DISABLE=L、INHIBIT=L で入力を反転して出す。INHIBIT を H にすると全出力 L。OUTPUT DISABLE を H にすると全出力が高インピーダンスになる。
 - **確認のポイント**　L と解放は外部プルアップを用いて見分ける。負荷条件とシンク電流を先に確認する。

@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4026　消灯中も数え続ける](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。CLOCK(1)、CLOCK INHIBIT(2)、DISPLAY ENABLE IN(3)、RESET(15)。
 - **操作と期待結果**　RESET を H → L、CLOCK INHIBIT を L、DISPLAY ENABLE IN を H にする。表示0から1回立ち上げて1に進め、表示だけを無効にしてさらに1回送る。再表示で2を確認する。
 - **確認のポイント**　消灯時の判定は a〜g を使う。独立した UNGATED C 出力を通常の c と混同しない。

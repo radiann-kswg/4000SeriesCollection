@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4029　9の次を十進と二進で比較](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。PRESET ENABLE(1)、CARRY IN(5)、BINARY/DECADE(9)、UP/DOWN(10)、CLOCK(15) → Q1(6)、Q4(2)。
 - **操作と期待結果**　JAM で9を設定後、PRESET ENABLE と CARRY IN を L、UP/DOWN を H にする。次の立ち上がりで BINARY/DECADE=L なら0、H なら10。
 - **確認のポイント**　モードを変えて比較するたびに9を再設定する。CARRY IN が H のままでは計数しない。

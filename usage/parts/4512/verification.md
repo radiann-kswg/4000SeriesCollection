@@ -15,6 +15,8 @@
 
 ## 動作確認
 
+![4512　出力の固定と解放](operation.png)
+
 - **主な端子**　VDD(16)、VSS(8)。D5(6)、INHIBIT(10)、A(11)・B(12)・C(13)、3-STATE DISABLE(15) → 出力(14)。
 - **操作と期待結果**　INHIBIT と 3-STATE DISABLE を L として CBA=101 で D5 を選ぶ。D5 を H にし、INHIBIT だけ H にすると出力は L に下がる。
 - **確認のポイント**　3-STATE DISABLE を H にすれば高インピーダンス。INHIBIT だけではバスを解放できない。
