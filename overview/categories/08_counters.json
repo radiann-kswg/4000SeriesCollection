@@ -226,6 +226,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "45x53",
+    "Category": "08_counters",
+    "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
+    "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x102",
     "Category": "08_counters",
     "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
@@ -283,6 +294,28 @@
     "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x162",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
+    "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Counters",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x163",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
+    "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",

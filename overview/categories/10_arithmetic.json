@@ -11,11 +11,55 @@
     "Verified": true
   },
   {
+    "PartNumber": "40x32",
+    "Category": "10_arithmetic",
+    "Description": "Triple serial adder, positive logic",
+    "Description_JP": "3回路シリアル加算器（正論理）",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x38",
+    "Category": "10_arithmetic",
+    "Description": "Triple serial adder, negative logic",
+    "Description_JP": "3回路シリアル加算器（負論理）",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x57",
+    "Category": "10_arithmetic",
+    "Description": "4-bit arithmetic logic unit (LSI)",
+    "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 28,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x63",
     "Category": "10_arithmetic",
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x54",
+    "Category": "10_arithmetic",
+    "Description": "2-bit by 2-bit parallel binary multiplier",
+    "Description_JP": "2ビット×2ビット並列2進乗算器",
+    "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
@@ -29,6 +73,17 @@
     "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x181",
+    "Category": "10_arithmetic",
+    "Description": "4-bit arithmetic logic unit",
+    "Description_JP": "4ビット算術論理演算ユニット（ALU）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
     "WikipediaCategory": "Math",
     "Verified": true
   }

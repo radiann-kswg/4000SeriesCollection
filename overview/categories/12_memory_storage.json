@@ -1,5 +1,27 @@
 [
   {
+    "PartNumber": "40x61",
+    "Category": "12_memory_storage",
+    "Description": "256-word by 1-bit static RAM",
+    "Description_JP": "256ワード×1ビットスタティックRAM",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Memory",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x80",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x105",
     "Category": "12_memory_storage",
     "Description": "4-bit by 16-word FIFO register",
@@ -13,5 +35,27 @@
       "74x40105"
     ],
     "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は3ステート制御、15番はシフトアウト。4000側は15番がLのときに1番をHからLへ変えると先頭語を失う。HC側ではシフトアウトが独立し、この制約がない。推奨電源はCD40105BEが3～18 V、CD74HC40105Eが2～6 V。"
+  },
+  {
+    "PartNumber": "40x108",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs (3-STATE A/B control inputs)",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x208",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs (ENABLE A/B control inputs)",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "WikipediaCategory": "Memory",
+    "Verified": true
   }
 ]

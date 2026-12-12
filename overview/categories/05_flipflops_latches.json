@@ -55,6 +55,28 @@
     "Verified": true
   },
   {
+    "PartNumber": "40x95",
+    "Category": "05_flipflops_latches",
+    "Description": "Gated J-K master-slave flip-flop with set and reset, non-inverting J and K inputs",
+    "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x96",
+    "Category": "05_flipflops_latches",
+    "Description": "Gated J-K master-slave flip-flop with set and reset, inverting and non-inverting J and K inputs",
+    "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Flip-flops",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x99",
     "Category": "05_flipflops_latches",
     "Description": "8-bit addressable latch",

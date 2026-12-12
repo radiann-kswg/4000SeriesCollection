@@ -1,0 +1,13 @@
+[
+  {
+    "PartNumber": "40x182",
+    "Category": "18_carry_generators",
+    "Description": "Look-ahead carry generator",
+    "Description_JP": "桁上げ先見ジェネレータ",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Math",
+    "Verified": true
+  }
+]

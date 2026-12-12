@@ -1,14 +1,14 @@
 [
   {
     "PartNumber": "40x00",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 3-input NOR gate plus inverter",
+    "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
     "Rarity": "Rare",
-    "Units": 2,
+    "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x01",
@@ -38,14 +38,14 @@
   },
   {
     "PartNumber": "40x06",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "18-stage static shift register (four sections of 4 and 5 stages)",
+    "Description_JP": "18段スタティックシフトレジスタ（4段・5段の4区画）",
     "Rarity": "Abolition(R+)",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x07",
@@ -352,14 +352,14 @@
   },
   {
     "PartNumber": "40x32",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "Triple serial adder, positive logic",
+    "Description_JP": "3回路シリアル加算器（正論理）",
     "Rarity": "Rare",
     "Units": 3,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x33",
@@ -396,25 +396,25 @@
   },
   {
     "PartNumber": "40x37",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "99_other",
+    "Description": "Triple AND/OR bi-phase pair (split-phase coding and decoding)",
+    "Description_JP": "3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用）",
     "Rarity": "Rare",
     "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x38",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "Triple serial adder, negative logic",
+    "Description_JP": "3回路シリアル加算器（負論理）",
     "Rarity": "Rare",
     "Units": 3,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x40",
@@ -633,14 +633,14 @@
   },
   {
     "PartNumber": "40x57",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "4-bit arithmetic logic unit (LSI)",
+    "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
     "Rarity": "ManiacRare(SSR)",
     "Units": 1,
     "Pins": 28,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x59",
@@ -674,25 +674,25 @@
   },
   {
     "PartNumber": "40x61",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "12_memory_storage",
+    "Description": "256-word by 1-bit static RAM",
+    "Description_JP": "256ワード×1ビットスタティックRAM",
     "Rarity": "ManiacRare(SSR)",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Memory",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x62",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "200-stage dynamic shift register",
+    "Description_JP": "200段ダイナミックシフトレジスタ",
     "Rarity": "ManiacRare(SSR)",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x63",
@@ -940,25 +940,25 @@
   },
   {
     "PartNumber": "40x95",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Gated J-K master-slave flip-flop with set and reset, non-inverting J and K inputs",
+    "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x96",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "05_flipflops_latches",
+    "Description": "Gated J-K master-slave flip-flop with set and reset, inverting and non-inverting J and K inputs",
+    "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Flip-flops",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x97",
@@ -995,14 +995,14 @@
   },
   {
     "PartNumber": "45x00",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "99_other",
+    "Description": "Industrial control unit (1-bit processor)",
+    "Description_JP": "工業用制御ユニット（1ビットプロセッサ）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x02",
@@ -1182,14 +1182,14 @@
   },
   {
     "PartNumber": "45x31",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "11_error_detection_correction",
+    "Description": "12-bit parity tree",
+    "Description_JP": "12ビットパリティツリー",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x32",
@@ -1248,25 +1248,25 @@
   },
   {
     "PartNumber": "45x53",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
+    "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x54",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "2-bit by 2-bit parallel binary multiplier",
+    "Description_JP": "2ビット×2ビット並列2進乗算器",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x55",
@@ -1303,14 +1303,14 @@
   },
   {
     "PartNumber": "45x80",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Memory",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "45x84",
@@ -1347,25 +1347,25 @@
   },
   {
     "PartNumber": "40x100",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "32-stage static left/right shift register",
+    "Description_JP": "32段スタティック左右シフトレジスタ",
     "Rarity": "ManiacRare(SSR)",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x101",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "11_error_detection_correction",
+    "Description": "9-bit parity generator/checker",
+    "Description_JP": "9ビットパリティジェネレータ/チェッカ",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x102",
@@ -1399,14 +1399,14 @@
   },
   {
     "PartNumber": "40x104",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "09_registers",
+    "Description": "4-bit bidirectional universal shift register with 3-state outputs",
+    "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ（3状態出力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x40104"
     ],
@@ -1451,14 +1451,14 @@
   },
   {
     "PartNumber": "40x108",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs (3-STATE A/B control inputs)",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Memory",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x109",
@@ -1528,25 +1528,25 @@
   },
   {
     "PartNumber": "40x162",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
+    "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x163",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "08_counters",
+    "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
+    "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Counters",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x174",
@@ -1572,25 +1572,25 @@
   },
   {
     "PartNumber": "40x181",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "10_arithmetic",
+    "Description": "4-bit arithmetic logic unit",
+    "Description_JP": "4ビット算術論理演算ユニット（ALU）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x182",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "18_carry_generators",
+    "Description": "Look-ahead carry generator",
+    "Description_JP": "桁上げ先見ジェネレータ",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Math",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x192",
@@ -1627,14 +1627,14 @@
   },
   {
     "PartNumber": "40x208",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "12_memory_storage",
+    "Description": "4 x 4 multiport register with 3-state outputs (ENABLE A/B control inputs)",
+    "Description_JP": "4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力）",
     "Rarity": "Rare",
     "Units": 1,
     "Pins": 24,
     "WikipediaCategory": "Memory",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x257",

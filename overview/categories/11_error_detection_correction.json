@@ -1,0 +1,24 @@
+[
+  {
+    "PartNumber": "45x31",
+    "Category": "11_error_detection_correction",
+    "Description": "12-bit parity tree",
+    "Description_JP": "12ビットパリティツリー",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x101",
+    "Category": "11_error_detection_correction",
+    "Description": "9-bit parity generator/checker",
+    "Description_JP": "9ビットパリティジェネレータ/チェッカ",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  }
+]

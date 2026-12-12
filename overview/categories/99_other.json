@@ -11,6 +11,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "40x37",
+    "Category": "99_other",
+    "Description": "Triple AND/OR bi-phase pair (split-phase coding and decoding)",
+    "Description_JP": "3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用）",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x48",
     "Category": "99_other",
     "Description": "Multifunction expandable 8-input gate, 3-state output",
@@ -19,6 +30,17 @@
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
+    "PartNumber": "45x00",
+    "Category": "99_other",
+    "Description": "Industrial control unit (1-bit processor)",
+    "Description_JP": "工業用制御ユニット（1ビットプロセッサ）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "",
     "Verified": true
   }
 ]

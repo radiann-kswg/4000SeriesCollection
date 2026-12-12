@@ -1,5 +1,16 @@
 [
   {
+    "PartNumber": "40x00",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 3-input NOR gate plus inverter",
+    "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
+    "Rarity": "Rare",
+    "Units": 3,
+    "Pins": 14,
+    "WikipediaCategory": "Logic gates",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x01",
     "Category": "03_nor_or_gates",
     "Description": "Quad 2-input NOR gate",

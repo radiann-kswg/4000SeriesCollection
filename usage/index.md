@@ -37,10 +37,11 @@
 | [40x93](parts/40x93/40x93.md) | 4回路2入力NANDシュミットトリガ | Normal | 1 |
 | [40x107](parts/40x107/40x107.md) | 2回路2入力NANDバッファ/ドライバ（オープンドレイン出力） | Normal | 1 |
 
-## [03_nor_or_gates](../overview/categories/03_nor_or_gates.json)（7件）
+## [03_nor_or_gates](../overview/categories/03_nor_or_gates.json)（8件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
+| [40x00](parts/40x00/40x00.md) | 2回路3入力NORゲート＋インバータ1回路 | Rare | 1 |
 | [40x01](parts/40x01/40x01.md) | 4回路2入力NORゲート | Commons | 1 |
 | [40x02](parts/40x02/40x02.md) | 2回路4入力NORゲート | Normal | 1 |
 | [40x25](parts/40x25/40x25.md) | 3回路3入力NORゲート | Normal | 1 |
@@ -57,7 +58,7 @@
 | [40x70](parts/40x70/40x70.md) | 4回路XORゲート | Commons | 1 |
 | [40x77](parts/40x77/40x77.md) | 4回路XNORゲート | Normal | 1 |
 
-## [05_flipflops_latches](../overview/categories/05_flipflops_latches.json)（10件）
+## [05_flipflops_latches](../overview/categories/05_flipflops_latches.json)（12件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
@@ -66,6 +67,8 @@
 | [40x42](parts/40x42/40x42.md) | 4回路クロック付きDラッチ | Normal | 1 |
 | [40x43](parts/40x43/40x43.md) | 4回路NOR型RSラッチ（3状態出力） | Normal | 1 |
 | [40x44](parts/40x44/40x44.md) | 4回路NAND型RSラッチ（3状態出力） | Normal | 1 |
+| [40x95](parts/40x95/40x95.md) | ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力） | Rare | 1 |
+| [40x96](parts/40x96/40x96.md) | ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力） | Rare | 1 |
 | [40x99](parts/40x99/40x99.md) | 8ビットアドレス指定ラッチ | Normal | 1 |
 | [45x08](parts/45x08/45x08.md) | 2回路4ビットラッチ（3状態出力） | Normal+ | 1 |
 | [47x24](parts/47x24/47x24.md) | 8ビットアドレス指定ラッチ | Normal | 1 |
@@ -102,7 +105,7 @@
 | [45x12](parts/45x12/45x12.md) | 8チャネルデータセレクタ（3状態出力） | Normal | 1 |
 | [40x257](parts/40x257/40x257.md) | 4回路2→1データセレクタ/マルチプレクサ（3状態出力） | Normal | 1 |
 
-## [08_counters](../overview/categories/08_counters.json)（25件）
+## [08_counters](../overview/categories/08_counters.json)（28件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
@@ -124,42 +127,65 @@
 | [45x20](parts/45x20/45x20.md) | 2回路2進アップカウンタ | Normal | 1 |
 | [45x21](parts/45x21/45x21.md) | 発振回路付き24段分周器 | Normal | 1 |
 | [45x22](parts/45x22/45x22.md) | プログラマブルBCD N分周カウンタ | Normal+ | 1 |
+| [45x53](parts/45x53/45x53.md) | 3桁BCDカウンタ（出力ラッチ、時分割多重出力） | Rare | 1 |
 | [40x102](parts/40x102/40x102.md) | 8段プリセット付き同期ダウンカウンタ（2桁BCD） | Normal | 1 |
 | [40x103](parts/40x103/40x103.md) | 8段プリセット付き同期ダウンカウンタ（8ビット2進） | Normal | 1 |
 | [40x110](parts/40x110/40x110.md) | 10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き） | Normal | 1 |
 | [40x160](parts/40x160/40x160.md) | 同期プログラマブル4ビット10進カウンタ（非同期クリア） | Normal+ | 1 |
 | [40x161](parts/40x161/40x161.md) | 同期プログラマブル4ビット2進カウンタ（非同期クリア） | Normal+ | 1 |
+| [40x162](parts/40x162/40x162.md) | 同期プログラマブル4ビット10進カウンタ（同期クリア） | Rare | 1 |
+| [40x163](parts/40x163/40x163.md) | 同期プログラマブル4ビット2進カウンタ（同期クリア） | Rare | 1 |
 | [40x192](parts/40x192/40x192.md) | プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き） | Normal | 1 |
 | [40x193](parts/40x193/40x193.md) | プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き） | Normal | 1 |
 
-## [09_registers](../overview/categories/09_registers.json)（10件）
+## [09_registers](../overview/categories/09_registers.json)（14件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
+| [40x06](parts/40x06/40x06.md) | 18段スタティックシフトレジスタ（4段・5段の4区画） | Abolition(R+) | 1 |
 | [40x14](parts/40x14/40x14.md) | 8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力） | Normal | 1 |
 | [40x15](parts/40x15/40x15.md) | 2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力） | Normal | 1 |
 | [40x21](parts/40x21/40x21.md) | 8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力） | Normal | 1 |
 | [40x31](parts/40x31/40x31.md) | 64段スタティックシフトレジスタ | Normal | 1 |
 | [40x34](parts/40x34/40x34.md) | 8段双方向バスレジスタ（パラレル/シリアル入出力） | Normal+ | 1 |
 | [40x35](parts/40x35/40x35.md) | 4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力） | Normal | 1 |
+| [40x62](parts/40x62/40x62.md) | 200段ダイナミックシフトレジスタ | ManiacRare(SSR) | 1 |
 | [40x76](parts/40x76/40x76.md) | 4ビットDレジスタ（3状態出力） | Normal | 1 |
 | [40x94](parts/40x94/40x94.md) | 8段シフト＆ストアバスレジスタ（3状態出力） | Commons | 1 |
 | [45x17](parts/45x17/45x17.md) | 2回路64段スタティックシフトレジスタ | Normal | 1 |
+| [40x100](parts/40x100/40x100.md) | 32段スタティック左右シフトレジスタ | ManiacRare(SSR) | 1 |
+| [40x104](parts/40x104/40x104.md) | 4ビット双方向ユニバーサルシフトレジスタ（3状態出力） | Rare | 1 |
 | [40x194](parts/40x194/40x194.md) | 4ビット双方向ユニバーサルシフトレジスタ | Normal+ | 1 |
 
-## [10_arithmetic](../overview/categories/10_arithmetic.json)（3件）
+## [10_arithmetic](../overview/categories/10_arithmetic.json)（8件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
 | [40x08](parts/40x08/40x08.md) | 4ビット全加算器（桁上げ先見出力付き） | Normal+ | 1 |
+| [40x32](parts/40x32/40x32.md) | 3回路シリアル加算器（正論理） | Rare | 1 |
+| [40x38](parts/40x38/40x38.md) | 3回路シリアル加算器（負論理） | Rare | 1 |
+| [40x57](parts/40x57/40x57.md) | 4ビット算術論理演算ユニット（ALU、LSI） | ManiacRare(SSR) | 1 |
 | [40x63](parts/40x63/40x63.md) | 4ビット大小比較器 | Normal | 1 |
+| [45x54](parts/45x54/45x54.md) | 2ビット×2ビット並列2進乗算器 | Rare | 1 |
 | [45x85](parts/45x85/45x85.md) | 4ビット大小比較器 | Normal | 1 |
+| [40x181](parts/40x181/40x181.md) | 4ビット算術論理演算ユニット（ALU） | Rare | 1 |
 
-## [12_memory_storage](../overview/categories/12_memory_storage.json)（1件）
+## [11_error_detection_correction](../overview/categories/11_error_detection_correction.json)（2件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
+| [45x31](parts/45x31/45x31.md) | 12ビットパリティツリー | Rare | 1 |
+| [40x101](parts/40x101/40x101.md) | 9ビットパリティジェネレータ/チェッカ | Rare | 1 |
+
+## [12_memory_storage](../overview/categories/12_memory_storage.json)（5件）
+
+| 型番 | 機能または参考分類 | レア度 | 出典数 |
+|---|---|---|---:|
+| [40x61](parts/40x61/40x61.md) | 256ワード×1ビットスタティックRAM | ManiacRare(SSR) | 1 |
+| [45x80](parts/45x80/45x80.md) | 4×4マルチポートレジスタ（3状態出力） | Rare | 1 |
 | [40x105](parts/40x105/40x105.md) | 4ビット×16ワードFIFOレジスタ | Normal | 1 |
+| [40x108](parts/40x108/40x108.md) | 4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力） | Rare | 1 |
+| [40x208](parts/40x208/40x208.md) | 4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力） | Rare | 1 |
 
 ## [14_system_controllers_timing](../overview/categories/14_system_controllers_timing.json)（4件）
 
@@ -187,38 +213,17 @@
 | [40x98](parts/40x98/40x98.md) | 2回路再トリガ可能単安定マルチバイブレータ（リセット付き） | Normal | 1 |
 | [45x38](parts/45x38/45x38.md) | 2回路高精度単安定マルチバイブレータ（再トリガ・リセット可） | Normal | 1 |
 
-## [99_other](../overview/categories/99_other.json)（2件）
+## [18_carry_generators](../overview/categories/18_carry_generators.json)（1件）
+
+| 型番 | 機能または参考分類 | レア度 | 出典数 |
+|---|---|---|---:|
+| [40x182](parts/40x182/40x182.md) | 桁上げ先見ジェネレータ | Rare | 1 |
+
+## [99_other](../overview/categories/99_other.json)（4件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
 | [40x07](parts/40x07/40x07.md) | 相補対トランジスタ2組＋インバータ1回路 | Normal | 1 |
+| [40x37](parts/40x37/40x37.md) | 3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用） | Rare | 1 |
 | [40x48](parts/40x48/40x48.md) | 機能切替式の拡張可能8入力ゲート（3状態出力） | Normal | 1 |
-
-## [機能未照合](../overview/categories/_unverified.json)（24件）
-
-| 型番 | 機能または参考分類 | レア度 | 出典数 |
-|---|---|---|---:|
-| [40x00](parts/40x00/40x00.md) | Logic gates | Rare | 1 |
-| [40x06](parts/40x06/40x06.md) | Shift registers | Abolition(R+) | 1 |
-| [40x32](parts/40x32/40x32.md) | Math | Rare | 1 |
-| [40x37](parts/40x37/40x37.md) | — | Rare | 1 |
-| [40x38](parts/40x38/40x38.md) | Math | Rare | 1 |
-| [40x57](parts/40x57/40x57.md) | Math | ManiacRare(SSR) | 1 |
-| [40x61](parts/40x61/40x61.md) | Memory | ManiacRare(SSR) | 1 |
-| [40x62](parts/40x62/40x62.md) | Shift registers | ManiacRare(SSR) | 1 |
-| [40x95](parts/40x95/40x95.md) | Flip-flops | Rare | 1 |
-| [40x96](parts/40x96/40x96.md) | Flip-flops | Rare | 1 |
-| [45x00](parts/45x00/45x00.md) | — | Rare | 1 |
-| [45x31](parts/45x31/45x31.md) | Logic gates | Rare | 1 |
-| [45x53](parts/45x53/45x53.md) | Counters | Rare | 1 |
-| [45x54](parts/45x54/45x54.md) | Math | Rare | 1 |
-| [45x80](parts/45x80/45x80.md) | Memory | Rare | 1 |
-| [40x100](parts/40x100/40x100.md) | Shift registers | ManiacRare(SSR) | 1 |
-| [40x101](parts/40x101/40x101.md) | Logic gates | Rare | 1 |
-| [40x104](parts/40x104/40x104.md) | Shift registers | Rare | 1 |
-| [40x108](parts/40x108/40x108.md) | Memory | Rare | 1 |
-| [40x162](parts/40x162/40x162.md) | Counters | Rare | 1 |
-| [40x163](parts/40x163/40x163.md) | Counters | Rare | 1 |
-| [40x181](parts/40x181/40x181.md) | Math | Rare | 1 |
-| [40x182](parts/40x182/40x182.md) | Math | Rare | 1 |
-| [40x208](parts/40x208/40x208.md) | Memory | Rare | 1 |
+| [45x00](parts/45x00/45x00.md) | 工業用制御ユニット（1ビットプロセッサ） | Rare | 1 |

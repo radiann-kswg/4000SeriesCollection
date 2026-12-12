@@ -1,5 +1,16 @@
 [
   {
+    "PartNumber": "40x06",
+    "Category": "09_registers",
+    "Description": "18-stage static shift register (four sections of 4 and 5 stages)",
+    "Description_JP": "18段スタティックシフトレジスタ（4段・5段の4区画）",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 14,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x14",
     "Category": "09_registers",
     "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
@@ -70,6 +81,17 @@
     "Verified": true
   },
   {
+    "PartNumber": "40x62",
+    "Category": "09_registers",
+    "Description": "200-stage dynamic shift register",
+    "Description_JP": "200段ダイナミックシフトレジスタ",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
     "PartNumber": "40x76",
     "Category": "09_registers",
     "Description": "4-bit D-type register with 3-state outputs",
@@ -105,6 +127,32 @@
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
     "Verified": true
+  },
+  {
+    "PartNumber": "40x100",
+    "Category": "09_registers",
+    "Description": "32-stage static left/right shift register",
+    "Description_JP": "32段スタティック左右シフトレジスタ",
+    "Rarity": "ManiacRare(SSR)",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true
+  },
+  {
+    "PartNumber": "40x104",
+    "Category": "09_registers",
+    "Description": "4-bit bidirectional universal shift register with 3-state outputs",
+    "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ（3状態出力）",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 16,
+    "WikipediaCategory": "Shift registers",
+    "Verified": true,
+    "CompatiblePartNumbers": [
+      "74x40104"
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。出力制御1番、右・左シフト用直列入力は2・7番、クロック11番。推奨電源はCD40104BEが3～18 V、CD74HC40104Eが2～6 V。"
   },
   {
     "PartNumber": "40x194",
