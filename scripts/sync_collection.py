@@ -120,6 +120,10 @@ def outputs(items, sources, base=ROOT):
         page += ["", "このページは自動生成。資料の登録だけでは配線を確定できない。"]
         yield Path(f"usage/parts/{pn}/{pn}.md"), "\n".join(page) + "\n"
     yield STATUS, formatted(status)
+    if "4511" in with_notes and (base / "usage/parts/4511/operation.png").is_file():
+        usage += ["[図の読み方](../docs/design/usage.md) · [4511 で表示を保持する](parts/4511/verification.md)", "",
+                  "[![4511 は入力を 8 に変えても 1 を保持し、保持を解除すると 8 に変わる]"
+                  "(parts/4511/operation.png)](parts/4511/verification.md)", ""]
     for category, group in sorted(groups.items()):
         yield Path(f"overview/categories/{category}.json"), formatted(group)
         title = "機能未照合" if category == PENDING else category

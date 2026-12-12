@@ -4,6 +4,10 @@
 「動作例」から、実型番ごとの操作・期待結果・出典・未確認項目を参照できる。実機での確認状況は各記録に記す。
 レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と[残り112件](../work-in-progress/2026-12-12_rarity.md)を参照。
 
+[図の読み方](../docs/design/usage.md) · [4511 で表示を保持する](parts/4511/verification.md)
+
+[![4511 は入力を 8 に変えても 1 を保持し、保持を解除すると 8 に変わる](parts/4511/operation.png)](parts/4511/verification.md)
+
 ## [01_buffers_inverters](../overview/categories/01_buffers_inverters.json)（13件）
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |

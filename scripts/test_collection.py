@@ -110,8 +110,20 @@ class CollectionTest(unittest.TestCase):
             self.assertIn("](verification.md)", (base / page).read_text(encoding="utf-8"))
             self.assertIn(f"](parts/{pn}/verification.md)", (base / index).read_text(encoding="utf-8"))
 
+    def test_diagram_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            part = base / "usage/parts/4511"
+            part.mkdir(parents=True)
+            index = Path("usage/index.md")
+            record = part / "verification.md"
+            record.touch()
+            self.assertNotIn("operation.png", dict(outputs(self.items, self.sources, base))[index])
+            (part / "operation.png").touch()
+            self.assertIn("](parts/4511/operation.png)", dict(outputs(self.items, self.sources, base))[index])
+
     def test_links(self):
-        for path in [ROOT / "README.md", ROOT / "pcb-demo/README.md",
+        for path in [ROOT / "README.md", ROOT / "pcb-demo/README.md", ROOT / "docs/design/usage.md",
                      *(ROOT / "usage/parts").glob("*/verification.md"),
                      *(ROOT / p for p, _ in outputs(self.items, self.sources) if p.suffix == ".md")]:
             for url in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
