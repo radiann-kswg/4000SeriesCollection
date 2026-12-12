@@ -94,6 +94,12 @@ class CollectionTest(unittest.TestCase):
             base = Path(tmp)
             items = self.items[:1]
             notes = base / "usage/parts" / items[0]["PartNumber"] / "verification.md"
+            pn = items[0]["PartNumber"]
+            page = Path(f"usage/parts/{pn}/{pn}.md")
+            index = Path("usage/index.md")
+            without_notes = dict(outputs(items, self.sources, base))
+            self.assertIn("../../checklist.md", without_notes[page])
+            self.assertNotIn("verification.md", without_notes[index])
             notes.parent.mkdir(parents=True)
             notes.write_text("memo", encoding="utf-8")
             self.assertTrue(sync(base, items, self.sources))
@@ -101,9 +107,12 @@ class CollectionTest(unittest.TestCase):
             self.assertFalse(sync(base, items, self.sources, apply=True))
             self.assertFalse(sync(base, items, self.sources))
             self.assertEqual(notes.read_text(encoding="utf-8"), "memo")
+            self.assertIn("](verification.md)", (base / page).read_text(encoding="utf-8"))
+            self.assertIn(f"](parts/{pn}/verification.md)", (base / index).read_text(encoding="utf-8"))
 
     def test_links(self):
         for path in [ROOT / "README.md", ROOT / "pcb-demo/README.md",
+                     *(ROOT / "usage/parts").glob("*/verification.md"),
                      *(ROOT / p for p, _ in outputs(self.items, self.sources) if p.suffix == ".md")]:
             for url in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
                 if not url.startswith(("http:", "https:", "#")):

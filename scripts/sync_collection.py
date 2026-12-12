@@ -70,11 +70,13 @@ def validate(items, records):
     return index
 
 
-def outputs(items, sources):
+def outputs(items, sources, base=ROOT):
+    with_notes = set()
     groups = defaultdict(list)
     status = []
     usage = ["# 型番別の配線チェック", "",
              "機能照合は分類・説明・回路数・ピン数が対象。各型番の配線は別途確認する。",
+             "「動作例」から、実型番ごとの操作・期待結果・出典・未確認項目を参照できる。実機での確認状況は各記録に記す。",
              "レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と"
              "[残り112件](../work-in-progress/2026-12-12_rarity.md)を参照。", ""]
     pcb = ["# 展示基板の準備", "", "[設計手順と雛形](README.md) · [全型番](../usage/index.md)", "",
@@ -109,9 +111,13 @@ def outputs(items, sources):
                         f"[{s['DocumentId']}]({s['Url']})　{s['Revision']}　参照日 {s['AccessedOn']}")
         if not refs:
             page.append("個別PDFは未登録。")
-        page += ["", "## 配線前の確認", "",
-                 "[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。"
-                 "このページは自動生成。資料の登録だけでは配線を確定できない。"]
+        page += ["", "## 配線前の確認", ""]
+        if (base / "usage/parts" / pn / "verification.md").is_file():
+            with_notes.add(pn)
+            page.append("[使いどころ・動作確認と照合記録](verification.md)")
+        else:
+            page.append("[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。")
+        page += ["", "このページは自動生成。資料の登録だけでは配線を確定できない。"]
         yield Path(f"usage/parts/{pn}/{pn}.md"), "\n".join(page) + "\n"
     yield STATUS, formatted(status)
     for category, group in sorted(groups.items()):
@@ -122,7 +128,8 @@ def outputs(items, sources):
         for item in group:
             pn = item["PartNumber"]
             label = item["Description_JP"] if item["Verified"] else item["WikipediaCategory"] or "—"
-            usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {label} | "
+            note = f" · [動作例](parts/{pn}/verification.md)" if pn in with_notes else ""
+            usage.append(f"| [{pn}](parts/{pn}/{pn}.md){note} | {label} | "
                          f"{item['Rarity'] or '未判定'} | {len(sources.get(pn, []))} |")
         usage.append("")
     yield Path("usage/index.md"), "\n".join(usage)
@@ -130,7 +137,7 @@ def outputs(items, sources):
 
 
 def sync(base, items, sources, apply=False):
-    files = dict(outputs(items, sources))
+    files = dict(outputs(items, sources, base))
     stale = []
     for path, content in files.items():
         target = base / path
