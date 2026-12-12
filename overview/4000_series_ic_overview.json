@@ -12,25 +12,25 @@
   },
   {
     "PartNumber": "40x01",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input NOR gate",
+    "Description_JP": "4回路2入力NORゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x02",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input NOR gate",
+    "Description_JP": "2回路4入力NORゲート",
     "Rarity": "",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4002"
     ]
@@ -70,47 +70,47 @@
   },
   {
     "PartNumber": "40x09",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverting buffer/converter (unbuffered)",
+    "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x10",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x11",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND gate",
+    "Description_JP": "4回路2入力NANDゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x12",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input NAND gate",
+    "Description_JP": "2回路4入力NANDゲート",
     "Rarity": "",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x13",
@@ -189,14 +189,14 @@
   },
   {
     "PartNumber": "40x19",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "07_data_selectors_mux_demux",
+    "Description": "Quad AND/OR select gate",
+    "Description_JP": "4回路AND/ORセレクトゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x20",
@@ -239,14 +239,14 @@
   },
   {
     "PartNumber": "40x23",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input NAND gate",
+    "Description_JP": "3回路3入力NANDゲート",
     "Rarity": "",
     "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x24",
@@ -264,14 +264,14 @@
   },
   {
     "PartNumber": "40x25",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input NOR gate",
+    "Description_JP": "3回路3入力NORゲート",
     "Rarity": "",
     "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x26",
@@ -322,14 +322,14 @@
   },
   {
     "PartNumber": "40x30",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x31",
@@ -424,14 +424,14 @@
   },
   {
     "PartNumber": "40x41",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Quad true/complement buffer (unbuffered)",
+    "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x42",
@@ -504,39 +504,39 @@
   },
   {
     "PartNumber": "40x48",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "99_other",
+    "Description": "Multifunction expandable 8-input gate, 3-state output",
+    "Description_JP": "機能切替式の拡張可能8入力ゲート（3状態出力）",
     "Rarity": "",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x49",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverting buffer/converter (unbuffered)",
+    "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4049"
     ]
   },
   {
     "PartNumber": "40x50",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex non-inverting buffer/converter",
+    "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "",
     "Units": 6,
     "Pins": 16,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4050"
     ]
@@ -718,83 +718,83 @@
   },
   {
     "PartNumber": "40x68",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "8-input NAND/AND gate",
+    "Description_JP": "8入力NAND/ANDゲート",
     "Rarity": "",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x69",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "01_buffers_inverters",
+    "Description": "Hex inverter (unbuffered)",
+    "Description_JP": "6回路インバータ（アンバッファ）",
     "Rarity": "",
     "Units": 6,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x70",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-OR gate",
+    "Description_JP": "4回路XORゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x71",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Quad 2-input OR gate",
+    "Description_JP": "4回路2入力ORゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x72",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Dual 4-input OR gate",
+    "Description_JP": "2回路4入力ORゲート",
     "Rarity": "",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4072"
     ]
   },
   {
     "PartNumber": "40x73",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Triple 3-input AND gate",
+    "Description_JP": "3回路3入力ANDゲート",
     "Rarity": "",
     "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x75",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "Triple 3-input OR gate",
+    "Description_JP": "3回路3入力ORゲート",
     "Rarity": "",
     "Units": 3,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4075"
     ]
@@ -812,72 +812,72 @@
   },
   {
     "PartNumber": "40x77",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "04_xor_xnor_gates",
+    "Description": "Quad exclusive-NOR gate",
+    "Description_JP": "4回路XNORゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x78",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "03_nor_or_gates",
+    "Description": "8-input NOR/OR gate",
+    "Description_JP": "8入力NOR/ORゲート",
     "Rarity": "",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false,
+    "Verified": true,
     "CompatiblePartNumbers": [
       "74x4078"
     ]
   },
   {
     "PartNumber": "40x81",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input AND gate",
+    "Description_JP": "4回路2入力ANDゲート",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x82",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 4-input AND gate",
+    "Description_JP": "2回路4入力ANDゲート",
     "Rarity": "",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x85",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Dual 2-wide 2-input AND-OR-Invert gate",
+    "Description_JP": "2回路2ワイド2入力AND-OR-インバートゲート",
     "Rarity": "",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x86",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Expandable 4-wide 2-input AND-OR-Invert gate",
+    "Description_JP": "拡張可能4ワイド2入力AND-OR-インバートゲート",
     "Rarity": "",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x89",
@@ -892,14 +892,14 @@
   },
   {
     "PartNumber": "40x93",
-    "Category": "",
-    "Description": "",
-    "Description_JP": "",
+    "Category": "02_nand_and_gates",
+    "Description": "Quad 2-input NAND Schmitt trigger",
+    "Description_JP": "4回路2入力NANDシュミットトリガ",
     "Rarity": "",
     "Units": 4,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",
-    "Verified": false
+    "Verified": true
   },
   {
     "PartNumber": "40x94",

@@ -3,7 +3,7 @@
 
 - PartNumber は `40x02`・`45x11`・`40x103` の形で、重複が無く、番号の昇順に並んでいる
 - Rarity は空か、決められた 9 区分のどれか
-- Verified が true の要素は Category・Description・Description_JP・Rarity が埋まっている
+- Verified が true の要素は Category・Description・Description_JP が埋まっている（Rarity は別の調査で埋める）
 - --crossref に 7400SeriesCollection のマスターを渡すと、互換番号が両側で一致するかを確かめる
 
 使い方（リポジトリのルートで）:
@@ -49,7 +49,7 @@ def check(items):
         if rarity and rarity not in RARITIES:
             errors.append(f"{part}: Rarity {rarity!r} は区分に無い")
         if item.get("Verified"):
-            for key in ("Category", "Description", "Description_JP", "Rarity"):
+            for key in ("Category", "Description", "Description_JP"):
                 if not item.get(key):
                     errors.append(f"{part}: Verified なのに {key} が空")
     return errors
@@ -85,7 +85,8 @@ def main():
         items = json.load(f)
     errors = check(items)
     verified = sum(1 for item in items if item.get("Verified"))
-    print(f"{len(items)} 件（照合済み {verified} 件）")
+    rated = sum(1 for item in items if item.get("Rarity"))
+    print(f"{len(items)} 件（照合済み {verified} 件、レア度あり {rated} 件）")
     if args.crossref:
         cross_errors, matched = crossref(items, args.crossref)
         print(f"7400 側との対応: 一致 {matched} 組")
