@@ -10,6 +10,30 @@
 
 [4052](../../usage/parts/4052/verification.md) では X と Y が一緒に切り替わる。[4053](../../usage/parts/4053/verification.md) では a 系だけを切り替えたときに、b 系と c 系の点が動かないことを確認できる。
 
+## 似た型番を並べて比べる
+
+型番ごとの図は1型番の動作例を追う。下の3枚は、取り違えやすい型番を同じ向き・同じ段階で並べたもの。枠で囲んだ操作が、前の段から変えたもの。
+
+### 表示を保持するか、消して数えるか
+
+[![4511 は LE を H にすると入力を 8 に変えても表示は 1 のまま。4026 は消灯中のクロックも数え、再表示で 2 になる](images/usage_display_latch.png)](../../usage/parts/4511/verification.md)
+
+[4511](../../usage/parts/4511/verification.md) は入力から表示を切り離す。[4026](../../usage/parts/4026/verification.md) は表示を消すだけで、計数は止めない。消灯と数字の 0 は、点灯するセグメントの数で見分ける。
+
+### 選択線を変えると何本が替わるか
+
+[![4051 は共通端子1本の接続先が 0、5、開放と変わる。4052 は X と Y が一緒に 0 から 2 へ。4053 は a 系だけが ax から ay に替わる](images/usage_switch_path.png)](../../usage/parts/4051/verification.md)
+
+[4051](../../usage/parts/4051/verification.md)・[4052](../../usage/parts/4052/verification.md)・[4053](../../usage/parts/4053/verification.md)。経路は双方向なので矢印を付けていない。0〜7 や ax は接続先の名前で、ピン番号ではない。
+
+### 並列入力をいつ取り込むか
+
+[![4014 は選択を H にしただけでは取り込まず、クロックの立ち上がりで Q8 が H になる。4021 は立ち上がりを待たずに H になる。どちらも選択を L に戻した次の立ち上がりで Q8 は L](images/usage_shift_capture.png)](../../usage/parts/4014/verification.md)
+
+[4014](../../usage/parts/4014/verification.md) は同期、[4021](../../usage/parts/4021/verification.md) は非同期。「—」はこの例で値を決めていない段で、初期化していない状態の値は描いていない。
+
+74 系のバス駆動の比較図は [7400 系の図の読み方](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/design/usage.md)にある。
+
 ## 記号の読み方
 
 | 表記 | 読み方 |
@@ -46,3 +70,5 @@ python scripts/sync_collection.py
 ```
 
 `--check` は型番の対応・画像リンク・表示幅・再描画した画素を検査する。本文との整合は別途読み合わせる。目次を更新する場合は `python scripts/sync_collection.py --apply` を実行する。照合記録と図は目次の自動生成対象に含めない。
+
+比較図3枚は 7400SeriesCollection の `scripts/make_usage_comparisons.py` が描く。Chrome か Edge を環境変数 `CHROME_PATH` に指定し、7400SeriesCollection 直下で `python scripts/make_usage_comparisons.py` を実行すると、このリポジトリの `docs/design/images/` に PNG を置く。描く値はスクリプトの中に持つので、照合記録を変えたときは読み合わせる。
