@@ -198,7 +198,8 @@
     "Verified": false,
     "CompatiblePartNumbers": [
       "74x40104"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。出力制御1番、右・左シフト用直列入力は2・7番、クロック11番。推奨電源はCD40104BEが3～18 V、CD74HC40104Eが2～6 V。"
   },
   {
     "PartNumber": "40x108",

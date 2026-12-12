@@ -99,7 +99,8 @@ def outputs(items, sources):
         if related:
             page += ["74系の対応候補　" + "、".join(related) + "（置換可否は個別に照合）", ""]
             if item.get("CompatibilityNotes"):
-                page += [item["CompatibilityNotes"], ""]
+                page += [item["CompatibilityNotes"], "",
+                         f"[端子・電源の比較資料](../../../work-in-progress/2026-12-12_compatibility.md#{pn}--{related[0]})", ""]
         page += ["[レア度調査](../../../work-in-progress/2026-12-12_rarity.md) · "
                  "[ゲート類の調査](../../../work-in-progress/2026-12-12_gates_rarity.md)", "",
                  "## 出典", ""]

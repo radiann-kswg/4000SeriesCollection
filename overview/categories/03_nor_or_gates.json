@@ -22,7 +22,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4002"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番、未接続は6・8番。推奨電源はCD4002BEが3～18 V、CD74HC4002Eが2～6 V。"
   },
   {
     "PartNumber": "40x25",
@@ -58,7 +59,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4072"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番。第1ゲートの入力は2～5番。推奨電源はCD4072BEが3～18 V、TC74HC4072APが2～6 V。"
   },
   {
     "PartNumber": "40x75",
@@ -72,7 +74,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4075"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は6・9・10番。1・2・8番の入力は9番出力に対応する。推奨電源はCD4075BEが3～18 V、CD74HC4075Eが2～6 V。"
   },
   {
     "PartNumber": "40x78",
@@ -86,6 +89,7 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4078"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1番がOR出力、13番がNOR出力。6・8番は未接続。推奨電源はCD4078BEが3～18 V、MM74HC4078Nが2～6 V。"
   }
 ]

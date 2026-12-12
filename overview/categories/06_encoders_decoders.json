@@ -11,7 +11,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4028"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCD入力A・B・C・Dは10・13・12・11番、0出力は3番。推奨電源はCD4028BEが3～18 V、TC74HC4028Pが2～6 V。"
   },
   {
     "PartNumber": "40x54",

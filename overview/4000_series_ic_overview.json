@@ -33,7 +33,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4002"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番、未接続は6・8番。推奨電源はCD4002BEが3～18 V、CD74HC4002Eが2～6 V。"
   },
   {
     "PartNumber": "40x06",
@@ -146,7 +147,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4015"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。A系とB系のクロックは9・1番で、HCの1CP・2CPに対応する。推奨電源はCD4015BEが3～18 V、CD74HC4015Eが2～6 V。"
   },
   {
     "PartNumber": "40x16",
@@ -160,7 +162,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4016"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間のスイッチは13番で制御し、残る制御入力は5・6・12番。CD4016BEの推奨電源は3～18 V。CD74HC4016EはSCHS199Cの動作条件に2～10 V、絶対最大定格に上限7 Vとあり矛盾する。10 V動作を前提に置換せず、許容範囲をTIに確認する。"
   },
   {
     "PartNumber": "40x17",
@@ -174,7 +177,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4017"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番、0出力3番。推奨電源はCD4017BEが3～18 V、CD74HC4017Eが2～6 V。"
   },
   {
     "PartNumber": "40x18",
@@ -210,7 +214,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4020"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は3番。推奨電源はCD4020BEが3～18 V、SN74HC4020Nが2～6 V。"
   },
   {
     "PartNumber": "40x21",
@@ -235,7 +240,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4022"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック14番、リセット15番、桁上げ出力12番。6・9番は未接続。推奨電源はCD4022BEが3～18 V、HD74HC4022Pが2～6 V。"
   },
   {
     "PartNumber": "40x23",
@@ -260,7 +266,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4024"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。クロック1番、リセット2番、最終段出力3番。8・10・13番は未接続。推奨電源はCD4024BEが3～18 V、CD74HC4024Eが2～6 V。"
   },
   {
     "PartNumber": "40x25",
@@ -307,7 +314,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4028"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCD入力A・B・C・Dは10・13・12・11番、0出力は3番。推奨電源はCD4028BEが3～18 V、TC74HC4028Pが2～6 V。"
   },
   {
     "PartNumber": "40x29",
@@ -420,7 +428,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4040"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。クロック10番、リセット11番。最下段出力は9番、最終段は1番。推奨電源はCD4040BEが3～18 V、SN74HC4040Nが2～6 V。"
   },
   {
     "PartNumber": "40x41",
@@ -489,7 +498,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4046"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は位相比較パルス出力。15番は4000側のツェナー端子からHC側の第3位相比較器出力に変わる。ツェナー用配線を流用しない。CD4046BEのVCOはPLL動作で5～18 V、固定発振で3～18 V。CD74HC4046AEはVCO部3～6 V、デジタル部2～6 V。"
   },
   {
     "PartNumber": "40x47",
@@ -525,7 +535,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4049"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は1番、接地は8番。反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4049UBEが3～18 V、CD74HC4049Eが2～6 V。"
   },
   {
     "PartNumber": "40x50",
@@ -539,7 +550,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4050"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は1番、接地は8番。非反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4050BEが3～18 V、CD74HC4050Eが2～6 V。"
   },
   {
     "PartNumber": "40x51",
@@ -553,7 +565,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4051"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。共通端子3番、選択入力は11・10・9番。CD4051BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4051Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x52",
@@ -567,7 +580,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4052"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。2組の共通端子は13・3番、選択入力は10・9番。CD4052BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4052Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x53",
@@ -581,7 +595,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4053"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。3組の共通端子は14・15・4番、選択入力は順に11・10・9番。CD4053BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4053Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x54",
@@ -639,7 +654,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4059"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は24番、接地は12番。クロック1番、ラッチ制御2番、分周出力23番。4000側はA品。推奨電源はCD4059AMが3～12 V、CD74HC4059M96が2～6 V。"
   },
   {
     "PartNumber": "40x60",
@@ -653,7 +669,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4060"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。リセット12番、クロック入力11番、発振回路の出力は9・10番。外付け発振定数は再確認する。推奨電源はCD4060BEが3～18 V、SN74HC4060Nが2～6 V。"
   },
   {
     "PartNumber": "40x61",
@@ -700,7 +717,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4066"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1–2番間の制御は13番。HCは2 V以下でオン抵抗の非線形性が大きく、TIはデジタル信号のみを推奨する。推奨電源はCD4066BEが3～18 V、SN74HC4066Nが1～6 V。"
   },
   {
     "PartNumber": "40x67",
@@ -714,7 +732,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4067"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は24番、接地は12番。共通端子1番、禁止入力15番。選択入力の下位から10・11・14・13番。推奨電源はCD4067BM96が3～18 V、CD74HC4067M96が2～6 V。"
   },
   {
     "PartNumber": "40x68",
@@ -772,7 +791,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4072"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は1・13番。第1ゲートの入力は2～5番。推奨電源はCD4072BEが3～18 V、TC74HC4072APが2～6 V。"
   },
   {
     "PartNumber": "40x73",
@@ -797,7 +817,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4075"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。出力は6・9・10番。1・2・8番の入力は9番出力に対応する。推奨電源はCD4075BEが3～18 V、CD74HC4075Eが2～6 V。"
   },
   {
     "PartNumber": "40x76",
@@ -833,7 +854,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4078"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は14番、接地は7番。1番がOR出力、13番がNOR出力。6・8番は未接続。推奨電源はCD4078BEが3～18 V、MM74HC4078Nが2～6 V。"
   },
   {
     "PartNumber": "40x81",
@@ -913,7 +935,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4094"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。ストローブ1番、データ2番、クロック3番、出力許可15番。直列出力は9・10番。推奨電源はCD4094BEが3～18 V、CD74HC4094Eが2～6 V。"
   },
   {
     "PartNumber": "40x95",
@@ -1356,7 +1379,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x40102"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。BCDカウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40102BEが3～18 V、CD74HC40102Eが2～6 V。"
   },
   {
     "PartNumber": "40x103",
@@ -1370,7 +1394,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x40103"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。2進カウンタ。クロック1番、非同期ロード9番、同期ロード15番、終端出力14番。推奨電源はCD40103BEが3～18 V、CD74HC40103Eが2～6 V。"
   },
   {
     "PartNumber": "40x104",
@@ -1384,7 +1409,8 @@
     "Verified": false,
     "CompatiblePartNumbers": [
       "74x40104"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。出力制御1番、右・左シフト用直列入力は2・7番、クロック11番。推奨電源はCD40104BEが3～18 V、CD74HC40104Eが2～6 V。"
   },
   {
     "PartNumber": "40x105",
@@ -1398,7 +1424,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x40105"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。1番は3ステート制御、15番はシフトアウト。4000側は15番がLのときに1番をHからLへ変えると先頭語を失う。HC側ではシフトアウトが独立し、この制約がない。推奨電源はCD40105BEが3～18 V、CD74HC40105Eが2～6 V。"
   },
   {
     "PartNumber": "40x106",

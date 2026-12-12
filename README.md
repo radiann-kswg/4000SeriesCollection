@@ -63,7 +63,7 @@ python scripts/check_overview.py
 <details>
 <summary><b>7400 シリーズとの対応</b></summary>
 
-74HC4051 などの 74 系品は姉妹リポジトリが管理します。対応候補は双方の `CompatiblePartNumbers` に記録しています。同番号でも機能・端子・定格が異なることがあり、例えば 4061 は対応に含めていません。
+74HC4051 などの 74 系品は姉妹リポジトリが管理します。対応候補は双方の `CompatiblePartNumbers` に記録しています。4000 側の `CompatibilityNotes` と[27 組の比較資料](work-in-progress/2026-12-12_compatibility.md)で、実型番ごとの端子配置と電源範囲を確認できます。同番号でも機能・端子・定格が異なることがあり、例えば 4061 は対応に含めていません。
 
 ![40x02 と 74x4002 を例にした互換番号の相互参照と、予定しているサブモジュールの向き](docs/design/images/series7400_link.png)
 

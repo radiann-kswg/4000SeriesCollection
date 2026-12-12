@@ -44,7 +44,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4049"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は1番、接地は8番。反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4049UBEが3～18 V、CD74HC4049Eが2～6 V。"
   },
   {
     "PartNumber": "40x50",
@@ -58,7 +59,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4050"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は1番、接地は8番。非反転段の入力3番・出力2番。13・16番は未接続で、16番に給電しない。推奨電源はCD4050BEが3～18 V、CD74HC4050Eが2～6 V。"
   },
   {
     "PartNumber": "40x69",

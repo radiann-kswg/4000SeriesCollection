@@ -22,7 +22,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4015"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。A系とB系のクロックは9・1番で、HCの1CP・2CPに対応する。推奨電源はCD4015BEが3～18 V、CD74HC4015Eが2～6 V。"
   },
   {
     "PartNumber": "40x21",
@@ -91,7 +92,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4094"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。ストローブ1番、データ2番、クロック3番、出力許可15番。直列出力は9・10番。推奨電源はCD4094BEが3～18 V、CD74HC4094Eが2～6 V。"
   },
   {
     "PartNumber": "45x17",

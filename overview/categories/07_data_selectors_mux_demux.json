@@ -22,7 +22,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4051"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。共通端子3番、選択入力は11・10・9番。CD4051BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4051Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x52",
@@ -36,7 +37,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4052"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。2組の共通端子は13・3番、選択入力は10・9番。CD4052BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4052Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x53",
@@ -50,7 +52,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4053"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は16番、接地は8番。負電源VEEは7番、禁止入力は6番。3組の共通端子は14・15・4番、選択入力は順に11・10・9番。CD4053BEの特長欄は単電源3～20 V。20 Vは絶対最大定格と同値で、設計上の余裕はない。CD74HC4053Eの推奨範囲はVCCが2～6 V、VEEが−6～0 V、VCC−VEEが2～10 Vで、すべてを満たす必要がある。"
   },
   {
     "PartNumber": "40x67",
@@ -64,7 +67,8 @@
     "Verified": true,
     "CompatiblePartNumbers": [
       "74x4067"
-    ]
+    ],
+    "CompatibilityNotes": "両品とも正電源は24番、接地は12番。共通端子1番、禁止入力15番。選択入力の下位から10・11・14・13番。推奨電源はCD4067BM96が3～18 V、CD74HC4067M96が2～6 V。"
   },
   {
     "PartNumber": "40x97",
