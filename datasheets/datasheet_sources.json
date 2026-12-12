@@ -30,6 +30,36 @@
     ]
   },
   {
+    "PartNumber": "40x07",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4007UBE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4007ub",
+        "DocumentId": "SCHS018C",
+        "Revision": "2003-09",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "0fa7a22b4643e9f19f6eaaf772f03307a552465f1beed0c8f10aa0ce9df706d6"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x08",
+    "Sources": [
+      {
+        "Manufacturer": "onsemi",
+        "ExactPartNumber": "MC14008BDR2G",
+        "Package": "SOIC-16",
+        "Url": "https://www.onsemi.com/pdf/datasheet/mc14008b-d.pdf",
+        "DocumentId": "MC14008B/D",
+        "Revision": "Rev. 9",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "ba65643c57bac7178c73e56ad3b0d2d82169746e51de3e15b4215a8df806b7fc"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x09",
     "Sources": [
       {
@@ -90,6 +120,96 @@
     ]
   },
   {
+    "PartNumber": "40x13",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4013BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4013b",
+        "DocumentId": "SCHS023E",
+        "Revision": "2016-09",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "426ea8a5c9f8f4d01e34d55d389a8b9d4c6d35ff0bb6f663f3c01b3e009d44ff"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x14",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4014BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4014b",
+        "DocumentId": "SCHS024C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x15",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4015BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4015b",
+        "DocumentId": "SCHS025D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "af579f05aedddedf5cbfa85947ef43648b76ace69112dfa7e4f6180a69450c80"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x16",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4016BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4016b",
+        "DocumentId": "SCHS026E",
+        "Revision": "2024-08",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "e00f4205c2f4833182c6d71afe238e255bb831f8a66d43fc20831a78f938f84d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x17",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4017BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4017b",
+        "DocumentId": "SCHS027C",
+        "Revision": "2004-02",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x18",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4018BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4018b",
+        "DocumentId": "SCHS028C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "a8b8a71c21338add4c0031b4d06c62bd363ef7430b59df38e4d3094051dac6e6"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x19",
     "Sources": [
       {
@@ -101,6 +221,51 @@
         "Revision": "2003-10",
         "AccessedOn": "2026-12-12",
         "Sha256": "2504eb4927e8aa3e94117aba8519f0e14c302e646648151361131b94a349264e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x20",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4020BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4020b",
+        "DocumentId": "SCHS030D",
+        "Revision": "2003-12",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x21",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4021BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4021b",
+        "DocumentId": "SCHS024C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x22",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4022BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4022b",
+        "DocumentId": "SCHS027C",
+        "Revision": "2004-02",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2"
       }
     ]
   },
@@ -120,6 +285,21 @@
     ]
   },
   {
+    "PartNumber": "40x24",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4024BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4024b",
+        "DocumentId": "SCHS030D",
+        "Revision": "2003-12",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x25",
     "Sources": [
       {
@@ -131,6 +311,66 @@
         "Revision": "2003-08",
         "AccessedOn": "2026-12-12",
         "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x26",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4026BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4026b",
+        "DocumentId": "SCHS031B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x27",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4027BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4027b",
+        "DocumentId": "SCHS032D",
+        "Revision": "2021-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "39b7c6db42f04708dada18434adac5126da4435aa7971aef8ca6dc9d4ea5739f"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x28",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4028BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4028b",
+        "DocumentId": "SCHS033C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "981ef65a13e92dac91ba188d33a12e63ad35e56b8cb72fbf2971fc3020250cfa"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x29",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4029BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4029b",
+        "DocumentId": "SCHS034C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "35f28b5aeaf00b47fca8e5151968d969256492938223aae2b29aa33b02413908"
       }
     ]
   },
@@ -150,6 +390,81 @@
     ]
   },
   {
+    "PartNumber": "40x31",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4031BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4031b",
+        "DocumentId": "SCHS036B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "a37d808b2a941c1a09481e14ae6e30de480a13109cef03d63d35f2e2eb9be3bc"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x33",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4033BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4033b",
+        "DocumentId": "SCHS031B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x34",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4034BM",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4034b",
+        "DocumentId": "SCHS037B",
+        "Revision": "2003-06",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "8d0cd814ad280e600be38aae1058e982a41bac04c6f5db80272c07c825272045"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x35",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4035BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4035b",
+        "DocumentId": "SCHS038C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "6d36203df9840ba764b9e50ee141f4248b74ac53f5b3a8589edeea67f1c414ad"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x40",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4040BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4040b",
+        "DocumentId": "SCHS030D",
+        "Revision": "2003-12",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x41",
     "Sources": [
       {
@@ -161,6 +476,96 @@
         "Revision": "2003-09",
         "AccessedOn": "2026-12-12",
         "Sha256": "b2a329de44e92fc2c26b98644ddb9616562735895d3657d6689717da1d237089"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x42",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4042BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4042b",
+        "DocumentId": "SCHS040D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "843720fb3dbc85303a807cda6ef1832d048ce7c2c10db6d21c5b626e12067662"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x43",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4043BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4043b",
+        "DocumentId": "SCHS041D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x44",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4044BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4044b",
+        "DocumentId": "SCHS041D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x45",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4045BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4045b",
+        "DocumentId": "SCHS042C",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "6b46e19ca83c1c82986d8d42e3314b29337a5548421991fdeb7ae2190237a04d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x46",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4046BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4046b",
+        "DocumentId": "SCHS043B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "08ddf4d70b355d8ce4787e2db9565834bf65b45bd736561964ceba0017226cbe"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x47",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4047BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4047b",
+        "DocumentId": "SCHS044C",
+        "Revision": "2003-09",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "8191b7fadfbf73940b4c3a21b7477d18e44f888b6cdb25c58b42675ca02d5c72"
       }
     ]
   },
@@ -206,6 +611,171 @@
         "Revision": "2026-02",
         "AccessedOn": "2026-12-12",
         "Sha256": "87bf3c3ed9b5008704871ba6c6191e1f774c9ba4418d19e785e4b82a0cb32a9e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x51",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4051BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4051b",
+        "DocumentId": "SCHS047O",
+        "Revision": "2026-05",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x52",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4052BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4052b",
+        "DocumentId": "SCHS047O",
+        "Revision": "2026-05",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x53",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4053BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4053b",
+        "DocumentId": "SCHS047O",
+        "Revision": "2026-05",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x54",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4054BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4054b",
+        "DocumentId": "SCHS048C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x55",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4055BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4055b",
+        "DocumentId": "SCHS048C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x56",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4056BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4056b",
+        "DocumentId": "SCHS048C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x59",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4059AM",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4059a",
+        "DocumentId": "SCHS109B",
+        "Revision": "2003-06",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "d34bc175faeb4e9db4bbd3d0bf566c430959ed9151ef2d2ab6a5f7ac32ca9282"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x60",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4060BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4060b",
+        "DocumentId": "SCHS049C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "c4170b17f1e1316a43bd4ebf2789aaea5217f25b12e80acfe8827a3216598b01"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x63",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4063BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4063b",
+        "DocumentId": "SCHS050C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "63b8ba99845c47cd0d8202e8730ca259ca58711c49458b821580ba243d2463c3"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x66",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4066BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4066b",
+        "DocumentId": "SCHS051J",
+        "Revision": "2024-08",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "fa9d767c96a509b8d2a25086fcc93d5ddae3b4e90e6a3f889089c788776520bd"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x67",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4067BM96",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4067b",
+        "DocumentId": "SCHS052D",
+        "Revision": "2024-08",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e"
       }
     ]
   },
@@ -315,6 +885,21 @@
     ]
   },
   {
+    "PartNumber": "40x76",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4076BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4076b",
+        "DocumentId": "SCHS058C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "37bbe9bd7fa80284a950e3ce92f5ff75a428ea140c5a9ca9364ea6acfdb42c95"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x77",
     "Sources": [
       {
@@ -405,6 +990,21 @@
     ]
   },
   {
+    "PartNumber": "40x89",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4089BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4089b",
+        "DocumentId": "SCHS062B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "74eea6fa4fa43bbd1e88ec0725deea100019e0d667fe4610e50129f1a927e369"
+      }
+    ]
+  },
+  {
     "PartNumber": "40x93",
     "Sources": [
       {
@@ -416,6 +1016,726 @@
         "Revision": "2003-09",
         "AccessedOn": "2026-12-12",
         "Sha256": "b05cb2149e56087c2bd6119f89547376ae7bd8cac5ef8e477fc243b315837065"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x94",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4094BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4094b",
+        "DocumentId": "SCHS063B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "b3838e5790c18f10752d505e97a0fd0e231bee12431adefa7c119d8b4fbb7c33"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x97",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4097BM",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4097b",
+        "DocumentId": "SCHS052D",
+        "Revision": "2024-08",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x98",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4098BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4098b",
+        "DocumentId": "SCHS065C",
+        "Revision": "2004-11",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "699241f92bb3178908b6f0e6ef24e57dcf26c726986c2691f97634b957197483"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x99",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4099BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4099b",
+        "DocumentId": "SCHS066C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "31b860075515c0b85d52125ca4f3b213c0e65a0051af3596311e6f531bff8136"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x02",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4502BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4502b",
+        "DocumentId": "SCHS067B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "96cc3979eb0d5166618fad4f2b74b7e112092034e1a35bd075f6eebce253380d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x03",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4503BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4503b",
+        "DocumentId": "SCHS068C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "8035e7d37b5c955ab1b9dc0b43c604f258d72439e228d920d756ebc2300985f7"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x04",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4504BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4504b",
+        "DocumentId": "SCHS069D",
+        "Revision": "2004-11",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "0d7b8f8f21ac3b3aedb524b8547c14bf7bb842e06ffe86b4cffcf44fd345b5a0"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x08",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4508BM96",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4508b",
+        "DocumentId": "SCHS070B",
+        "Revision": "2003-06",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "95b935c7107f64cb117e04590f09f64bbadc06b8eda662b457f002fe67e6bc63"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x10",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4510BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4510b",
+        "DocumentId": "SCHS071B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x11",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4511BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4511b",
+        "DocumentId": "SCHS072B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "455358b096cbbe9e24d49173ecda0c3b0b4999daa15c63d6e41d46b732a3adeb"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x12",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4512BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4512b",
+        "DocumentId": "SCHS073C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "6844e2c8796210ad056457130e7398a587e8aee282a94c418c726dbd85cbcaff"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x14",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4514BM96",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4514b",
+        "DocumentId": "SCHS074A",
+        "Revision": "2003-06",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x15",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4515BM96",
+        "Package": "SOIC-24",
+        "Url": "https://www.ti.com/lit/gpn/cd4515b",
+        "DocumentId": "SCHS074A",
+        "Revision": "2003-06",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x16",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4516BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4516b",
+        "DocumentId": "SCHS071B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x17",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4517BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4517b",
+        "DocumentId": "SCHS075",
+        "Revision": "改訂記号なし",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "19fb9c4c035e6cb4084c617c874882bf106569e0c3f9c707e1ed7d9a53f8b76d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x18",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4518BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4518b",
+        "DocumentId": "SCHS076D",
+        "Revision": "2004-03",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x20",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4520BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4520b",
+        "DocumentId": "SCHS076D",
+        "Revision": "2004-03",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x21",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4521BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4521b",
+        "DocumentId": "SCHS078C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "1ad2ba2a9d61117309bc7171de856983a39f8010f032a856ec96cad1905f54d5"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x22",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4522BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4522b",
+        "DocumentId": "SCHS079C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "fd540dc4af244a5579f68469ae3becf655855fc01f5299e13d740a0fc11db1ed"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x27",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4527BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4527b",
+        "DocumentId": "SCHS080C",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "3f7a8589572c05a57337e8ef60938d63442b25a45dd8a8683bce6262fee0d4a4"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x32",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4532BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4532b",
+        "DocumentId": "SCHS082C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "863bda6f1db4d2e9a9f22316005650ab00048c0fdef6e0dc58c52efe63ab739d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x36",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4536BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4536b",
+        "DocumentId": "SCHS083B",
+        "Revision": "2003-03",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "a341c156ea46ab0f4025ab8d879b4f21790a81f94c949c45c1db22719380e39f"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x38",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD14538BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd14538b",
+        "DocumentId": "SCHS093C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "c113510e447409bbad0a3b74c7c90101d028ca2ade18ce42e5cdb4bc9537eb0f"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x41",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4541BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd4541b",
+        "DocumentId": "SCHS085E",
+        "Revision": "2003-09",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "1c648629cd0ba6ed23056f1337c82dd2537f41ff444727656ee5ff8e50c77711"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x43",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4543BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4543b",
+        "DocumentId": "SCHS086D",
+        "Revision": "2004-04",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "659c80947b6fbf9e3e97de847d91cf638e95e7dcb92d8f8b0b7515d178e91c54"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x55",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4555BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4555b",
+        "DocumentId": "SCHS087D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x56",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4556BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4556b",
+        "DocumentId": "SCHS087D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x72",
+    "Sources": [
+      {
+        "Manufacturer": "onsemi",
+        "ExactPartNumber": "MC14572UBDG",
+        "Package": "SOIC-16",
+        "Url": "https://www.onsemi.com/pdf/datasheet/mc14572ub-d.pdf",
+        "DocumentId": "MC14572UB/D",
+        "Revision": "Rev. 11",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "bb98720292aa4c033a63183182a8cd0562366dedf244cf269bffb2ca4ec3c594"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x84",
+    "Sources": [
+      {
+        "Manufacturer": "onsemi",
+        "ExactPartNumber": "MC14584BDG",
+        "Package": "SOIC-14",
+        "Url": "https://www.onsemi.com/pdf/datasheet/mc14584b-d.pdf",
+        "DocumentId": "MC14584B/D",
+        "Revision": "Rev. 10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "3d62b37c0419745d9c5815b99c8832e61ef0c8445213a0b14e4504d173668ea9"
+      }
+    ]
+  },
+  {
+    "PartNumber": "45x85",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4585BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4585b",
+        "DocumentId": "SCHS091B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "3bbcac72a36fcf4209b35d9d442aac61c072d9b9ccf73247c513dda0be71601e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "47x24",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD4724BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd4724b",
+        "DocumentId": "SCHS092C",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "04bcb1ac4d4f1997a8c687b2d85043beba64f6fc33b894dd3c5639e556c346ea"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x102",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40102BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40102b",
+        "DocumentId": "SCHS095B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x103",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40103BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40103b",
+        "DocumentId": "SCHS095B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x105",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40105BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40105b",
+        "DocumentId": "SCHS096",
+        "Revision": "改訂記号なし",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "8d39dfbd01c5d8f44bd04cb7f19552b446c8dac5b980cfafafa6b13141dc5bfd"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x106",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40106BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd40106b",
+        "DocumentId": "SCHS097F",
+        "Revision": "2017-03",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "353407f22e66d14bd0d5c2aefc798601b4a917e802bab7c31340ee550bf167c1"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x107",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40107BE",
+        "Package": "PDIP-8",
+        "Url": "https://www.ti.com/lit/gpn/cd40107b",
+        "DocumentId": "SCHS098D",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "a1fcce8f3aec6ac51977ebdaf9e48de0f8a0496d69638012548e15fb0559df90"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x109",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40109BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40109b",
+        "DocumentId": "SCHS099B",
+        "Revision": "2003-01",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "216950867b900438dded31753454f3609724276a0f6cea486c4d735006ec1a9f"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x110",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40110BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40110b",
+        "DocumentId": "SCHS100",
+        "Revision": "改訂記号なし",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "58c2136b4c9faf63cc740c28a7ed026e7b4ae5ceb01b4ba97a88b7b23980c143"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x117",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40117BE",
+        "Package": "PDIP-14",
+        "Url": "https://www.ti.com/lit/gpn/cd40117b",
+        "DocumentId": "SCHS101C",
+        "Revision": "2003-09",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "cccb9ce58c960e2c7161bd0b7b6f0100e0a81e9efad408743d440ee4852b820b"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x147",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40147BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40147b",
+        "DocumentId": "SCHS102C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "cecfc75f1a09106ee29c3b79e0dcc9a59d5fb94821498576d57960d2ff5e2a9a"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x160",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40160BF3A",
+        "Package": "CDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40160b",
+        "DocumentId": "SCHS103C",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x161",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40161BPWR",
+        "Package": "TSSOP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40161b",
+        "DocumentId": "SCHS103C",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x174",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40174BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40174b",
+        "DocumentId": "SCHS104C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "ca2dc4be7c5d3e2ae2531e7c29c822eec6e726e0697fa43cf6eec2ddb320795d"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x175",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40175BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40175b",
+        "DocumentId": "SCHS105C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "f0854652fb727905de3451c688257688f19f6fcb8d6cec80172e144416b0f6f0"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x192",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40192BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40192b",
+        "DocumentId": "SCHS106B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x193",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40193BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40193b",
+        "DocumentId": "SCHS106B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x194",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40194BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40194b",
+        "DocumentId": "SCHS107B",
+        "Revision": "2003-07",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "370852a62ea1edb7e8a872dea87d2cb57f0b70d3902a38c11ad1ec806bd1d8b7"
+      }
+    ]
+  },
+  {
+    "PartNumber": "40x257",
+    "Sources": [
+      {
+        "Manufacturer": "TI(TexasInstruments)",
+        "ExactPartNumber": "CD40257BE",
+        "Package": "PDIP-16",
+        "Url": "https://www.ti.com/lit/gpn/cd40257b",
+        "DocumentId": "SCHS108C",
+        "Revision": "2003-10",
+        "AccessedOn": "2026-12-12",
+        "Sha256": "d7bf104125b3c586c22f4c4130b3c59224c18e57c9b2523a98922c447b68dbc0"
       }
     ]
   }
