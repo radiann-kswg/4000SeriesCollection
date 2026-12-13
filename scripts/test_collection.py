@@ -8,7 +8,7 @@ from io import StringIO
 from pathlib import Path
 
 from check_datasheet_sources import verify
-from check_overview import check, crossref
+from check_overview import PLAN_RARITIES, check, crossref
 from sync_collection import ROOT, STATUS, load, outputs, sync, validate
 
 
@@ -22,6 +22,29 @@ class CollectionTest(unittest.TestCase):
         self.assertTrue(check([dict(self.items[0], Rarity="Unknown")]))
         self.assertTrue(check(self.items[:2][::-1]))
         self.assertTrue(check(self.items[:1] * 2))
+
+    def test_local_plans_are_disjoint_subsets(self):
+        allowed = {f"4000_series_ic_purchase_{suffix}.json": values
+                   for suffix, values in PLAN_RARITIES.items()}
+        directory = ROOT / "getstarting"
+        if not directory.is_dir():
+            self.skipTest("ローカル台帳なし")
+        catalog = {item["PartNumber"]: item for item in self.items}
+        seen = set()
+        for path in directory.glob("4000_series_ic_purchase_*.json"):
+            self.assertIn(path.name, allowed)
+            previous = -1
+            for item in json.loads(path.read_text(encoding="utf-8")):
+                pn = item["PartNumber"]
+                self.assertIn(pn, catalog)
+                self.assertNotIn(pn, seen)
+                seen.add(pn)
+                self.assertGreater(int(pn), previous, pn)
+                previous = int(pn)
+                self.assertIn(catalog[pn]["Rarity"], allowed[path.name], pn)
+                self.assertEqual(item["Category"], catalog[pn]["Category"], pn)
+                if "Rarity" in item:
+                    self.assertEqual(item["Rarity"], catalog[pn]["Rarity"], pn)
 
     def test_numeric_part_numbers(self):
         parts = [{"PartNumber": pn} for pn in ("4002", "4511", "4724", "40103", "40257")]
