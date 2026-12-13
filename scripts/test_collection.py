@@ -18,6 +18,7 @@ class CollectionTest(unittest.TestCase):
 
     def test_parts_and_ratings(self):
         self.assertTrue(all(i["Rarity"] for i in self.items))
+        self.assertEqual(check([dict(self.items[0], Rarity="LegendaryNerd(LU)")]), [])
         self.assertTrue(check([dict(self.items[0], Rarity="Unknown")]))
         self.assertTrue(check(self.items[:2][::-1]))
         self.assertTrue(check(self.items[:1] * 2))

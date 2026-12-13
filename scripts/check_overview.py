@@ -2,7 +2,7 @@
 """マスター（overview/4000_series_ic_overview.json）の形を検査する。
 
 - PartNumber は `4002`・`4511`・`40103` の形で、重複が無く、番号の昇順に並んでいる
-- Rarity は空か、決められた 9 区分のどれか
+- Rarity は空か、決められた 10 区分のどれか
 - Verified が true の要素は Category・Description・Description_JP が埋まっている（Rarity は別の調査で埋める）
 - --crossref に 7400SeriesCollection のマスターを渡すと、互換番号が両側で一致するかを確かめる
 
@@ -18,10 +18,14 @@ import sys
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OVERVIEW = os.path.join(BASE_DIR, "overview", "4000_series_ic_overview.json")
-RARITIES = {
-    "Commons", "Normal", "Normal+", "Rare", "SuperRare",
-    "Abolition(R+)", "Maniac(SR+)", "ManiacRare(SSR)", "VeryNerd(UR)",
+PLAN_RARITIES = {
+    "plan_normal_or_lower": {"Commons", "Normal", "Normal+"},
+    "plan_rare": {"Rare"},
+    "plan_maniac": {"SuperRare", "Abolition(R+)", "Maniac(SR+)"},
+    "wishlist_very_nerd": {"ManiacRare(SSR)", "VeryNerd(UR)"},
+    "wishlist_legendary_nerd": {"LegendaryNerd(LU)"},
 }
+RARITIES = set().union(*PLAN_RARITIES.values())
 PART_RE = re.compile(r"4[0-9]{3,4}")
 
 

@@ -62,7 +62,9 @@ git submodule update --init
 <details>
 <summary><b>レア度</b></summary>
 
-レア度は [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) と同じ [9 区分](AGENTS.md#レア度の調べ方)です。4000 系の実品を少量で入手できるかで評価します。メーカーの供給状態が未照合の判定は暫定です。在庫と価格は変動します。
+レア度は [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) と同じ [10 区分](AGENTS.md#レア度の調べ方)です。4000 系の実品を少量で入手できるかで評価します。メーカーの供給状態が未照合の判定は暫定です。在庫と価格は変動します。
+
+最上位の `LegendaryNerd(LU)` は、個人での入手が `74x508` 並みかそれ以上に難しい品です。[比較記録](work-in-progress/2026-12-13_legendary_nerd.md)と[LU 専用台帳の案内](getstarting.example/README.md)を参照してください。
 
 </details>
 
