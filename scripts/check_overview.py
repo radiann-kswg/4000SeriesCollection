@@ -47,6 +47,8 @@ def check(items):
         rarity = item.get("Rarity", "")
         if rarity and rarity not in RARITIES:
             errors.append(f"{part}: Rarity {rarity!r} は区分に無い")
+        if "FakeCaution" in item and not isinstance(item["FakeCaution"], bool):
+            errors.append(f"{part}: FakeCaution が真偽値でない")
         if item.get("Verified"):
             for key in ("Category", "Description", "Description_JP"):
                 if not item.get(key):

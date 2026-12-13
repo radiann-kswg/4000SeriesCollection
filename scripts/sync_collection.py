@@ -61,6 +61,8 @@ def validate(items, records):
             date.fromisoformat(s["AccessedOn"])
     for item in items:
         pn = item["PartNumber"]
+        if "FakeCaution" in item and not isinstance(item["FakeCaution"], bool):
+            raise ValueError(f"{pn} FakeCaution が真偽値でない")
         if type(item["Verified"]) is not bool:
             raise ValueError(f"{pn} Verified が真偽値でない")
         if item["Verified"] and pn not in index:
@@ -93,6 +95,10 @@ def outputs(items, sources, base=ROOT):
         rarity = item["Rarity"] or "未判定"
         page = [f"# {pn}　{desc}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
                 f"[分類別JSON](../../../overview/categories/{category}.json)", ""]
+        if item.get("FakeCaution") is True:
+            page += ["**贋作注意**　購入前にメーカー、系列、末尾記号と現物の刻印を照合してください。", ""]
+        elif item.get("FakeCaution") is False:
+            page += ["**贋作の心配なし**（判定時点の対象に限る）", ""]
         if item["Verified"]:
             page += [item["Description"], ""]
             packages = "、".join(s["Package"] for s in refs)

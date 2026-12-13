@@ -21,8 +21,12 @@ LU 採用は0件。マスターと生成物の判定は維持。AGENTS.md、READ
 
 - `python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/7400_series_ic_overview.json` で140件、互換27組が一致。
 - `python scripts/sync_collection.py` で差分なし。
-- `python -m unittest discover -s scripts` で12件成功。LU の受理、未定義区分の拒否、生成物とリンクを確認した。手元に台帳がある場合、購入予定・希望の各行について、分類、振り分け、番号の順序と重複を読み取り専用で検査する。
+- `python -m unittest discover -s scripts` で13件成功。LU の受理、未定義区分の拒否、生成物とリンクを確認した。手元に台帳がある場合、購入予定・希望の各行について、分類、振り分け、番号の順序と重複を読み取り専用で検査する。
 - マスター140件と分類別 JSON、型番別ページ、目次のレア度を照合し、不一致は0件。個別の照合記録は Git 管理外。
+
+## 贋作注意の表示
+
+任意フィールド `FakeCaution` を 7400 系と同じ意味で受け付ける。検査と型番別ページの生成で真偽値と未判定を区別した。4000 系で具体的な判定根拠のない番号は未判定のままとした。
 
 ## 残課題
 
