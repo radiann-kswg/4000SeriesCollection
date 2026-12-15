@@ -1,0 +1,76 @@
+{
+  "part": "4030",
+  "package_pins": 14,
+  "source": {
+    "manufacturer": "Toshiba",
+    "device": "TC4030BP",
+    "package": "DIP14-P-300-2.54",
+    "doc_id": "TC4030BP/BF (17737)",
+    "revision": "2026-04-21",
+    "url": "https://toshiba.semicon-storage.com/info/TC4030BF_datasheet_en_20140301.pdf?did=17737&prodName=TC4030BF",
+    "checked": "2026-12-15",
+    "page": 1,
+    "method": "メーカー PDF の端子図の構造化表示と機能表、pp.2–3 の動作範囲・静特性を照合。画像の直接表示は未確認。",
+    "confidence": 90
+  },
+  "pins": {
+    "1": {
+      "name": "A1",
+      "dir": "input"
+    },
+    "2": {
+      "name": "B1",
+      "dir": "input"
+    },
+    "3": {
+      "name": "X1",
+      "dir": "output"
+    },
+    "4": {
+      "name": "X2",
+      "dir": "output"
+    },
+    "5": {
+      "name": "B2",
+      "dir": "input"
+    },
+    "6": {
+      "name": "A2",
+      "dir": "input"
+    },
+    "7": {
+      "name": "VSS",
+      "dir": "ground"
+    },
+    "8": {
+      "name": "A3",
+      "dir": "input"
+    },
+    "9": {
+      "name": "B3",
+      "dir": "input"
+    },
+    "10": {
+      "name": "X3",
+      "dir": "output"
+    },
+    "11": {
+      "name": "X4",
+      "dir": "output"
+    },
+    "12": {
+      "name": "B4",
+      "dir": "input"
+    },
+    "13": {
+      "name": "A4",
+      "dir": "input"
+    },
+    "14": {
+      "name": "VDD",
+      "dir": "power"
+    }
+  },
+  "silk_desc": "TC4030BP   Quad XOR   5V only",
+  "silk_desc_jp": "4回路 XOR  白色LEDは不一致で点灯"
+}
