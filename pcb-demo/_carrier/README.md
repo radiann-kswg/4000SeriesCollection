@@ -10,12 +10,13 @@
 
 ## 再生成
 
+**4030 専用。** `--generate` は一覧全体を 4030 の 1 件で書き直す。再生成や別型番の追加は [サンプル PCBA の設計手順](../SAMPLE_PCBA.md) に従う。
+
 KiCad 10.0.3 と独立した姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) （検査時の版 `cadbdbe`）を同じ親の下に置く。作図・検査時に限り共通の Python 関数とスイッチ概形を参照する。生成済みの KiCad ファイルはこのリポジトリだけで開ける。スイッチの STEP は概形で高さの保証には使えない。
 
 ```powershell
-# KiCad 同梱 Python と kicad-cli が PATH にある環境。作り直しで UUID が変わる。
-python scripts/specimen_4030.py --generate
-python ../7400SeriesCollection/scripts/check_specimen_tiles.py --write-bom 4030
+# 保存済みの版を検査する。KiCad 同梱 Python と kicad-cli を PATH に設定。
+python ../7400SeriesCollection/scripts/check_specimen_tiles.py 4030
 python scripts/specimen_4030.py
 python ../7400SeriesCollection/scripts/audit_tile_assembly.py --via-gap --legend 4030
 ```

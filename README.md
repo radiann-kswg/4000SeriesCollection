@@ -13,7 +13,7 @@
 | 実型番から資料を探す | [収集状況](datasheets/4000_series_ic_datasheet_collection_status.json) · [出典・版・SHA-256](datasheets/datasheet_sources.json) |
 | 動作条件を原本で確かめる | [4011 の入力電圧と伝搬遅延](usage/parts/4011/4011.md) · [4053 のオン抵抗と端子表の注意点](usage/parts/4053/4053.md) · [40104 のセットアップ時間](usage/parts/40104/40104.md) |
 | 配線を確認する | [照合記録の雛形](usage/checklist.md) · [4011 の例](usage/parts/4011/4011.md) |
-| 展示基板を準備する | [4030 の試作設計](pcb-demo/_carrier/README.md) · [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
+| 展示基板を準備する | [設計・再開・検査手順](pcb-demo/SAMPLE_PCBA.md) · [4030 の試作設計](pcb-demo/_carrier/README.md) · [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
 | 74 系の対応品を探す | マスターの `CompatiblePartNumbers` · 姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) |
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/4000SeriesStructure)（サブモジュール 4000SeriesStructure。4000B / 4000UB の内部構造の図と型番ごとの補足） |
 | 個人の入手履歴を付ける | [台帳の雛形](getstarting.example/README.md) |
