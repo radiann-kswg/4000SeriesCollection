@@ -13,7 +13,7 @@
 | 実型番から資料を探す | [収集状況](datasheets/4000_series_ic_datasheet_collection_status.json) · [出典・版・SHA-256](datasheets/datasheet_sources.json) |
 | 動作条件を原本で確かめる | [4011 の入力電圧と伝搬遅延](usage/parts/4011/4011.md) · [4053 のオン抵抗と端子表の注意点](usage/parts/4053/4053.md) · [40104 のセットアップ時間](usage/parts/40104/40104.md) |
 | 配線を確認する | [照合記録の雛形](usage/checklist.md) · [4011 の例](usage/parts/4011/4011.md) |
-| 展示基板を準備する | [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
+| 展示基板を準備する | [4030 の試作設計](pcb-demo/_carrier/README.md) · [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
 | 74 系の対応品を探す | マスターの `CompatiblePartNumbers` · 姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) |
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/4000SeriesStructure)（サブモジュール 4000SeriesStructure。4000B / 4000UB の内部構造の図と型番ごとの補足） |
 | 個人の入手履歴を付ける | [台帳の雛形](getstarting.example/README.md) |
@@ -142,7 +142,7 @@ python scripts/check_datasheet_sources.py --part 4011 --cached --page 1
 ├── datasheets/               # 出典の記録と収集状況（PDF 本体は Git 管理外）
 ├── usage/                    # 型番別ページ、配線の照合記録の雛形
 ├── structures/               # 【サブモジュール】回路構造の資料（4000SeriesStructure）
-├── pcb-demo/                 # 展示基板の準備（型番とパッケージ、KiCad の雛形）
+├── pcb-demo/                 # 展示基板（型番とパッケージ、KiCad の雛形、配線済みタイル）
 ├── docs/design/              # 概要の図
 ├── scripts/                  # 検査、一覧の生成、出典の確認、テスト
 ├── getstarting.example/      # 台帳（入手履歴）の雛形。実データの getstarting/ は Git 管理外
