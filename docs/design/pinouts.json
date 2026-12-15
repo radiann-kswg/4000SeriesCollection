@@ -1380,13 +1380,14 @@
     "part": "40104",
     "pins": "1:OE:input 2:SRIN:input 3:D0:input 4:D1:input 5:D2:input 6:D3:input 7:SLIN:input 8:VSS:ground 9:S0:input 10:S1:input 11:CLK:input 12:Q3:tri_state 13:Q2:tri_state 14:Q1:tri_state 15:Q0:tri_state 16:VDD:power",
     "wires": [
-      "9,10|モードを両方Hに",
-      "6,5,4,3,11|立ち上がりで0101を取込む",
-      "9,10|モードを両方Lに",
-      "1,12,13,14,15|出力許可Hで0101を読む"
+      "9,10,1|両モードを H、出力許可を L に設定",
+      "6,5,4,3,11|CLK の立上りで 0101 を取り込む",
+      "11,9,10|CLK を L に戻し、両モードを L にする",
+      "1,12,13,14,15|CLK を L に保ち出力許可 H で 0101 を読む"
     ],
     "page": 378,
-    "confidence": 88
+    "confidence": 88,
+    "note": "両モードを L にしたまま次の CLK 立上りを与えると同期消去される。直前の値を読むのはその立上りまで。"
   },
   {
     "part": "40105",
