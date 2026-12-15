@@ -114,6 +114,12 @@ def source_lines(source):
     yield ""
 
 
+STRUCTURE_FIGURES = {
+    "4013", "4020", "4027", "4042", "4046", "4052", "4053", "4060", "4093", "4097",
+    "4521", "4538", "40102", "40103", "40104", "40105", "40106", "40181", "40182",
+}
+
+
 def pin_lines(pin, source, count):
     pn = pin["part"]
     guide = source["ReadingGuide"]
@@ -227,7 +233,7 @@ def outputs(items, sources, base=ROOT):
         else:
             page += ["[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。", ""]
         page += ["## 関連資料", ""]
-        if pn in {"4046", "4093", "40106", "40181", "40182", "40104", "40105"}:
+        if pn in STRUCTURE_FIGURES:
             page += [f"[{pn} の構造図と解説](https://github.com/radiann-kswg/4000SeriesStructure/blob/main/parts/{pn}.md)", ""]
         related = item.get("CompatiblePartNumbers")
         if related:
