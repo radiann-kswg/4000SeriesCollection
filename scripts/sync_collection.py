@@ -114,7 +114,60 @@ def source_lines(source):
     yield ""
 
 
+def pin_lines(pin, source, count):
+    pn = pin["part"]
+    guide = source["ReadingGuide"]
+    n = pin["page"]
+    if not any(n == page and "端子" in label for label, page in guide["Pages"].items()):
+        raise ValueError(f"{pn} 端子図の出典頁を確認")
+    names = {}
+    for field in pin["pins"].split():
+        number, name, role = field.split(":")
+        i = int(number)
+        if not 1 <= i <= count or i in names or not name:
+            raise ValueError(f"{pn} 端子 {number} を確認")
+        names[i] = (name, role)
+    missing = sorted(set(range(1, count + 1)) - names.keys())
+    if missing != ([12] if pn == "4057" else []) or not 85 <= pin["confidence"] <= 100:
+        raise ValueError(f"{pn} 端子の不足・信頼度を確認")
+    variant = source["ExactPartNumber"]
+    url = urldefrag(source["Url"]).url
+    yield "## ピン配置と配線"
+    yield ""
+    yield f"[![{variant} の端子と配線例。{pin['wires'][0].split('|')[1]}](pinout.svg)](pinout.svg)"
+    yield ""
+    yield (f"端子図の下書き · {variant}（{source['Package']}） · "
+           f"[PDF {n} 頁]({url}#page={n}) · 読み取り信頼度 {pin['confidence']}%")
+    if pn == "4062":
+        yield ""
+        yield "T 品は円形の 12 端子。K 品は平型の 16 端子で、図の端子番号は適用できない。"
+    if missing:
+        yield ""
+        yield "12 番は図 9 から役割を確認できず保留。未接続とみなさない。"
+    yield ""
+    yield "<details>"
+    yield "<summary>端子名と配線例を文字で読む</summary>"
+    yield ""
+    yield "端子名は略記。極性、未使用の入力と外付け部品の条件は上記資料で確認する。"
+    yield ""
+    for wire in pin["wires"]:
+        ids, text = wire.split("|")
+        if not text or any(names[int(i)][1] == "nc" for i in ids.split(",")):
+            raise ValueError(f"{pn} 配線例を確認")
+        yield f"- {ids.replace(',', ', ')} 番　{text}"
+    yield ""
+    for start in range(0, len(names), 5):
+        yield "　".join(f"{i} `{names[i][0]}`" for i in sorted(names)[start:start + 5]) + "<br>"
+    yield ""
+    yield "</details>"
+    yield ""
+
+
 def outputs(items, sources, base=ROOT):
+    rows = json.loads(read(ROOT / "docs/design/pinouts.json"))
+    pinouts = {r["part"]: r for r in rows}
+    if len(rows) != len(pinouts):
+        raise ValueError("端子図の型番の重複")
     with_notes = set()
     groups = defaultdict(list)
     status = []
@@ -151,6 +204,8 @@ def outputs(items, sources, base=ROOT):
             page.extend(source_lines(source))
         if not refs:
             page += ["個別PDFは未登録。", ""]
+        if refs and item["Verified"]:
+            page.extend(pin_lines(pinouts[pn], refs[0], item["Pins"]))
         record = base / "usage/parts" / pn / "verification.md"
         if record.is_file():
             with_notes.add(pn)

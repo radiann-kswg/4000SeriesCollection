@@ -87,7 +87,7 @@
     "Description_JP": "200段ダイナミックシフトレジスタ",
     "Rarity": "ManiacRare(SSR)",
     "Units": 1,
-    "Pins": 16,
+    "Pins": 12,
     "WikipediaCategory": "Shift registers",
     "Verified": true
   },

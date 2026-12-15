@@ -1,0 +1,1599 @@
+[
+  {
+    "part": "4000",
+    "pins": "1:NC:nc 2:NC:nc 3:A:input 4:B:input 5:C:input 6:J:output 7:VSS:ground 8:G:input 9:L:output 10:K:output 11:D:input 12:E:input 13:F:input 14:VDD:power",
+    "wires": [
+      "11,12,13|全てLから1本ずつHへ",
+      "10|KがHからLへ変わる"
+    ],
+    "page": 54,
+    "confidence": 88
+  },
+  {
+    "part": "4001",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "1,2|両方Lから順にHへ",
+      "3|両方LのときだけH"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4002",
+    "pins": "1:J:output 2:A:input 3:B:input 4:C:input 5:D:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:K:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|全てLから1本ずつHへ",
+      "1|全てLのときだけH"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4006",
+    "pins": "1:D1:input 2:D1+4':output 3:CLK:input 4:D2:input 5:D3:input 6:D4:input 7:VSS:ground 8:D4+4:output 9:D4+5:output 10:D3+4:output 11:D2+4:output 12:D2+5:output 13:D1+4:output 14:VDD:power",
+    "wires": [
+      "4|Lで埋めてHを1回入力",
+      "3|クロックを立ち下げる",
+      "11,12|4段目と5段目のHを比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4007",
+    "pins": "1:P2D:analog 2:P2S:analog 3:G2:input 4:N2S:analog 5:N2D:analog 6:G1:input 7:VSS:ground 8:N1D:analog 9:N3S:analog 10:G3:input 11:P3:analog 12:N3-P3:analog 13:P1:analog 14:VDD:power",
+    "wires": [
+      "11|VDDへ接続",
+      "9|VSSへ接続",
+      "10|共通ゲートをLからHへ",
+      "12|出力はHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4008",
+    "pins": "1:A4:input 2:B3:input 3:A3:input 4:B2:input 5:A2:input 6:B1:input 7:A1:input 8:VSS:ground 9:Cin:input 10:S1:output 11:S2:output 12:S3:output 13:S4:output 14:Cout:output 15:B4:input 16:VDD:power",
+    "wires": [
+      "1,3,5,7|Aの全ビットをHに",
+      "15,2,4,6|Bの全ビットをLに",
+      "9|桁上げ入力をLからHへ",
+      "10,11,12,13,14|和は0、桁上げはH"
+    ],
+    "page": 1,
+    "confidence": 95
+  },
+  {
+    "part": "4009",
+    "pins": "1:VCC:power 2:G:output 3:A:input 4:H:output 5:B:input 6:I:output 7:C:input 8:VSS:ground 9:D:input 10:J:output 11:E:input 12:K:output 13:NC:nc 14:F:input 15:L:output 16:VDD:power",
+    "wires": [
+      "3|電源条件を守りAをLからHへ",
+      "2|GはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4010",
+    "pins": "1:VCC:power 2:G:output 3:A:input 4:H:output 5:B:input 6:I:output 7:C:input 8:VSS:ground 9:D:input 10:J:output 11:E:input 12:K:output 13:NC:nc 14:F:input 15:L:output 16:VDD:power",
+    "wires": [
+      "3|電源条件を守りAをLからHへ",
+      "2|GはLからHへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4011",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "2|BをHに固定",
+      "1|AをLからHへ",
+      "3|JはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4012",
+    "pins": "1:J:output 2:A:input 3:B:input 4:C:input 5:D:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:K:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|全てHから1本ずつLへ",
+      "1|全てHのときだけL"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4013",
+    "pins": "1:Q1:output 2:/Q1:output 3:CLK1:input 4:RESET1:input 5:D1:input 6:SET1:input 7:VSS:ground 8:SET2:input 9:D2:input 10:RESET2:input 11:CLK2:input 12:/Q2:output 13:Q2:output 14:VDD:power",
+    "wires": [
+      "4,6|リセットとセットをLに",
+      "5|D1をHに",
+      "3|クロックを立ち上げる",
+      "1,2|Q1はH、反転側はL"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4014",
+    "pins": "1:PI8:input 2:Q6:output 3:Q8:output 4:PI4:input 5:PI3:input 6:PI2:input 7:PI1:input 8:VSS:ground 9:P/S:input 10:CLK:input 11:SI:input 12:Q7:output 13:PI5:input 14:PI6:input 15:PI7:input 16:VDD:power",
+    "wires": [
+      "1|並列入力は8段目だけH",
+      "9|並列選択をHに",
+      "10|クロックを立ち上げる",
+      "3|Q8がHに変わる"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4015",
+    "pins": "1:CLKB:input 2:Q4B:output 3:Q3A:output 4:Q2A:output 5:Q1A:output 6:RESETA:input 7:DATAA:input 8:VSS:ground 9:CLKA:input 10:Q4A:output 11:Q3B:output 12:Q2B:output 13:Q1B:output 14:RESETB:input 15:DATAB:input 16:VDD:power",
+    "wires": [
+      "6|リセットをHからLへ",
+      "7|順にH、L、L、Lを入力",
+      "9|クロックを4回立ち上げる",
+      "5,10|Hが1段目から4段目へ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4016",
+    "pins": "1:AIN:analog 2:AOUT:analog 3:BIN:analog 4:BOUT:analog 5:CTRLB:input 6:CTRLC:input 7:VSS:ground 8:CIN:analog 9:COUT:analog 10:DOUT:analog 11:DIN:analog 12:CTRLD:input 13:CTRLA:input 14:VDD:power",
+    "wires": [
+      "1|範囲内の信号を与える",
+      "13|Hで導通、Lで遮断",
+      "2|バイアスを設け電圧を観測"
+    ],
+    "page": 2,
+    "confidence": 95
+  },
+  {
+    "part": "4017",
+    "pins": "1:5:output 2:1:output 3:0:output 4:2:output 5:6:output 6:7:output 7:3:output 8:VSS:ground 9:8:output 10:4:output 11:9:output 12:COUT:output 13:INH:input 14:CLK:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "15|リセットをHからLへ",
+      "13|クロック禁止をLに",
+      "14|立ち上がりを10回入力",
+      "3,2,11|Hの移動を0、1、9で確認"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4018",
+    "pins": "1:DATA:input 2:JAM1:input 3:JAM2:input 4:/Q2:output 5:/Q1:output 6:/Q3:output 7:JAM3:input 8:VSS:ground 9:JAM4:input 10:PE:input 11:/Q4:output 12:JAM5:input 13:/Q5:output 14:CLK:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "6,1|3段目の反転出力を入力へ",
+      "10|プリセットを解除",
+      "15|リセットをHからLへ",
+      "14,6|クロック6周期で帰還1周期"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4019",
+    "pins": "1:B4:input 2:A3:input 3:B3:input 4:A2:input 5:B2:input 6:A1:input 7:B1:input 8:VSS:ground 9:Ka:input 10:D1:output 11:D2:output 12:D3:output 13:D4:output 14:Kb:input 15:A4:input 16:VDD:power",
+    "wires": [
+      "6,7|A1とB1にデータを入力",
+      "9,14|KaとKbを共にHに",
+      "10|D1はA1とB1の論理和"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4020",
+    "pins": "1:Q12:output 2:Q13:output 3:Q14:output 4:Q6:output 5:Q5:output 6:Q7:output 7:Q4:output 8:VSS:ground 9:Q1:output 10:CLK:input 11:RESET:input 12:Q9:output 13:Q8:output 14:Q10:output 15:Q11:output 16:VDD:power",
+    "wires": [
+      "11|リセットをHからLへ",
+      "10|立ち下がりを8回入力",
+      "9,7|Q1は毎回反転、Q4は8回でH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4021",
+    "pins": "1:PI8:input 2:Q6:output 3:Q8:output 4:PI4:input 5:PI3:input 6:PI2:input 7:PI1:input 8:VSS:ground 9:P/S:input 10:CLK:input 11:SI:input 12:Q7:output 13:PI5:input 14:PI6:input 15:PI7:input 16:VDD:power",
+    "wires": [
+      "1|並列入力は8段目だけH",
+      "9|並列選択をHに",
+      "3|クロックを待たずQ8がH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4022",
+    "pins": "1:1:output 2:0:output 3:2:output 4:5:output 5:6:output 6:NC:nc 7:3:output 8:VSS:ground 9:NC:nc 10:7:output 11:4:output 12:COUT:output 13:INH:input 14:CLK:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "15|リセットをHからLへ",
+      "13|クロック禁止をLに",
+      "14|立ち上がりを8回入力",
+      "10,2|7回目に出力7、次に0がH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4023",
+    "pins": "1:A:input 2:B:input 3:D:input 4:E:input 5:F:input 6:K:output 7:VSS:ground 8:C:input 9:J:output 10:L:output 11:I:input 12:H:input 13:G:input 14:VDD:power",
+    "wires": [
+      "1,2|AとBをHに固定",
+      "8|CをLからHへ",
+      "9|JはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4024",
+    "pins": "1:CLK:input 2:RESET:input 3:Q7:output 4:Q6:output 5:Q5:output 6:Q4:output 7:VSS:ground 8:NC:nc 9:Q3:output 10:NC:nc 11:Q2:output 12:Q1:output 13:NC:nc 14:VDD:power",
+    "wires": [
+      "2|リセットをHからLへ",
+      "1|クロックを入力",
+      "12,3|2分周と128分周を比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4025",
+    "pins": "1:A:input 2:B:input 3:D:input 4:E:input 5:F:input 6:K:output 7:VSS:ground 8:C:input 9:J:output 10:L:output 11:I:input 12:H:input 13:G:input 14:VDD:power",
+    "wires": [
+      "1,2|AとBをLに固定",
+      "8|CをLからHへ",
+      "9|JはHからLへ"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4026",
+    "pins": "1:CLK:input 2:INH:input 3:DEI:input 4:DEO:output 5:COUT:output 6:f:output 7:g:output 8:VSS:ground 9:d:output 10:a:output 11:e:output 12:b:output 13:c:output 14:cRAW:output 15:RESET:input 16:VDD:power",
+    "wires": [
+      "15|リセットをHからLへ",
+      "2,3|禁止はL、表示許可はH",
+      "1|クロックを1回立ち上げる",
+      "12,13|表示1でbとcが点灯"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4027",
+    "pins": "1:Q2:output 2:/Q2:output 3:CLK2:input 4:RESET2:input 5:K2:input 6:J2:input 7:SET2:input 8:VSS:ground 9:SET1:input 10:J1:input 11:K1:input 12:RESET1:input 13:CLK1:input 14:/Q1:output 15:Q1:output 16:VDD:power",
+    "wires": [
+      "9,12|セットL、リセットHからL",
+      "10,11|JとKをHに",
+      "13|クロックを2回立ち上げる",
+      "15|Q1がL、H、Lと反転"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4028",
+    "pins": "1:4:output 2:2:output 3:0:output 4:7:output 5:9:output 6:5:output 7:6:output 8:VSS:ground 9:8:output 10:A:input 11:D:input 12:C:input 13:B:input 14:1:output 15:3:output 16:VDD:power",
+    "wires": [
+      "11,12,13,10|DCBAに0101を入力",
+      "6|出力5だけがH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4029",
+    "pins": "1:PE:input 2:Q4:output 3:JAM4:input 4:JAM1:input 5:/CIN:input 6:Q1:output 7:/COUT:output 8:VSS:ground 9:BIN/DEC:input 10:UP/DN:input 11:Q2:output 12:JAM2:input 13:JAM3:input 14:Q3:output 15:CLK:input 16:VDD:power",
+    "wires": [
+      "3,13,12,4|JAMに1001を設定",
+      "1,5|読込み後に両方Lへ",
+      "9,10|10進はL、加算はH",
+      "15,6,2|立ち上がりで9から0へ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4030",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "1|AをLに固定",
+      "2|BをLからHへ",
+      "3|JがBに追従"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4031",
+    "pins": "1:DIN2:input 2:CLK:input 3:NC:nc 4:NC:nc 5:Q':output 6:Q:output 7:/Q:output 8:VSS:ground 9:CLD:output 10:MODE:input 11:NC:nc 12:NC:nc 13:NC:nc 14:NC:nc 15:DIN1:input 16:VDD:power",
+    "wires": [
+      "10|モードをLに",
+      "15|Lで埋めHを1回入力",
+      "2|クロックの立ち上がりを数える",
+      "6|64回目にQがH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4032",
+    "pins": "1:SUM3:output 2:INV3:input 3:CLK:input 4:SUM2:output 5:INV2:input 6:CR:input 7:INV1:input 8:VSS:ground 9:SUM1:output 10:A1:input 11:B1:input 12:B2:input 13:A2:input 14:B3:input 15:A3:input 16:VDD:power",
+    "wires": [
+      "6,7|桁上げ消去後、反転なしに",
+      "10,11|両方に01を下位から入力",
+      "3|ビットごとにクロックを送る",
+      "9|正論理で順に0、1を読む"
+    ],
+    "page": 147,
+    "confidence": 88
+  },
+  {
+    "part": "4033",
+    "pins": "1:CLK:input 2:INH:input 3:RBI:input 4:RBO:output 5:COUT:output 6:f:output 7:g:output 8:VSS:ground 9:d:output 10:a:output 11:e:output 12:b:output 13:c:output 14:LT:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "3,14|ゼロ消去とランプ試験を解除",
+      "15|リセットをHからLへ",
+      "2,1|禁止Lで立ち上がりを10回",
+      "5|桁上げ出力が1周期変化"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4034",
+    "pins": "1:B8:inout 2:B7:inout 3:B6:inout 4:B5:inout 5:B4:inout 6:B3:inout 7:B2:inout 8:B1:inout 9:AE:input 10:SI:input 11:A/B:input 12:VSS:ground 13:P/S:input 14:A/S:input 15:CLK:input 16:A1:inout 17:A2:inout 18:A3:inout 19:A4:inout 20:A5:inout 21:A6:inout 22:A7:inout 23:A8:inout 24:VDD:power",
+    "wires": [
+      "13,11|P/SをL、A/BをHに",
+      "10|Lで埋めHを1回入力",
+      "15|クロックを立ち上げる",
+      "8,7|B1からB2への移動を確認"
+    ],
+    "page": 6,
+    "confidence": 90
+  },
+  {
+    "part": "4035",
+    "pins": "1:Q1:output 2:T/C:input 3:/K:input 4:J:input 5:RESET:input 6:CLK:input 7:P/S:input 8:VSS:ground 9:PI1:input 10:PI2:input 11:PI3:input 12:PI4:input 13:Q4:output 14:Q3:output 15:Q2:output 16:VDD:power",
+    "wires": [
+      "12,11,10,9|並列入力を0011に",
+      "7,6|並列選択Hで立ち上げる",
+      "2|クロックを止めてHからLへ",
+      "13,14,15,1|0011から1100へ反転"
+    ],
+    "page": 5,
+    "confidence": 90
+  },
+  {
+    "part": "4037",
+    "pins": "1:VCC:power 2:B:input 3:C1:input 4:A:input 5:C2:input 6:C3:input 7:VSS:ground 8:D3:output 9:E3:output 10:D2:output 11:E2:output 12:E1:output 13:D1:output 14:VDD:power",
+    "wires": [
+      "4,2|互いに逆相の矩形波を入力",
+      "3|ビット境界でC1を変える",
+      "13,12|相補出力の位相を確認"
+    ],
+    "page": 521,
+    "confidence": 88
+  },
+  {
+    "part": "4038",
+    "pins": "1:SUM3:output 2:INV3:input 3:CLK:input 4:SUM2:output 5:INV2:input 6:CR:input 7:INV1:input 8:VSS:ground 9:SUM1:output 10:A1:input 11:B1:input 12:B2:input 13:A2:input 14:B3:input 15:A3:input 16:VDD:power",
+    "wires": [
+      "6,7|桁上げ消去後、反転なしに",
+      "10,11|両方に01を下位から入力",
+      "3|ビットごとにクロックを送る",
+      "9|負論理で順に0、1を読む"
+    ],
+    "page": 147,
+    "confidence": 88
+  },
+  {
+    "part": "4040",
+    "pins": "1:Q12:output 2:Q6:output 3:Q5:output 4:Q7:output 5:Q4:output 6:Q3:output 7:Q2:output 8:VSS:ground 9:Q1:output 10:CLK:input 11:R:input 12:Q9:output 13:Q8:output 14:Q10:output 15:Q11:output 16:VDD:power",
+    "wires": [
+      "11|リセットをHからLへ",
+      "10|クロックを入力",
+      "9,7,1|2・4・4096分周を比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4041",
+    "pins": "1:E:output 2:F:output 3:A:input 4:G:output 5:H:output 6:B:input 7:VSS:ground 8:K:output 9:L:output 10:C:input 11:M:output 12:N:output 13:D:input 14:VDD:power",
+    "wires": [
+      "3|AをLからHへ",
+      "1|EはLからHへ",
+      "2|FはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4042",
+    "pins": "1:Q4:output 2:Q1:output 3:/Q1:output 4:D1:input 5:CLK:input 6:POL:input 7:D2:input 8:VSS:ground 9:/Q2:output 10:Q2:output 11:Q3:output 12:/Q3:output 13:D3:input 14:D4:input 15:/Q4:output 16:VDD:power",
+    "wires": [
+      "6|極性入力をLに",
+      "4,5|クロックLでD1を切替",
+      "2|Q1がD1に追従",
+      "5,2|クロックHで直前値を保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4043",
+    "pins": "1:Q4:tri_state 2:Q1:tri_state 3:R1:input 4:S1:input 5:EN:input 6:S2:input 7:R2:input 8:VSS:ground 9:Q2:tri_state 10:Q3:tri_state 11:R3:input 12:S3:input 13:NC:nc 14:S4:input 15:R4:input 16:VDD:power",
+    "wires": [
+      "5|イネーブルH",
+      "4,3|SとRをHL、LL、LHへ",
+      "2|Q1はH、H、L"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4044",
+    "pins": "1:Q4:tri_state 2:NC:nc 3:/S1:input 4:/R1:input 5:EN:input 6:/R2:input 7:/S2:input 8:VSS:ground 9:Q2:tri_state 10:Q3:tri_state 11:/S3:input 12:/R3:input 13:Q1:tri_state 14:/R4:input 15:/S4:input 16:VDD:power",
+    "wires": [
+      "5|イネーブルH",
+      "3,4|負論理SとRをLH、HH、HLへ",
+      "13|Q1はH、H、L"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4045",
+    "pins": "1:SP:analog 2:SN:analog 3:VDD:power 4:NC:nc 5:NC:nc 6:NC:nc 7:y:output 8:y+d:output 9:NC:nc 10:NC:nc 11:NC:nc 12:NC:nc 13:NC:nc 14:VSS:ground 15:/FO:analog 16:FI:analog",
+    "wires": [
+      "16|発振部に外付け回路を接続",
+      "7,8|周期とパルス幅を比較"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4046",
+    "pins": "1:PULSES:output 2:PC1:output 3:COMP:input 4:VCOOUT:output 5:INH:input 6:C1A:analog 7:C1B:analog 8:VSS:ground 9:VCOIN:analog 10:DEMOD:analog 11:R1:analog 12:R2:analog 13:PC2:tri_state 14:SIG:input 15:ZENER:analog 16:VDD:power",
+    "wires": [
+      "9|制御電圧を変える",
+      "4|発振周波数を測定",
+      "4,3|発振出力を比較入力へ",
+      "14|基準信号の周波数と比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4047",
+    "pins": "1:C:analog 2:R:analog 3:RC:analog 4:/AST:input 5:AST:input 6:-TRIG:input 7:VSS:ground 8:TRIG:input 9:RESET:input 10:Q:output 11:/Q:output 12:RETRIG:input 13:OSC:output 14:VDD:power",
+    "wires": [
+      "1,3|外付けコンデンサを接続",
+      "2,3|外付け抵抗を接続",
+      "13,10|発振2周期でQが1周期"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4048",
+    "pins": "1:J:tri_state 2:Kd:input 3:H:input 4:G:input 5:F:input 6:E:input 7:Kb:input 8:VSS:ground 9:Kc:input 10:Ka:input 11:D:input 12:C:input 13:B:input 14:A:input 15:EXP:input 16:VDD:power",
+    "wires": [
+      "15|拡張しないときはVSSへ",
+      "10,7,9|KaからKcで機能を選ぶ",
+      "2|KdをHに",
+      "1|J出力を読む"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4049",
+    "pins": "1:VCC:power 2:G:output 3:A:input 4:H:output 5:B:input 6:I:output 7:C:input 8:VSS:ground 9:D:input 10:J:output 11:E:input 12:K:output 13:NC:nc 14:F:input 15:L:output 16:NC:nc",
+    "wires": [
+      "3|AをLからHへ",
+      "2|GはHからLへ"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4050",
+    "pins": "1:VCC:power 2:G:output 3:A:input 4:H:output 5:B:input 6:I:output 7:C:input 8:VSS:ground 9:D:input 10:J:output 11:E:input 12:K:output 13:NC:nc 14:F:input 15:L:output 16:NC:nc",
+    "wires": [
+      "3|AをLからHへ",
+      "2|GはLからHへ"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4051",
+    "pins": "1:4:analog 2:6:analog 3:COM:analog 4:7:analog 5:5:analog 6:INH:input 7:VEE:power 8:VSS:ground 9:C:input 10:B:input 11:A:input 12:3:analog 13:0:analog 14:1:analog 15:2:analog 16:VDD:power",
+    "wires": [
+      "6|禁止入力をLに",
+      "9,10,11|CBAを000から101へ",
+      "3,13,5|共通端子の接続先は0から5へ"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4052",
+    "pins": "1:0Y:analog 2:2Y:analog 3:YCOM:analog 4:3Y:analog 5:1Y:analog 6:INH:input 7:VEE:power 8:VSS:ground 9:B:input 10:A:input 11:3X:analog 12:0X:analog 13:XCOM:analog 14:1X:analog 15:2X:analog 16:VDD:power",
+    "wires": [
+      "6|禁止入力をLに",
+      "9,10|BAを00から10へ",
+      "13,3|XとYが同時に0から2へ"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4053",
+    "pins": "1:by:analog 2:bx:analog 3:cy:analog 4:cCOM:analog 5:cx:analog 6:INH:input 7:VEE:power 8:VSS:ground 9:C:input 10:B:input 11:A:input 12:ax:analog 13:ay:analog 14:aCOM:analog 15:bCOM:analog 16:VDD:power",
+    "wires": [
+      "6|禁止入力をLに",
+      "9,10,11|CBAを000から001へ",
+      "14,12,13|aの接続先はaxからayへ"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4054",
+    "pins": "1:ST4:input 2:DFIN:input 3:OUT4:output 4:OUT3:output 5:OUT2:output 6:OUT1:output 7:VEE:power 8:VSS:ground 9:IN1:input 10:ST1:input 11:IN2:input 12:ST2:input 13:IN3:input 14:ST3:input 15:IN4:input 16:VDD:power",
+    "wires": [
+      "2|表示用の矩形波を入力",
+      "9,10|ストローブHでデータを通す",
+      "6|Lに戻すと選択状態を保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4055",
+    "pins": "1:DFOUT:output 2:2^2:input 3:2^1:input 4:2^3:input 5:2^0:input 6:DFIN:input 7:VEE:power 8:VSS:ground 9:a:output 10:b:output 11:c:output 12:d:output 13:e:output 14:g:output 15:f:output 16:VDD:power",
+    "wires": [
+      "6|表示用の矩形波を入力",
+      "4,2,3,5|BCDを1から8へ",
+      "1,9,14|8ではaとgが基準と逆相"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4056",
+    "pins": "1:ST:input 2:2^2:input 3:2^1:input 4:2^3:input 5:2^0:input 6:DFIN:input 7:VEE:power 8:VSS:ground 9:a:output 10:b:output 11:c:output 12:d:output 13:e:output 14:g:output 15:f:output 16:VDD:power",
+    "wires": [
+      "6|表示用の矩形波を入力",
+      "1,4,2,3,5|ストローブHで8を入力",
+      "1|Lに戻し入力を1に",
+      "9,14|表示は8を保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4057",
+    "pins": "1:D1:inout 2:D4:inout 3:D2:inout 4:NEG:output 5:ZIIN:input 6:c:input 7:d:input 8:A:input 9:C:input 10:RIGHT:inout 11:BYPASS:other 13:C1:input 14:RO1:other 15:C2:input 16:OVIO:inout 17:OV:output 18:LEFT:inout 19:B:input 20:CLK:input 21:b:input 22:a:input 23:DOC:input 24:ZIOUT:output 25:VSS:ground 26:VDD:power 27:D3:inout 28:RO2:other",
+    "wires": [
+      "2,27,3,1|1010を読込み1100を用意",
+      "22,21,6,7|abcdを0001にしてAND",
+      "20|立ち上がりで演算",
+      "23,2,27,3,1|出力許可後に1000を確認"
+    ],
+    "page": 561,
+    "confidence": 88
+  },
+  {
+    "part": "4059",
+    "pins": "1:CL:input 2:L:input 3:J1:input 4:J2:input 5:J3:input 6:J4:input 7:J16:input 8:J15:input 9:J14:input 10:J13:input 11:Kc:input 12:VSS:ground 13:Kb:input 14:Ka:input 15:J12:input 16:J11:input 17:J10:input 18:J9:input 19:J8:input 20:J7:input 21:J6:input 22:J5:input 23:OUT:output 24:VDD:power",
+    "wires": [
+      "14,13,11|分周モードを選択",
+      "2|ラッチ許可をLに",
+      "1,23|出力間隔と入力周期を比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4060",
+    "pins": "1:Q12:output 2:Q13:output 3:Q14:output 4:Q6:output 5:Q5:output 6:Q7:output 7:Q4:output 8:VSS:ground 9:FO:analog 10:/FO:analog 11:FI:analog 12:RESET:input 13:Q9:output 14:Q8:output 15:Q10:output 16:VDD:power",
+    "wires": [
+      "9,10,11|外付け発振回路を接続",
+      "12|リセットをHからLへ",
+      "7,14|Q4の16周期でQ8は1周期"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4061",
+    "pins": "1:A0:input 2:A1:input 3:A2:input 4:VSS:ground 5:VDD:power 6:A3:input 7:A4:input 8:NC:nc 9:A5:input 10:A6:input 11:A7:input 12:DIN:input 13:DOUT:output 14:/DOUT:output 15:R/W:input 16:/CS:input",
+    "wires": [
+      "1,12|隣接2番地に別の値を書込む",
+      "16,15|選択と読み書きを共にLへ",
+      "1|番地を交互に選択",
+      "13,14|読み出した値と反転値を照合"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4062",
+    "pins": "1:CL:input 2:D:input 3:RC:input 4:REC:input 5:CL2:input 6:CL2D:output 7:VSS:ground 8:CL1D:output 9:CL1:input 10:Q:output 11:CM:input 12:VDD:power",
+    "wires": [
+      "11|単相動作はLに",
+      "3,2|循環制御Lでデータを入力",
+      "1|単相クロックを加える",
+      "10|200段通過後の列を照合"
+    ],
+    "page": 580,
+    "confidence": 88
+  },
+  {
+    "part": "4063",
+    "pins": "1:B3:input 2:LTIN:input 3:EQIN:input 4:GTIN:input 5:GTOUT:output 6:EQOUT:output 7:LTOUT:output 8:VSS:ground 9:B0:input 10:A0:input 11:B1:input 12:A1:input 13:A2:input 14:B2:input 15:A3:input 16:VDD:power",
+    "wires": [
+      "2,3,4|拡張入力は順にL・H・L",
+      "1,14,11,9|Bを0101に",
+      "15,13,12,10|Aを4、5、6と変える",
+      "7,6,5|小、等、大の順にH"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4066",
+    "pins": "1:AIN:analog 2:AOUT:analog 3:BOUT:analog 4:BIN:analog 5:CTRLB:input 6:CTRLC:input 7:VSS:ground 8:COUT:analog 9:CIN:analog 10:DOUT:analog 11:DIN:analog 12:CTRLD:input 13:CTRLA:input 14:VDD:power",
+    "wires": [
+      "1|範囲内の信号を与える",
+      "13|Hで導通、Lで遮断",
+      "2|バイアスを設け電圧を観測"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4067",
+    "pins": "1:COM:analog 2:7:analog 3:6:analog 4:5:analog 5:4:analog 6:3:analog 7:2:analog 8:1:analog 9:0:analog 10:A:input 11:B:input 12:VSS:ground 13:D:input 14:C:input 15:INH:input 16:15:analog 17:14:analog 18:13:analog 19:12:analog 20:11:analog 21:10:analog 22:9:analog 23:8:analog 24:VDD:power",
+    "wires": [
+      "15|禁止入力をLに",
+      "13,14,11,10|DCBAを0、8、15と変える",
+      "1,9,23,16|共通端子と各経路の導通を比較"
+    ],
+    "page": 4,
+    "confidence": 95
+  },
+  {
+    "part": "4068",
+    "pins": "1:K:output 2:A:input 3:B:input 4:C:input 5:D:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:J:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|AからDを全てHに",
+      "9,10,11,12|EからHも全てHに",
+      "1,13|KはH、JはL"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4069",
+    "pins": "1:A:input 2:G:output 3:B:input 4:H:output 5:C:input 6:I:output 7:VSS:ground 8:J:output 9:D:input 10:K:output 11:E:input 12:L:output 13:F:input 14:VDD:power",
+    "wires": [
+      "1|AをLからHへ",
+      "2,3|G出力をB入力に接続",
+      "4|2回反転してAに追従"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "4070",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "2|BをLに固定",
+      "1|Aを切り替える",
+      "3|JがAに追従"
+    ],
+    "page": 2,
+    "confidence": 95
+  },
+  {
+    "part": "4071",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "1,2|両方Lから片方をHへ",
+      "3|JはLからHへ"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4072",
+    "pins": "1:J:output 2:A:input 3:B:input 4:C:input 5:D:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:K:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|全てLから1本ずつHへ",
+      "1|どれか1本でもHならH"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4073",
+    "pins": "1:A:input 2:B:input 3:D:input 4:E:input 5:F:input 6:K:output 7:VSS:ground 8:C:input 9:J:output 10:L:output 11:I:input 12:H:input 13:G:input 14:VDD:power",
+    "wires": [
+      "1,2|AとBをHに固定",
+      "8|CをLからHへ",
+      "9|JはLからHへ"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4075",
+    "pins": "1:A:input 2:B:input 3:D:input 4:E:input 5:F:input 6:K:output 7:VSS:ground 8:C:input 9:J:output 10:L:output 11:I:input 12:H:input 13:G:input 14:VDD:power",
+    "wires": [
+      "1,2,8|全てLから1本をHへ",
+      "9|JはLからHへ"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4076",
+    "pins": "1:M:input 2:N:input 3:Q1:tri_state 4:Q2:tri_state 5:Q3:tri_state 6:Q4:tri_state 7:CLK:input 8:VSS:ground 9:G1:input 10:G2:input 11:D4:input 12:D3:input 13:D2:input 14:D1:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "15,9,10|リセットと入力禁止をLに",
+      "1,2|一方をHにして出力を遮断",
+      "11,12,13,14,7|1010を立ち上がりで記憶",
+      "1,2,3,4,5,6|両方Lに戻し出力を確認"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4077",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "1,2|LLからHL、次にHHへ",
+      "3|一致でH、不一致でL"
+    ],
+    "page": 2,
+    "confidence": 95
+  },
+  {
+    "part": "4078",
+    "pins": "1:K:output 2:A:input 3:B:input 4:C:input 5:D:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:J:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|AからDを全てLに",
+      "9,10,11,12|EからHも全てLに",
+      "1,13|KはL、JはH"
+    ],
+    "page": 3,
+    "confidence": 90
+  },
+  {
+    "part": "4081",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "1|AをHに固定",
+      "2|BをLからHへ",
+      "3|JはLからHへ"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4082",
+    "pins": "1:J:output 2:D:input 3:C:input 4:B:input 5:A:input 6:NC:nc 7:VSS:ground 8:NC:nc 9:E:input 10:F:input 11:G:input 12:H:input 13:K:output 14:VDD:power",
+    "wires": [
+      "2,3,4,5|全てHから1本ずつLへ",
+      "1|全てHのときだけH"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4085",
+    "pins": "1:A1:input 2:B1:input 3:E1:output 4:E2:output 5:A2:input 6:B2:input 7:VSS:ground 8:C2:input 9:D2:input 10:INH1:input 11:INH2:input 12:C1:input 13:D1:input 14:VDD:power",
+    "wires": [
+      "10,12,13|いずれもLに",
+      "1,2|両方Lから両方Hへ",
+      "3|E1はHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4086",
+    "pins": "1:A:input 2:B:input 3:J:output 4:NC:nc 5:E:input 6:F:input 7:VSS:ground 8:G:input 9:H:input 10:INH:input 11:EN:input 12:C:input 13:D:input 14:VDD:power",
+    "wires": [
+      "10,11|禁止L、許可Hに",
+      "5,6,8,9,12,13|CからHを全てLに",
+      "1,2|両方Lから両方Hへ",
+      "3|JはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4089",
+    "pins": "1:OUT15:output 2:C:input 3:D:input 4:SET15:input 5:/OUT:output 6:OUT:output 7:INHOUT:output 8:VSS:ground 9:CLK:input 10:ST:input 11:INHIN:input 12:CAS:input 13:CLR:input 14:A:input 15:B:input 16:VDD:power",
+    "wires": [
+      "4,10,11,12,13|制御入力は全てLに",
+      "3,2,15,14|DCBAを0101に",
+      "9|クロックを16回送る",
+      "6|5パルスを観測"
+    ],
+    "page": 3,
+    "confidence": 90
+  },
+  {
+    "part": "4093",
+    "pins": "1:A:input 2:B:input 3:J:output 4:K:output 5:C:input 6:D:input 7:VSS:ground 8:E:input 9:F:input 10:L:output 11:M:output 12:G:input 13:H:input 14:VDD:power",
+    "wires": [
+      "2|BをHに固定",
+      "1|Aの電圧を上げ下げ",
+      "3|反転点を両方向で比較"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4094",
+    "pins": "1:ST:input 2:DATA:input 3:CLK:input 4:Q1:tri_state 5:Q2:tri_state 6:Q3:tri_state 7:Q4:tri_state 8:VSS:ground 9:QS:output 10:QS':output 11:Q8:tri_state 12:Q7:tri_state 13:Q6:tri_state 14:Q5:tri_state 15:OE:input 16:VDD:power",
+    "wires": [
+      "15,1|出力許可H、ストローブL",
+      "2,3|立ち上がり8回でデータ転送",
+      "1|クロック停止後にHへ",
+      "4,11|両端で並列出力の更新を確認"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4095",
+    "pins": "1:NC:nc 2:RESET:input 3:J1:input 4:J2:input 5:J3:input 6:/Q:output 7:VSS:ground 8:Q:output 9:K3:input 10:K2:input 11:K1:input 12:CLK:input 13:SET:input 14:VDD:power",
+    "wires": [
+      "13,2|セットとリセットをLに",
+      "3,4,5|J群を全てHに",
+      "11,10,9|K群を全てLに",
+      "12,8|立ち上がりでQはH"
+    ],
+    "page": 278,
+    "confidence": 88
+  },
+  {
+    "part": "4096",
+    "pins": "1:NC:nc 2:RESET:input 3:J1:input 4:J2:input 5:/J3:input 6:/Q:output 7:VSS:ground 8:Q:output 9:/K3:input 10:K2:input 11:K1:input 12:CLK:input 13:SET:input 14:VDD:power",
+    "wires": [
+      "13,2|セットとリセットをLに",
+      "3,4,5|J群を順にH・H・Lに",
+      "11,10,9|K群の各端子はLに",
+      "12,8|立ち上がりでQはH"
+    ],
+    "page": 278,
+    "confidence": 88
+  },
+  {
+    "part": "4097",
+    "pins": "1:XCOM:analog 2:7X:analog 3:6X:analog 4:5X:analog 5:4X:analog 6:3X:analog 7:2X:analog 8:1X:analog 9:0X:analog 10:A:input 11:B:input 12:VSS:ground 13:INH:input 14:C:input 15:7Y:analog 16:6Y:analog 17:YCOM:analog 18:5Y:analog 19:4Y:analog 20:3Y:analog 21:2Y:analog 22:1Y:analog 23:0Y:analog 24:VDD:power",
+    "wires": [
+      "13|禁止入力をLに",
+      "14,11,10|CBAを000から101へ",
+      "1,9,4|Xは0から5へ",
+      "17,23,18|Yも同時に0から5へ"
+    ],
+    "page": 2,
+    "confidence": 95
+  },
+  {
+    "part": "4098",
+    "pins": "1:C1:analog 2:RC1:analog 3:/RESET1:input 4:TR1+:input 5:TR1-:input 6:Q1:output 7:/Q1:output 8:VSS:ground 9:/Q2:output 10:Q2:output 11:TR2-:input 12:TR2+:input 13:/RESET2:input 14:RC2:analog 15:C2:analog 16:VDD:power",
+    "wires": [
+      "1,2|外付けRとCで幅を設定",
+      "3,5|リセットと負側トリガをHに",
+      "4|立ち上がり後に再トリガ",
+      "6|Qの終了時刻が延びる"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4099",
+    "pins": "1:Q7:output 2:RESET:input 3:DATA:input 4:WD:input 5:A0:input 6:A1:input 7:A2:input 8:VSS:ground 9:Q0:output 10:Q1:output 11:Q2:output 12:Q3:output 13:Q4:output 14:Q5:output 15:Q6:output 16:VDD:power",
+    "wires": [
+      "2,4|両方Hで消去後リセットをLに",
+      "7,6,5,3|アドレス011、データH",
+      "4|書込禁止をLからHへ",
+      "12|Q3だけHを保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4500",
+    "pins": "1:RST:input 2:WRITE:output 3:DATA:inout 4:I3:input 5:I2:input 6:I1:input 7:I0:input 8:VSS:ground 9:FLAGF:output 10:FLAG0:output 11:RTN:output 12:JMP:output 13:X2:input 14:X1:output 15:RR:output 16:VDD:power",
+    "wires": [
+      "4,5,6,7|入力許可後にLD、次にAND",
+      "3|LDでH、ANDでLを与える",
+      "15|RRはHからLへ"
+    ],
+    "page": 1,
+    "confidence": 95
+  },
+  {
+    "part": "4502",
+    "pins": "1:D3:input 2:Q3:tri_state 3:D1:input 4:DIS:input 5:Q1:tri_state 6:D2:input 7:Q2:tri_state 8:VSS:ground 9:Q4:tri_state 10:D4:input 11:Q5:tri_state 12:INH:input 13:D5:input 14:Q6:tri_state 15:D6:input 16:VDD:power",
+    "wires": [
+      "4,12|両方Lで反転動作",
+      "3,5|D1がLならQ1はH",
+      "12|禁止Hで全出力L",
+      "4|出力禁止Hで高インピーダンス"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4503",
+    "pins": "1:DISA:input 2:D1:input 3:Q1:tri_state 4:D2:input 5:Q2:tri_state 6:D3:input 7:Q3:tri_state 8:VSS:ground 9:Q4:tri_state 10:D4:input 11:Q5:tri_state 12:D5:input 13:Q6:tri_state 14:D6:input 15:DISB:input 16:VDD:power",
+    "wires": [
+      "1,15|両方Lで全出力が入力に追従",
+      "1,3|AだけHでQ1を開放",
+      "14,13|Q6は引き続きD6に追従"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4504",
+    "pins": "1:VCC:power 2:AOUT:output 3:AIN:input 4:BOUT:output 5:BIN:input 6:COUT:output 7:CIN:input 8:VSS:ground 9:DIN:input 10:DOUT:output 11:EIN:input 12:EOUT:output 13:SEL:input 14:FIN:input 15:FOUT:output 16:VDD:power",
+    "wires": [
+      "13|TTL入力はH、CMOSはL",
+      "3|入力形式に合わせてLからHへ",
+      "2|出力もLからHへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4508",
+    "pins": "1:RESETA:input 2:STA:input 3:DISA:input 4:D0A:input 5:Q0A:tri_state 6:D1A:input 7:Q1A:tri_state 8:D2A:input 9:Q2A:tri_state 10:D3A:input 11:Q3A:tri_state 12:VSS:ground 13:RESETB:input 14:STB:input 15:DISB:input 16:D0B:input 17:Q0B:tri_state 18:D1B:input 19:Q1B:tri_state 20:D2B:input 21:Q2B:tri_state 22:D3B:input 23:Q3B:tri_state 24:VDD:power",
+    "wires": [
+      "1,3|リセットと出力禁止をLに",
+      "2,10,8,6,4|ストローブHで0011を通す",
+      "2|Lに戻して入力を1100に",
+      "11,9,7,5|0011を保持"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4510",
+    "pins": "1:PE:input 2:Q4:output 3:P4:input 4:P1:input 5:/CIN:input 6:Q1:output 7:/COUT:output 8:VSS:ground 9:RESET:input 10:UP/DN:input 11:Q2:output 12:P2:input 13:P3:input 14:Q3:output 15:CLK:input 16:VDD:power",
+    "wires": [
+      "9|リセットをHからLへ",
+      "1,5,10|順にL・L・Hで加算",
+      "15|クロックを10回立ち上げる",
+      "2,14,11,6|9回目で9、10回目で0"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4511",
+    "pins": "1:B:input 2:C:input 3:/LT:input 4:/BL:input 5:LE:input 6:D:input 7:A:input 8:VSS:ground 9:e:output 10:d:output 11:c:output 12:b:output 13:a:output 14:g:output 15:f:output 16:VDD:power",
+    "wires": [
+      "3,4,5|試験と消灯はH、LEはL",
+      "6,2,1,7|DCBAに0001を入力",
+      "12,11|bとcだけH",
+      "5|Hにして入力を変えても1を保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4512",
+    "pins": "1:D0:input 2:D1:input 3:D2:input 4:D3:input 5:D4:input 6:D5:input 7:D6:input 8:VSS:ground 9:D7:input 10:INH:input 11:A:input 12:B:input 13:C:input 14:Y:tri_state 15:DIS:input 16:VDD:power",
+    "wires": [
+      "10,15|禁止入力を両方Lに",
+      "13,12,11|CBAを101に",
+      "6,14|D5をHにし出力Hを確認",
+      "10,14|禁止Hで出力L"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4514",
+    "pins": "1:ST:input 2:D1:input 3:D2:input 4:S7:output 5:S6:output 6:S5:output 7:S4:output 8:S3:output 9:S1:output 10:S2:output 11:S0:output 12:VSS:ground 13:S13:output 14:S12:output 15:S15:output 16:S14:output 17:S9:output 18:S8:output 19:S11:output 20:S10:output 21:D3:input 22:D4:input 23:INH:input 24:VDD:power",
+    "wires": [
+      "23|禁止入力をLに",
+      "2,3,21,22|データを全てLに",
+      "1|ストローブをHからLへ",
+      "11|S0だけHを保持"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4515",
+    "pins": "1:ST:input 2:D1:input 3:D2:input 4:/S7:output 5:/S6:output 6:/S5:output 7:/S4:output 8:/S3:output 9:/S1:output 10:/S2:output 11:/S0:output 12:VSS:ground 13:/S13:output 14:/S12:output 15:/S15:output 16:/S14:output 17:/S9:output 18:/S8:output 19:/S11:output 20:/S10:output 21:D3:input 22:D4:input 23:INH:input 24:VDD:power",
+    "wires": [
+      "23|禁止入力をLに",
+      "2,3,21,22|データを全てLに",
+      "1|ストローブをHからLへ",
+      "11|S0だけLを保持"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4516",
+    "pins": "1:PE:input 2:Q4:output 3:P4:input 4:P1:input 5:/CIN:input 6:Q1:output 7:/COUT:output 8:VSS:ground 9:RESET:input 10:UP/DN:input 11:Q2:output 12:P2:input 13:P3:input 14:Q3:output 15:CLK:input 16:VDD:power",
+    "wires": [
+      "9|リセットをHからLへ",
+      "1,5,10|順にL・L・Hで加算",
+      "15|クロックを16回立ち上げる",
+      "2,14,11,6|15回目で15、16回目で0"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4517",
+    "pins": "1:Q16A:inout 2:Q48A:inout 3:WEA:input 4:CLA:input 5:Q64A:tri_state 6:Q32A:inout 7:DA:input 8:VSS:ground 9:DB:input 10:Q32B:inout 11:Q64B:tri_state 12:CLB:input 13:WEB:input 14:Q48B:inout 15:Q16B:inout 16:VDD:power",
+    "wires": [
+      "3|書き込み制御をLに",
+      "7|Lで埋めHを1回だけ送る",
+      "4|クロックを立ち上げる",
+      "1,6,2,5|16周期ごとにHが次の端子へ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4518",
+    "pins": "1:CLKA:input 2:ENA:input 3:Q1A:output 4:Q2A:output 5:Q3A:output 6:Q4A:output 7:RESETA:input 8:VSS:ground 9:CLKB:input 10:ENB:input 11:Q1B:output 12:Q2B:output 13:Q3B:output 14:Q4B:output 15:RESETB:input 16:VDD:power",
+    "wires": [
+      "7|リセットをHからLへ",
+      "2|計数許可をHに",
+      "1|クロックを10回立ち上げる",
+      "6,5,4,3|1001の次は0000"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4520",
+    "pins": "1:CLKA:input 2:ENA:input 3:Q1A:output 4:Q2A:output 5:Q3A:output 6:Q4A:output 7:RESETA:input 8:VSS:ground 9:CLKB:input 10:ENB:input 11:Q1B:output 12:Q2B:output 13:Q3B:output 14:Q4B:output 15:RESETB:input 16:VDD:power",
+    "wires": [
+      "7|リセットをHからLへ",
+      "2,1|許可Hでクロックを立ち上げる",
+      "1,2|クロックLで許可を立ち下げる",
+      "6,5,4,3|2回進み0010に"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4521",
+    "pins": "1:Q24:output 2:RESET:input 3:VSS':other 4:OUT2:output 5:VDD':other 6:IN2:input 7:OUT1:output 8:VSS:ground 9:IN1:input 10:Q18:output 11:Q19:output 12:Q20:output 13:Q21:output 14:Q22:output 15:Q23:output 16:VDD:power",
+    "wires": [
+      "2,9|リセット中はIN1の電位を固定",
+      "2|リセットを解除して発振を待つ",
+      "10,1|Q18の64周期がQ24の1周期"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4522",
+    "pins": "1:Q3:output 2:P3:input 3:PE:input 4:INH:input 5:P0:input 6:CLK:input 7:Q0:output 8:VSS:ground 9:Q1:output 10:MR:input 11:P1:input 12:ZERO:output 13:CF:input 14:P2:input 15:Q2:output 16:VDD:power",
+    "wires": [
+      "12,3|ゼロ検出をプリセット許可へ",
+      "2,14,11,5|有効なBCD値を設定",
+      "4,6|クロック中に禁止をHへ",
+      "1,15,9,7|計数が止まることを確認"
+    ],
+    "page": 5,
+    "confidence": 90
+  },
+  {
+    "part": "4527",
+    "pins": "1:OUT9:output 2:C:input 3:D:input 4:SET9:input 5:/OUT:output 6:OUT:output 7:INHOUT:output 8:VSS:ground 9:CLK:input 10:ST:input 11:INHIN:input 12:CAS:input 13:CLR:input 14:A:input 15:B:input 16:VDD:power",
+    "wires": [
+      "3,2,15,14|単段でDCBAを0011に",
+      "9|クロックを10回送る",
+      "6|3パルスを観測"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4531",
+    "pins": "1:D6:input 2:D5:input 3:D4:input 4:D3:input 5:D2:input 6:D1:input 7:D0:input 8:VSS:ground 9:Q:output 10:W:input 11:D11:input 12:D10:input 13:D9:input 14:D8:input 15:D7:input 16:VDD:power",
+    "wires": [
+      "10|WをLに",
+      "7,6|全入力LからD0、D1を順にHへ",
+      "9|QはL、H、Lと変化"
+    ],
+    "page": 517,
+    "confidence": 88
+  },
+  {
+    "part": "4532",
+    "pins": "1:D4:input 2:D5:input 3:D6:input 4:D7:input 5:EI:input 6:Q2:output 7:Q1:output 8:VSS:ground 9:Q0:output 10:D0:input 11:D1:input 12:D2:input 13:D3:input 14:GS:output 15:EO:output 16:VDD:power",
+    "wires": [
+      "5|許可をHに",
+      "12,2|D2とD5だけHに",
+      "6,7,9,14|符号101でGSはH",
+      "2,6,7,9|D5を下げて010に"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4536",
+    "pins": "1:SET:input 2:RESET:input 3:IN1:analog 4:OUT1:analog 5:OUT2:analog 6:BYPASS8:input 7:CLKINH:input 8:VSS:ground 9:A:input 10:B:input 11:C:input 12:D:input 13:DECODE:output 14:OSCINH:input 15:MONO:analog 16:VDD:power",
+    "wires": [
+      "15|単安定動作を解除",
+      "12,11,10,9|DCBAを0000に",
+      "6|バイパスをLからHへ",
+      "13|周期は元の256分の1"
+    ],
+    "page": 5,
+    "confidence": 90
+  },
+  {
+    "part": "4538",
+    "pins": "1:C1:analog 2:RC1:analog 3:/RESET1:input 4:TR1+:input 5:TR1-:input 6:Q1:output 7:/Q1:output 8:VSS:ground 9:/Q2:output 10:Q2:output 11:TR2-:input 12:TR2+:input 13:/RESET2:input 14:RC2:analog 15:C2:analog 16:VDD:power",
+    "wires": [
+      "1,2|外付けRとCで幅を設定",
+      "3,5|リセットと負側トリガをHに",
+      "4|設定幅より短い間隔で立ち上げる",
+      "6|最後の入力から終了までを測定"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4541",
+    "pins": "1:RTC:analog 2:CTC:analog 3:RS:analog 4:NC:nc 5:AR:input 6:MR:input 7:VSS:ground 8:OUT:output 9:QSEL:input 10:MODE:input 11:NC:nc 12:A:input 13:B:input 14:VDD:power",
+    "wires": [
+      "12,13,9|AはH、Bと極性選択はL",
+      "10|モードをHに",
+      "6|マスターリセットをかけて解除",
+      "8|入力256周期で出力1周期"
+    ],
+    "page": 1,
+    "confidence": 95
+  },
+  {
+    "part": "4543",
+    "pins": "1:LD:input 2:C:input 3:B:input 4:D:input 5:A:input 6:PHASE:input 7:BL:input 8:VSS:ground 9:a:output 10:b:output 11:c:output 12:d:output 13:e:output 14:g:output 15:f:output 16:VDD:power",
+    "wires": [
+      "6|液晶の共通電極と同じ矩形波",
+      "4,2,3,5|BCDで1と8を設定",
+      "9,14|共通電極との差動波形を比較"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4553",
+    "pins": "1:/DS2:output 2:/DS1:output 3:C1B:analog 4:C1A:analog 5:Q3:output 6:Q2:output 7:Q1:output 8:VSS:ground 9:Q0:output 10:LE:input 11:DIS:input 12:CLK:input 13:MR:input 14:OF:output 15:/DS3:output 16:VDD:power",
+    "wires": [
+      "13,11,10|リセット後は3本ともLに",
+      "12|立ち下がりを123回入力",
+      "10|Hにして保持",
+      "5,6,7,9|各桁の選択中に1・2・3を読む"
+    ],
+    "page": 600,
+    "confidence": 88
+  },
+  {
+    "part": "4554",
+    "pins": "1:Y1:input 2:M0:input 3:M1:input 4:C0:output 5:M2:input 6:C1:output 7:S2:output 8:VSS:ground 9:S1:output 10:K1:input 11:S0:output 12:K0:input 13:X1:input 14:X0:input 15:Y0:input 16:VDD:power",
+    "wires": [
+      "4,5|C0をM2へ接続",
+      "13,14,1,15|Xは11、Yは10に",
+      "10,12,3,2|KとM下位2桁を00に",
+      "6,7,9,11|4ビット結果は0110"
+    ],
+    "page": 606,
+    "confidence": 88
+  },
+  {
+    "part": "4555",
+    "pins": "1:/E1:input 2:A1:input 3:B1:input 4:Q01:output 5:Q11:output 6:Q21:output 7:Q31:output 8:VSS:ground 9:Q32:output 10:Q22:output 11:Q12:output 12:Q02:output 13:B2:input 14:A2:input 15:/E2:input 16:VDD:power",
+    "wires": [
+      "1,2,3|許可とデータを全てLに",
+      "4,5,6,7|出力0だけH",
+      "1|許可をHにして全出力L"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4556",
+    "pins": "1:/E1:input 2:A1:input 3:B1:input 4:/Q01:output 5:/Q11:output 6:/Q21:output 7:/Q31:output 8:VSS:ground 9:/Q32:output 10:/Q22:output 11:/Q12:output 12:/Q02:output 13:B2:input 14:A2:input 15:/E2:input 16:VDD:power",
+    "wires": [
+      "1,2,3|許可とデータを全てLに",
+      "4,5,6,7|出力0だけL",
+      "1|許可をHにして全出力H"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "4572",
+    "pins": "1:OUTA:output 2:INA:input 3:OUTB:output 4:INB:input 5:OUTC:output 6:IN1C:input 7:IN2C:input 8:VSS:ground 9:OUTD:output 10:IND:input 11:OUTE:output 12:INE:input 13:OUTF:output 14:IN1F:input 15:IN2F:input 16:VDD:power",
+    "wires": [
+      "5,4|NOR出力を反転器入力へ",
+      "6,7|両方Lから片方をHへ",
+      "3|反転器出力はLからHへ"
+    ],
+    "page": 1,
+    "confidence": 95
+  },
+  {
+    "part": "4580",
+    "pins": "1:Q3B:tri_state 2:Q2B:tri_state 3:TSA:input 4:Q0A:tri_state 5:Q1A:tri_state 6:Q2A:tri_state 7:Q3A:tri_state 8:W0:input 9:W1:input 10:R1B:input 11:R0B:input 12:VSS:ground 13:R0A:input 14:R1A:input 15:WE:input 16:CLK:input 17:D3:input 18:D2:input 19:D1:input 20:D0:input 21:TSB:input 22:Q0B:tri_state 23:Q1B:tri_state 24:VDD:power",
+    "wires": [
+      "8,9,16|立ち上がりで2番地に書込む",
+      "15|書き込み許可をLに",
+      "13,14,11,10|AとBに別の番地を設定",
+      "4,22|両出力の下位ビットを比較"
+    ],
+    "page": 664,
+    "confidence": 88
+  },
+  {
+    "part": "4584",
+    "pins": "1:IN1:input 2:OUT1:output 3:IN2:input 4:OUT2:output 5:IN3:input 6:OUT3:output 7:VSS:ground 8:OUT4:output 9:IN4:input 10:OUT5:output 11:IN5:input 12:OUT6:output 13:IN6:input 14:VDD:power",
+    "wires": [
+      "1|入力電圧を上げ下げ",
+      "2|反転点を両方向で比較"
+    ],
+    "page": 2,
+    "confidence": 95
+  },
+  {
+    "part": "4585",
+    "pins": "1:B2:input 2:A2:input 3:EQOUT:output 4:GTIN:input 5:LTIN:input 6:EQIN:input 7:A1:input 8:VSS:ground 9:B1:input 10:A0:input 11:B0:input 12:LTOUT:output 13:GTOUT:output 14:B3:input 15:A3:input 16:VDD:power",
+    "wires": [
+      "5,6,4|拡張入力を順にL・H・L",
+      "15,2,7,10|Aを0111に",
+      "14,1,9,11|Bを6、7、8と変える",
+      "13,3,12|大、等、小の順にH"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "4724",
+    "pins": "1:A0:input 2:A1:input 3:A2:input 4:Q0:output 5:Q1:output 6:Q2:output 7:Q3:output 8:VSS:ground 9:Q4:output 10:Q5:output 11:Q6:output 12:Q7:output 13:DATA:input 14:WD:input 15:RESET:input 16:VDD:power",
+    "wires": [
+      "15,14|リセットH、書込禁止L",
+      "1,2,3|全てLでアドレス0",
+      "13|データをHからLへ",
+      "4|出力0だけHから全てLへ"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "40100",
+    "pins": "1:NC:nc 2:INH:input 3:CLK:input 4:SLOUT:output 5:NC:nc 6:SLIN:input 7:NC:nc 8:VSS:ground 9:REC:input 10:NC:nc 11:SRIN:input 12:SROUT:output 13:L/R:input 14:NC:nc 15:NC:nc 16:VDD:power",
+    "wires": [
+      "9,2|循環制御をH、禁止をLに",
+      "13|左右制御をLに",
+      "11,3|右入力を立ち上がりで取込む",
+      "12|右シフト出力を観測"
+    ],
+    "page": 362,
+    "confidence": 88
+  },
+  {
+    "part": "40101",
+    "pins": "1:D1:input 2:D2:input 3:D3:input 4:D4:input 5:D9:input 6:ODD:output 7:VSS:ground 8:INH:input 9:EVEN:output 10:D5:input 11:D6:input 12:D7:input 13:D8:input 14:VDD:power",
+    "wires": [
+      "8|禁止を解除",
+      "5|他のデータを固定しD9を反転",
+      "6,9|偶数と奇数の判定が入れ替わる"
+    ],
+    "page": 363,
+    "confidence": 88
+  },
+  {
+    "part": "40102",
+    "pins": "1:CLK:input 2:/CLR:input 3:/CE:input 4:J0:input 5:J1:input 6:J2:input 7:J3:input 8:VSS:ground 9:/APE:input 10:J4:input 11:J5:input 12:J6:input 13:J7:input 14:/ZD:output 15:/SPE:input 16:VDD:power",
+    "wires": [
+      "9,15,3|プリセットはH、計数許可はL",
+      "2|クリアをLからHへ",
+      "1|立ち上がりを99回入力",
+      "14|零検出はL、次の1回でH"
+    ],
+    "page": 6,
+    "confidence": 90
+  },
+  {
+    "part": "40103",
+    "pins": "1:CLK:input 2:/CLR:input 3:/CE:input 4:J0:input 5:J1:input 6:J2:input 7:J3:input 8:VSS:ground 9:/APE:input 10:J4:input 11:J5:input 12:J6:input 13:J7:input 14:/ZD:output 15:/SPE:input 16:VDD:power",
+    "wires": [
+      "9,15,3|プリセットはH、計数許可はL",
+      "2|クリアをLからHへ",
+      "1|立ち上がりを255回入力",
+      "14|零検出はL、次の1回でH"
+    ],
+    "page": 6,
+    "confidence": 90
+  },
+  {
+    "part": "40104",
+    "pins": "1:OE:input 2:SRIN:input 3:D0:input 4:D1:input 5:D2:input 6:D3:input 7:SLIN:input 8:VSS:ground 9:S0:input 10:S1:input 11:CLK:input 12:Q3:tri_state 13:Q2:tri_state 14:Q1:tri_state 15:Q0:tri_state 16:VDD:power",
+    "wires": [
+      "9,10|モードを両方Hに",
+      "6,5,4,3,11|立ち上がりで0101を取込む",
+      "9,10|モードを両方Lに",
+      "1,12,13,14,15|出力許可Hで0101を読む"
+    ],
+    "page": 378,
+    "confidence": 88
+  },
+  {
+    "part": "40105",
+    "pins": "1:TS:input 2:DIR:output 3:SI:input 4:D0:input 5:D1:input 6:D2:input 7:D3:input 8:VSS:ground 9:MR:input 10:Q3:tri_state 11:Q2:tri_state 12:Q1:tri_state 13:Q0:tri_state 14:DOR:output 15:SO:input 16:VDD:power",
+    "wires": [
+      "3,9|入力クロックLでリセット",
+      "2,3|入力準備Hで立ち上げ書込み",
+      "14,10,11,12,13|出力準備Hで先頭を読む",
+      "15|立ち下がりで次へ進める"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "40106",
+    "pins": "1:A:input 2:G:output 3:B:input 4:H:output 5:C:input 6:I:output 7:VSS:ground 8:J:output 9:D:input 10:K:output 11:E:input 12:L:output 13:F:input 14:VDD:power",
+    "wires": [
+      "1|Aに緩い三角波を入力",
+      "2|反転する入力電圧を記録"
+    ],
+    "page": 3,
+    "confidence": 95
+  },
+  {
+    "part": "40107",
+    "pins": "1:A:input 2:B:input 3:C:open_collector 4:VSS:ground 5:F:open_collector 6:E:input 7:D:input 8:VDD:power",
+    "wires": [
+      "3|適切な抵抗でプルアップ",
+      "1,2|両方Hから片方をLへ",
+      "3|CはLからHへ"
+    ],
+    "page": 3,
+    "confidence": 90
+  },
+  {
+    "part": "40108",
+    "pins": "1:Q3B:tri_state 2:Q2B:tri_state 3:TSA:input 4:Q0A:tri_state 5:Q1A:tri_state 6:Q2A:tri_state 7:Q3A:tri_state 8:W0:input 9:W1:input 10:R1B:input 11:R0B:input 12:VSS:ground 13:R0A:input 14:R1A:input 15:WE:input 16:CLK:input 17:D3:input 18:D2:input 19:D1:input 20:D0:input 21:TSB:input 22:Q0B:tri_state 23:Q1B:tri_state 24:VDD:power",
+    "wires": [
+      "15,16,8,9|立ち上がりで2番地に書込む",
+      "17,18,19,20|値は0011と1100",
+      "13,14,11,10|書込停止後に読出番地を交換",
+      "4,22|両出力の入れ替わりを確認"
+    ],
+    "page": 395,
+    "confidence": 88
+  },
+  {
+    "part": "40109",
+    "pins": "1:VCC:power 2:ENA:input 3:A:input 4:E:tri_state 5:F:tri_state 6:B:input 7:ENB:input 8:VSS:ground 9:ENC:input 10:C:input 11:G:tri_state 12:NC:nc 13:H:tri_state 14:D:input 15:END:input 16:VDD:power",
+    "wires": [
+      "2|A側をHで許可",
+      "3,4|AをLからHにしEの追従を確認",
+      "2,4|許可LでEは高インピーダンス"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "40110",
+    "pins": "1:a:output 2:g:output 3:f:output 4:/TE:input 5:RESET:input 6:LE:input 7:DOWN:input 8:VSS:ground 9:UP:input 10:CARRY:output 11:BORROW:output 12:e:output 13:d:output 14:c:output 15:b:output 16:VDD:power",
+    "wires": [
+      "5|リセットをHからLへ",
+      "4|計数許可をLに",
+      "7,11|減算で9へ戻り負パルス",
+      "9,10|加算で0へ進み負パルス"
+    ],
+    "page": 5,
+    "confidence": 90
+  },
+  {
+    "part": "40117",
+    "pins": "1:STA:input 2:STB:input 3:1A:inout 4:2A:inout 5:3A:inout 6:4A:inout 7:VSS:ground 8:4B:inout 9:3B:inout 10:2B:inout 11:1B:inout 12:DB:input 13:DA:input 14:VDD:power",
+    "wires": [
+      "1|ストローブAをLに",
+      "3|Hを与えて開放し次にLで開放",
+      "3|開放時に直前の値を保持"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "40147",
+    "pins": "1:/I4:input 2:/I5:input 3:/I6:input 4:/I7:input 5:/I8:input 6:/C:output 7:/B:output 8:VSS:ground 9:/A:output 10:/I9:input 11:/I1:input 12:/I2:input 13:/I3:input 14:/D:output 15:/I0:input 16:VDD:power",
+    "wires": [
+      "12,10|全入力Hから2と9をLに",
+      "14,6,7,9|9が優先されLHHL",
+      "10|9をHに戻す",
+      "14,6,7,9|2が選ばれHHLH"
+    ],
+    "page": 3,
+    "confidence": 90
+  },
+  {
+    "part": "40160",
+    "pins": "1:/CLR:input 2:CLK:input 3:P1:input 4:P2:input 5:P3:input 6:P4:input 7:PE:input 8:VSS:ground 9:/LOAD:input 10:TE:input 11:Q4:output 12:Q3:output 13:Q2:output 14:Q1:output 15:COUT:output 16:VDD:power",
+    "wires": [
+      "1|クリアLで直ちに零",
+      "1,9,7,10|全てHに",
+      "2|クロックを10回立ち上げる",
+      "11,12,13,14|出力は0000"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "40161",
+    "pins": "1:/CLR:input 2:CLK:input 3:P1:input 4:P2:input 5:P3:input 6:P4:input 7:PE:input 8:VSS:ground 9:/LOAD:input 10:TE:input 11:Q4:output 12:Q3:output 13:Q2:output 14:Q1:output 15:COUT:output 16:VDD:power",
+    "wires": [
+      "1|クリアLで直ちに零",
+      "1,9,7,10|全てHに",
+      "2|クロックを10回立ち上げる",
+      "11,12,13,14|出力は1010"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "40162",
+    "pins": "1:/CLR:input 2:CLK:input 3:P1:input 4:P2:input 5:P3:input 6:P4:input 7:PE:input 8:VSS:ground 9:/LOAD:input 10:TE:input 11:Q4:output 12:Q3:output 13:Q2:output 14:Q1:output 15:COUT:output 16:VDD:power",
+    "wires": [
+      "1,2|クリアLで次の立ち上がりに零",
+      "1,9,7,10|全てHに",
+      "2|クロックを10回立ち上げる",
+      "11,12,13,14|出力は0000"
+    ],
+    "page": 412,
+    "confidence": 88
+  },
+  {
+    "part": "40163",
+    "pins": "1:/CLR:input 2:CLK:input 3:P1:input 4:P2:input 5:P3:input 6:P4:input 7:PE:input 8:VSS:ground 9:/LOAD:input 10:TE:input 11:Q4:output 12:Q3:output 13:Q2:output 14:Q1:output 15:COUT:output 16:VDD:power",
+    "wires": [
+      "1,2|クリアLで次の立ち上がりに零",
+      "1,9,7,10|全てHに",
+      "2|クロックを16回立ち上げる",
+      "11,12,13,14|出力は0000"
+    ],
+    "page": 412,
+    "confidence": 88
+  },
+  {
+    "part": "40174",
+    "pins": "1:/CLR:input 2:Q1:output 3:D1:input 4:D2:input 5:Q2:output 6:D3:input 7:Q3:output 8:VSS:ground 9:CLK:input 10:Q4:output 11:D4:input 12:Q5:output 13:D5:input 14:D6:input 15:Q6:output 16:VDD:power",
+    "wires": [
+      "1|クリアをLからHへ",
+      "14,13,11,6,4,3|101010を入力",
+      "9|立ち上がり後に入力を反転",
+      "15,2|次の立ち上がりまで両端を保持"
+    ],
+    "page": 4,
+    "confidence": 90
+  },
+  {
+    "part": "40175",
+    "pins": "1:/CLR:input 2:Q1:output 3:/Q1:output 4:D1:input 5:D2:input 6:/Q2:output 7:Q2:output 8:VSS:ground 9:CLK:input 10:Q3:output 11:/Q3:output 12:D3:input 13:D4:input 14:/Q4:output 15:Q4:output 16:VDD:power",
+    "wires": [
+      "1,4|クリアとD1をHに",
+      "9|クロックを立ち上げる",
+      "2,3|Q1はH、反転側はL"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "40181",
+    "pins": "1:/B0:input 2:/A0:input 3:S3:input 4:S2:input 5:S1:input 6:S0:input 7:Cn:input 8:M:input 9:/F0:output 10:/F1:output 11:/F2:output 12:VSS:ground 13:/F3:output 14:EQ:output 15:/P:output 16:Cn+4:output 17:/G:output 18:/B3:input 19:/A3:input 20:/B2:input 21:/A2:input 22:/B1:input 23:/A1:input 24:VDD:power",
+    "wires": [
+      "19,21,23,2|正論理でAに0011",
+      "18,20,22,1|正論理でBに0101",
+      "8,3,4,5,6|MはH、選択0110でXOR",
+      "13,11,10,9|正論理の出力は0110"
+    ],
+    "page": 422,
+    "confidence": 88
+  },
+  {
+    "part": "40182",
+    "pins": "1:/G1:input 2:/P1:input 3:/G0:input 4:/P0:input 5:/G3:input 6:/P3:input 7:/P:output 8:VSS:ground 9:Cn+z:output 10:/G:output 11:Cn+y:output 12:Cn+x:output 13:Cn:input 14:/G2:input 15:/P2:input 16:VDD:power",
+    "wires": [
+      "3,4|生成H、伝搬Lに",
+      "13|桁上げ入力をLからHへ",
+      "12|最初の桁上げもLからHへ"
+    ],
+    "page": 425,
+    "confidence": 88
+  },
+  {
+    "part": "40192",
+    "pins": "1:J2:input 2:Q2:output 3:Q1:output 4:DOWN:input 5:UP:input 6:Q3:output 7:Q4:output 8:VSS:ground 9:J4:input 10:J3:input 11:/PE:input 12:/CARRY:output 13:/BORROW:output 14:RESET:input 15:J1:input 16:VDD:power",
+    "wires": [
+      "11,14|プリセットH、リセットHからL",
+      "5,4|加算Hで減算を立ち上げ9へ",
+      "4,5|減算Hで加算を立ち上げ0へ",
+      "7,6,2,3|1001から0000を確認"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "40193",
+    "pins": "1:J2:input 2:Q2:output 3:Q1:output 4:DOWN:input 5:UP:input 6:Q3:output 7:Q4:output 8:VSS:ground 9:J4:input 10:J3:input 11:/PE:input 12:/CARRY:output 13:/BORROW:output 14:RESET:input 15:J1:input 16:VDD:power",
+    "wires": [
+      "11,14|プリセットH、リセットHからL",
+      "5,4|加算Hで減算を立ち上げ15へ",
+      "4,5|減算Hで加算を立ち上げ0へ",
+      "7,6,2,3|1111から0000を確認"
+    ],
+    "page": 1,
+    "confidence": 90
+  },
+  {
+    "part": "40194",
+    "pins": "1:/RESET:input 2:SRIN:input 3:D0:input 4:D1:input 5:D2:input 6:D3:input 7:SLIN:input 8:VSS:ground 9:S0:input 10:S1:input 11:CLK:input 12:Q3:output 13:Q2:output 14:Q1:output 15:Q0:output 16:VDD:power",
+    "wires": [
+      "1,9,10|全てHで並列入力を選択",
+      "6,5,4,3,11|立ち上がりで1010を取込む",
+      "9,10|モードを両方Lにして入力変更",
+      "12,13,14,15|次の立ち上がりでも1010"
+    ],
+    "page": 5,
+    "confidence": 90
+  },
+  {
+    "part": "40208",
+    "pins": "1:Q3B:tri_state 2:Q2B:tri_state 3:ENA:input 4:Q0A:tri_state 5:Q1A:tri_state 6:Q2A:tri_state 7:Q3A:tri_state 8:W0:input 9:W1:input 10:R1B:input 11:R0B:input 12:VSS:ground 13:R0A:input 14:R1A:input 15:WE:input 16:CLK:input 17:D3:input 18:D2:input 19:D1:input 20:D0:input 21:ENB:input 22:Q0B:tri_state 23:Q1B:tri_state 24:VDD:power",
+    "wires": [
+      "15,16|書込許可Hで立ち上げる",
+      "15,3,21|書込許可L、両読出許可H",
+      "13,14,11,10|同番地からAだけ別番地へ",
+      "4,22|両出力の下位ビットを比較"
+    ],
+    "page": 434,
+    "confidence": 88
+  },
+  {
+    "part": "40257",
+    "pins": "1:SEL:input 2:A1:input 3:B1:input 4:D1:tri_state 5:A2:input 6:B2:input 7:D2:tri_state 8:VSS:ground 9:D3:tri_state 10:B3:input 11:A3:input 12:D4:tri_state 13:B4:input 14:A4:input 15:DIS:input 16:VDD:power",
+    "wires": [
+      "15|出力禁止をLに",
+      "2,5,11,14|A群とB群に異なる値を設定",
+      "1|選択をLからHへ",
+      "4,7,9,12|出力がA群からB群へ"
+    ],
+    "page": 3,
+    "confidence": 90
+  }
+]
