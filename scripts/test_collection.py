@@ -7,7 +7,7 @@ from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
 
-from check_datasheet_sources import verify
+from check_datasheet_sources import verify, verify_pages
 from check_overview import PLAN_RARITIES, check, crossref
 from sync_collection import ROOT, STATUS, load, outputs, sync, validate
 
@@ -129,6 +129,43 @@ class CollectionTest(unittest.TestCase):
             verify(data + b"x", expected)
         with self.assertRaises(ValueError):
             verify(b"html", hashlib.sha256(b"html").hexdigest())
+
+    def test_reading_guides(self):
+        files = dict(outputs(self.items, self.sources))
+        for pn, sources in self.sources.items():
+            page = files[Path(f"usage/parts/{pn}/{pn}.md")]
+            with self.subTest(pn=pn):
+                self.assertIn("](operation.png)", page)
+                self.assertIn("**主な端子**", page)
+                self.assertIn("**操作と期待結果**", page)
+                self.assertIn("](verification.md)", page)
+                for source in sources:
+                    guide = source["ReadingGuide"]
+                    self.assertIn(guide["Note"], page)
+                    self.assertIn(source["ExactPartNumber"], page)
+                    self.assertIn(source["Revision"], page)
+                    self.assertTrue(any("端子" in label for label in guide["Pages"]))
+                    for label, n in guide["Pages"].items():
+                        url = source["Url"].split("#")[0]
+                        self.assertIn(f"[{label}（PDF {n} 頁", page)
+                        self.assertIn(f"]({url}#page={n})", page)
+                        if "#page=" in source["Url"]:
+                            self.assertIn(f"印刷 {guide['PrintedPages'][str(n)]} 頁", page)
+                self.assertNotRegex(page, r"#page=\d+#page=")
+
+    def test_invalid_guide(self):
+        item = self.items[0]
+        pn = item["PartNumber"]
+        source = self.sources[pn][0]
+        for fields in [{"Pages": {}}, {"Pages": {"端子": 0}}, {"Pages": {"端子": True}},
+                       {"PrintedPages": {"-1": "10"}}, {"Note": ""}, {"Confidence": 84}]:
+            with self.subTest(fields=fields), self.assertRaises(ValueError):
+                changed = dict(source, ReadingGuide=dict(source["ReadingGuide"], **fields))
+                validate([item], [{"PartNumber": pn, "Sources": [changed]}])
+        last = max(source["ReadingGuide"]["Pages"].values())
+        verify_pages(source, last)
+        with self.assertRaises(ValueError):
+            verify_pages(source, last - 1)
 
     def test_sync_preserves_notes(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):

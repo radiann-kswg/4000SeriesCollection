@@ -11,13 +11,14 @@
 | 型番や機能で探す | [型番別ページの一覧](usage/index.md) · [分類別 JSON](overview/categories/) · [マスター](overview/4000_series_ic_overview.json) |
 | レア度の根拠を見る | [ゲート類 28 件](work-in-progress/2026-12-12_gates_rarity.md) · [残り 112 件](work-in-progress/2026-12-12_rarity.md) |
 | 実型番から資料を探す | [収集状況](datasheets/4000_series_ic_datasheet_collection_status.json) · [出典・版・SHA-256](datasheets/datasheet_sources.json) |
+| 動作条件を原本で確かめる | [4011 の入力電圧と伝搬遅延](usage/parts/4011/4011.md) · [4053 のオン抵抗と端子表の注意点](usage/parts/4053/4053.md) · [40104 のセットアップ時間](usage/parts/40104/40104.md) |
 | 配線を確認する | [照合記録の雛形](usage/checklist.md) · [4011 の例](usage/parts/4011/4011.md) |
 | 展示基板を準備する | [型番とパッケージ](pcb-demo/index.md) · [KiCad の雛形](pcb-demo/README.md) |
 | 74 系の対応品を探す | マスターの `CompatiblePartNumbers` · 姉妹リポジトリ [7400SeriesCollection](https://github.com/radiann-kswg/7400SeriesCollection) |
 | 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/4000SeriesStructure)（サブモジュール 4000SeriesStructure。4000B / 4000UB の内部構造の図と型番ごとの補足） |
 | 個人の入手履歴を付ける | [台帳の雛形](getstarting.example/README.md) |
 
-> **いまの状態（2026-12-12 の初回調査）**
+> **収録状況（2026-12-15）**
 >
 > | 項目 | 件数 |
 > |---|---|
@@ -25,8 +26,9 @@
 > | レア度を記入した型番 | 140 |
 > | 個別資料またはデータブックを登録した型番 | 140 |
 > | 機能・分類・回路数・ピン数を一次資料で照合した型番 | 140 |
+> | 端子・動作例と、資料の該当ページ・条件を掲載した型番 | 140 |
 >
-> 照合の記録は[ゲート類 28 件](work-in-progress/2026-12-12_gates_verification.md)、[88 件](work-in-progress/2026-12-12_remaining_verification.md)、[出典を追加した 24 件](work-in-progress/2026-12-12_sourced24_verification.md)です。型番の一覧の出発点は[英語版 Wikipedia の一覧](https://en.wikipedia.org/wiki/List_of_4000-series_integrated_circuits)です。配線や電気特性は別途確認が必要です。
+> 照合の記録は[ゲート類 28 件](work-in-progress/2026-12-12_gates_verification.md)、[88 件](work-in-progress/2026-12-12_remaining_verification.md)、[出典を追加した 24 件](work-in-progress/2026-12-12_sourced24_verification.md)、[資料の再取得と該当ページの確認](work-in-progress/2026-12-15_datasheet_guides.md)です。型番の一覧の出発点は[英語版 Wikipedia の一覧](https://en.wikipedia.org/wiki/List_of_4000-series_integrated_circuits)です。数値は記載した実型番と測定条件に限ります。実装前には使用温度・負荷・全端子の処理を原本で確認してください。
 
 ## まず試す
 
@@ -96,6 +98,8 @@ python -m unittest discover -s scripts -v
 
 [作業規則](AGENTS.md)に従ってマスターと出典を編集し、`python scripts/sync_collection.py --apply` で分類別 JSON、収集状況、型番別ページ、usage と pcb-demo の目次を更新します。引数なしでは差分を表示します。手書きの配線記録は型番別ページの隣に `verification.md` として残します。分類が変わっても `usage/parts/{汎用型番}/` は移動しません。
 
+動作条件は出典ごとの `ReadingGuide` に記録します。`Pages` は項目名と PDF の先頭から数えた 1 始まりのページ番号、`PrintedPages` は印刷頁が異なる場合の PDF 頁と印刷頁の対応です。`Note` に試験条件と数値の区別、`Confidence` に読み取り信頼度を記します。動作例は `verification.md` の「使いどころ」から「資料と照合する項目」の直前までを型番別ページにも表示します。どちらを更新したときも再生成してください。
+
 </details>
 
 <details>
@@ -108,10 +112,11 @@ python scripts/check_datasheet_sources.py --part 4011 --cached
 
 引数なしでは出典の形式を検査します。`--download` は PDF 形式と SHA-256 を照合し、一致した資料だけを `datasheets/.cache/` に保存します。版や付録の更新でハッシュが変わった場合は差を調べてから出典を更新してください。収集状況は出典に登録した実型番と発行元の一覧です。各端末のダウンロード状況は `--cached` で検査します。
 
-ページの目視確認には任意で PyMuPDF を使えます。
+ページの目視確認には任意で PyMuPDF を使えます。`--check-pages` は項目リンクのページ番号が資料の範囲内か調べます。項目と内容の一致は原本で確認してください。
 
 ```sh
 python -m pip install pymupdf
+python scripts/check_datasheet_sources.py --cached --check-pages
 python scripts/check_datasheet_sources.py --part 4011 --cached --page 1
 ```
 

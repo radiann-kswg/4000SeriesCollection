@@ -9,8 +9,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=51",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 985",
         "Revision": "1980-09（印刷 50 頁、PDF 51 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 54,
+            "機能・静特性": 51,
+            "推奨条件・絶対最大定格・動特性・内部回路": 52
+          },
+          "Note": "NOR の入力と出力は 3・4・5 → 6 と 11・12・13 → 10。8 → 9 は独立したインバータで、1・2 番は NC。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。",
+          "PrintedPages": {
+            "51": "50",
+            "52": "51",
+            "54": "53"
+          }
+        }
       }
     ]
   },
@@ -24,8 +38,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4001b",
         "DocumentId": "SCHS015C",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "静特性": 1,
+            "推奨条件・絶対最大定格・動特性": 2,
+            "内部回路": 3
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で、全入力が L のときだけ出力は H。\n\n推奨電源は 3～18 V。絶対最大定格の上限 20 V を通常動作に使わない。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -39,8 +63,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4002b",
         "DocumentId": "SCHS015C",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "静特性": 1,
+            "推奨条件・絶対最大定格・動特性": 2,
+            "内部回路": 3
+          },
+          "Note": "2～5 番を 1 組として 1 番へ、9～12 番をもう 1 組として 13 番へ出力する。6・8 番は NC。各組で、全入力が L のときだけ出力は H。\n\n推奨電源は 3～18 V。絶対最大定格の上限 20 V を通常動作に使わない。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -54,8 +88,18 @@
         "Url": "https://www.electrokit.com/upload/product/40360/40360016/cd4006b.pdf",
         "DocumentId": "SCHS017",
         "Revision": "改訂記号なし（PDF 1 頁、付録 2005-09-26、PDF 5 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "674b42d89f421e8c5ee6a5e79f68741c416ff380cf4903b9268dd2c9370344d8"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "674b42d89f421e8c5ee6a5e79f68741c416ff380cf4903b9268dd2c9370344d8",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・静特性": 2,
+            "内部回路・動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 200 ns、最大 400 ns。必要なクロック幅は最大 200 ns と規定されている。"
+        }
       }
     ]
   },
@@ -69,8 +113,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4007ub",
         "DocumentId": "SCHS018C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "0fa7a22b4643e9f19f6eaaf772f03307a552465f1beed0c8f10aa0ce9df706d6"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "0fa7a22b4643e9f19f6eaaf772f03307a552465f1beed0c8f10aa0ce9df706d6",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "内部回路・絶対最大定格・動特性": 2,
+            "応用回路": 3,
+            "測定回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 55 ns、最大 110 ns。個別のトランジスタを組み合わせるときは、2 頁の保護素子と基板接続も確認する。"
+        }
       }
     ]
   },
@@ -84,8 +138,18 @@
         "Url": "https://www.onsemi.com/pdf/datasheet/mc14008b-d.pdf",
         "DocumentId": "MC14008B/D",
         "Revision": "Rev. 9",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "ba65643c57bac7178c73e56ad3b0d2d82169746e51de3e15b4215a8df806b7fc"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "207950e4997591e5793b31f75214c9b8d5833dbe5083a2020b60ba9b44e7ee9c",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子・絶対最大定格": 1,
+            "ブロック図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF で、加数入力から和出力までの遅延は代表 400 ns、最大 800 ns。桁上げ入力から桁上げ出力までは代表 170 ns、最大 340 ns。未使用入力は電源などの確定した論理レベルに固定し、未使用出力は開放する。"
+        }
       }
     ]
   },
@@ -99,8 +163,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4009ub",
         "DocumentId": "SCHS020C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6c6a4d9924bddf6888d4148aa0c5e222f671716231964358ffff2b2111891160"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6c6a4d9924bddf6888d4148aa0c5e222f671716231964358ffff2b2111891160",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "推奨条件で VDD は 3～18 V、VCC は 3 V～VDD。高い電圧から低い電圧への変換に用い、電源の大小関係を逆にしない。"
+        }
       }
     ]
   },
@@ -114,8 +188,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4010b",
         "DocumentId": "SCHS020C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6c6a4d9924bddf6888d4148aa0c5e222f671716231964358ffff2b2111891160"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6c6a4d9924bddf6888d4148aa0c5e222f671716231964358ffff2b2111891160",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "推奨条件で VDD は 3～18 V、VCC は 3 V～VDD。高い電圧から低い電圧への変換に用い、電源の大小関係を逆にしない。"
+        }
       }
     ]
   },
@@ -129,8 +213,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4011b",
         "DocumentId": "SCHS021D",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3f3ab1ac147e16b4d419d51092e4ababb234ab1a19121f51e4432cd9f4c6e209"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2e4e33b047893f8a5d6ded16967b6e5f80d0782a867e677eacd09f391908bf35",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・推奨条件": 1,
+            "静特性": 2,
+            "内部回路・動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で、全入力が H のときだけ出力は L。\n\n推奨電源は 3～18 V。5 V 電源で入力 L の上限は 1.5 V、H の下限は 3.5 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -144,8 +238,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4012b",
         "DocumentId": "SCHS021D",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3f3ab1ac147e16b4d419d51092e4ababb234ab1a19121f51e4432cd9f4c6e209"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2e4e33b047893f8a5d6ded16967b6e5f80d0782a867e677eacd09f391908bf35",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・推奨条件": 1,
+            "静特性": 2,
+            "内部回路・動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "2～5 番を 1 組として 1 番へ、9～12 番をもう 1 組として 13 番へ出力する。6・8 番は NC。各組で、全入力が H のときだけ出力は L。\n\n推奨電源は 3～18 V。5 V 電源で入力 L の上限は 1.5 V、H の下限は 3.5 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -159,8 +263,20 @@
         "Url": "https://www.ti.com/lit/gpn/cd4013b",
         "DocumentId": "SCHS023E",
         "Revision": "2016-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "426ea8a5c9f8f4d01e34d55d389a8b9d4c6d35ff0bb6f663f3c01b3e009d44ff"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "426ea8a5c9f8f4d01e34d55d389a8b9d4c6d35ff0bb6f663f3c01b3e009d44ff",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・推奨条件": 4,
+            "静特性": 5,
+            "動特性": 7,
+            "機能表": 10,
+            "電源・実装": 12
+          },
+          "Note": "推奨電源は 3～18 V。5 V 時の推奨最小時間はデータのセットアップ 40 ns、クロック幅 140 ns、セットまたはリセット幅 180 ns。"
+        }
       }
     ]
   },
@@ -174,8 +290,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4014b",
         "DocumentId": "SCHS024C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 160 ns、最大 320 ns。並列取込み条件は 2 頁の型番別の表で確認する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -189,8 +315,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4015b",
         "DocumentId": "SCHS025D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "af579f05aedddedf5cbfa85947ef43648b76ace69112dfa7e4f6180a69450c80"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "af579f05aedddedf5cbfa85947ef43648b76ace69112dfa7e4f6180a69450c80",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・推奨条件": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ ではクロック幅 180 ns 以上、データのセットアップ 70 ns 以上、リセット幅 200 ns 以上を確保する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -204,8 +340,20 @@
         "Url": "https://www.ti.com/lit/gpn/cd4016b",
         "DocumentId": "SCHS026E",
         "Revision": "2024-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e00f4205c2f4833182c6d71afe238e255bb831f8a66d43fc20831a78f938f84d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e00f4205c2f4833182c6d71afe238e255bb831f8a66d43fc20831a78f938f84d",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子・機能図": 2,
+            "絶対最大定格・推奨条件": 4,
+            "電気特性": 5,
+            "オン抵抗": 6,
+            "伝搬遅延": 7,
+            "測定波形": 12
+          },
+          "Note": "推奨条件表の VDD−VSS は 3～18 V、信号範囲は VSS～VDD、信号経路の連続電流は ±10 mA 以内。脚注の 24 V は絶対最大定格 20 V と矛盾するため、動作上限に採用しない。VDD = 5 V、VSS = 0 V、制御入力 H、負荷 10 kΩ（電源の中点へ接続）、25 ℃ で、オン抵抗は代表 580 Ω、最大 7000 Ω。"
+        }
       }
     ]
   },
@@ -219,8 +367,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4017b",
         "DocumentId": "SCHS027C",
         "Revision": "2004-02",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・波形": 2,
+            "絶対最大定格・静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックからデコード出力までの遅延は代表 325 ns、最大 650 ns。桁上げ出力では代表 300 ns、最大 600 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -234,8 +392,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4018b",
         "DocumentId": "SCHS028C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "a8b8a71c21338add4c0031b4d06c62bd363ef7430b59df38e4d3094051dac6e6"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "a8b8a71c21338add4c0031b4d06c62bd363ef7430b59df38e4d3094051dac6e6",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 160 ns 以上、データのセットアップ 40 ns 以上、ホールド 140 ns 以上。"
+        }
       }
     ]
   },
@@ -249,8 +417,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4019b",
         "DocumentId": "SCHS029C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "2504eb4927e8aa3e94117aba8519f0e14c302e646648151361131b94a349264e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2504eb4927e8aa3e94117aba8519f0e14c302e646648151361131b94a349264e",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "動特性": 3,
+            "応用回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 150 ns、最大 300 ns。入力容量の代表値は A・B の 5 pF に対し、選択入力では 10 pF。"
+        }
       }
     ]
   },
@@ -264,8 +442,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4020b",
         "DocumentId": "SCHS030D",
         "Revision": "2003-12",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件では入力パルス幅 140 ns 以上、リセット幅 200 ns 以上。リセット解除から次の入力まで 350 ns 以上あける。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -279,8 +467,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4021b",
         "DocumentId": "SCHS024C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "9547691af5cb7b79e9a952736ecaa9f1ce9829d5859ca22d18bfb0f257079527",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 160 ns、最大 320 ns。並列取込み条件は 2 頁の型番別の表で確認する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -294,8 +492,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4022b",
         "DocumentId": "SCHS027C",
         "Revision": "2004-02",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "265ef3e318398a962b3949ec6265799a0275cefad45f9b719bbf08cdc0a0a2b2",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・波形": 2,
+            "絶対最大定格・静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックからデコード出力までの遅延は代表 325 ns、最大 650 ns。桁上げ出力では代表 300 ns、最大 600 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -309,8 +517,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4023b",
         "DocumentId": "SCHS021D",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3f3ab1ac147e16b4d419d51092e4ababb234ab1a19121f51e4432cd9f4c6e209"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2e4e33b047893f8a5d6ded16967b6e5f80d0782a867e677eacd09f391908bf35",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・推奨条件": 1,
+            "静特性": 2,
+            "内部回路・動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "入力の組と出力は 1・2・8 → 9、3・4・5 → 6、11・12・13 → 10。最初の組はパッケージの両側にまたがる。各組で、全入力が H のときだけ出力は L。\n\n推奨電源は 3～18 V。5 V 電源で入力 L の上限は 1.5 V、H の下限は 3.5 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -324,8 +542,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4024b",
         "DocumentId": "SCHS030D",
         "Revision": "2003-12",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件では入力パルス幅 140 ns 以上、リセット幅 200 ns 以上。リセット解除から次の入力まで 350 ns 以上あける。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -339,8 +567,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4025b",
         "DocumentId": "SCHS015C",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e8e0eb77343a8ffe45b292163b277874004eadc322f8f20e928d33591dae5519",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "静特性": 1,
+            "推奨条件・絶対最大定格・動特性": 2,
+            "内部回路": 3
+          },
+          "Note": "入力の組と出力は 1・2・8 → 9、3・4・5 → 6、11・12・13 → 10。最初の組はパッケージの両側にまたがる。各組で、全入力が L のときだけ出力は H。\n\n推奨電源は 3～18 V。絶対最大定格の上限 20 V を通常動作に使わない。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -354,8 +592,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4026b",
         "DocumentId": "SCHS031B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "論理図・波形": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 220 ns 以上、リセット幅 200 ns 以上。クロック禁止入力のセットアップは 200 ns 以上。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -369,8 +617,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4027b",
         "DocumentId": "SCHS032D",
         "Revision": "2021-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "39b7c6db42f04708dada18434adac5126da4435aa7971aef8ca6dc9d4ea5739f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "39b7c6db42f04708dada18434adac5126da4435aa7971aef8ca6dc9d4ea5739f",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・推奨条件": 4,
+            "静特性・動特性": 5,
+            "機能表": 9
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではデータのセットアップ 200 ns 以上、クロック幅 140 ns 以上。トグル動作のクロック周波数は 3.5 MHz 以下。"
+        }
       }
     ]
   },
@@ -384,8 +642,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4028b",
         "DocumentId": "SCHS033C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "981ef65a13e92dac91ba188d33a12e63ad35e56b8cb72fbf2971fc3020250cfa"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "981ef65a13e92dac91ba188d33a12e63ad35e56b8cb72fbf2971fc3020250cfa",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性・動特性": 2,
+            "コード変換表": 3,
+            "応用回路": 4
+          },
+          "Note": "推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 175 ns、最大 350 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -399,8 +667,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd4029b",
         "DocumentId": "SCHS034C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "35f28b5aeaf00b47fca8e5151968d969256492938223aae2b29aa33b02413908"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "35f28b5aeaf00b47fca8e5151968d969256492938223aae2b29aa33b02413908",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・静特性": 2,
+            "2進の波形": 3,
+            "10進の波形": 4,
+            "動特性": 5
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q までの遅延は代表 250 ns、最大 500 ns。桁上げ出力では代表 280 ns、最大 560 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -414,8 +693,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4030b",
         "DocumentId": "SCHS035C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "d08f59b171db3eaefec58ee8aee0091f2a9aa9e3a6717a5c477ab297ce250c37"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "d08f59b171db3eaefec58ee8aee0091f2a9aa9e3a6717a5c477ab297ce250c37",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・動特性": 2,
+            "測定回路": 3
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で 2 入力が異なると H、一致すると L。\n\n5 V 電源で入力 L の上限は 1.5 V、H の下限は 3.5 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 140 ns、最大 280 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -429,8 +717,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4031b",
         "DocumentId": "SCHS036B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "a37d808b2a941c1a09481e14ae6e30de480a13109cef03d63d35f2e2eb9be3bc"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "a37d808b2a941c1a09481e14ae6e30de480a13109cef03d63d35f2e2eb9be3bc",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・論理図": 2,
+            "動特性": 3,
+            "多段接続": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q の立上りまでの遅延は代表 250 ns、最大 500 ns。Q の立下りでは代表 190 ns、最大 380 ns。"
+        }
       }
     ]
   },
@@ -444,8 +742,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=147",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1081",
         "Revision": "1980-09（印刷 146 頁、PDF 147 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 147,
+            "静特性・論理図・波形": 148,
+            "動特性": 149,
+            "測定回路": 150
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから和出力までの遅延は代表 325 ns、最大 650 ns。A・B 入力からは代表 260 ns、最大 520 ns。",
+          "PrintedPages": {
+            "147": "146",
+            "148": "147",
+            "149": "148",
+            "150": "149"
+          }
+        }
       }
     ]
   },
@@ -459,8 +773,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4033b",
         "DocumentId": "SCHS031B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "7ac59b14788365ef48ca2b60eba174e4426078d92c1278de4f4d8d4f5808be33",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "論理図・波形": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 220 ns 以上、リセット幅 200 ns 以上。クロック禁止入力のセットアップは 200 ns 以上。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -474,8 +798,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4034b",
         "DocumentId": "SCHS037B",
         "Revision": "2003-06",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "8d0cd814ad280e600be38aae1058e982a41bac04c6f5db80272c07c825272045"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "8d0cd814ad280e600be38aae1058e982a41bac04c6f5db80272c07c825272045",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・波形": 2,
+            "静特性": 3,
+            "動作モード表": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨セットアップ時間は直列入力 160 ns 以上、並列入力 50 ns 以上。モードで必要な時間が変わる。"
+        }
       }
     ]
   },
@@ -489,8 +823,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4035b",
         "DocumentId": "SCHS038C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6d36203df9840ba764b9e50ee141f4248b74ac53f5b3a8589edeea67f1c414ad"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6d36203df9840ba764b9e50ee141f4248b74ac53f5b3a8589edeea67f1c414ad",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・推奨条件": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨セットアップ時間は J/K 入力 220 ns 以上、並列入力 140 ns 以上。リセット幅は 250 ns 以上。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -504,8 +848,20 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=521",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 576",
         "Revision": "1980-09（印刷 520 頁、PDF 521 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・真理値表・推奨条件・動特性": 521,
+            "絶対最大定格・静特性": 522
+          },
+          "Note": "推奨 VDD は 3～12 V。VCC は VDD 以下にする。E 外形、5 V、25 ℃、負荷 15 pF・200 kΩ、入力の立上り・立下り各 20 ns で、A・B 入力からの遅延は代表 325 ns、最大 650 ns。",
+          "PrintedPages": {
+            "521": "520",
+            "522": "521"
+          }
+        }
       }
     ]
   },
@@ -519,8 +875,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=147",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1081",
         "Revision": "1980-09（印刷 146 頁、PDF 147 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 147,
+            "静特性": 148,
+            "動特性・論理図・波形": 149,
+            "測定回路": 150
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから和出力までの遅延は代表 325 ns、最大 650 ns。A・B 入力からは代表 260 ns、最大 520 ns。",
+          "PrintedPages": {
+            "147": "146",
+            "148": "147",
+            "149": "148",
+            "150": "149"
+          }
+        }
       }
     ]
   },
@@ -534,8 +906,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4040b",
         "DocumentId": "SCHS030D",
         "Revision": "2003-12",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "c2958f409ce73be973a70a19b28087c04e8d2efe910e4e4a137410441ebf5b9f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件では入力パルス幅 140 ns 以上、リセット幅 200 ns 以上。リセット解除から次の入力まで 350 ns 以上あける。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -549,8 +931,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4041ub",
         "DocumentId": "SCHS039C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "b2a329de44e92fc2c26b98644ddb9616562735895d3657d6689717da1d237089"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "b2a329de44e92fc2c26b98644ddb9616562735895d3657d6689717da1d237089",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・動特性": 2,
+            "測定回路": 3
+          },
+          "Note": "入力 → 同相出力・反転出力の順に、3 → 1・2、6 → 4・5、10 → 8・9、13 → 11・12。各組とも同じ入力から 2 種類の極性を得られる。\n\n5 V 電源で入力 L の上限は 1 V、H の下限は 4 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 60 ns、最大 120 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 1.6 mA、85 ℃ で 1.3 mA。"
+        }
       }
     ]
   },
@@ -564,8 +955,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4042b",
         "DocumentId": "SCHS040D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "843720fb3dbc85303a807cda6ef1832d048ce7c2c10db6d21c5b626e12067662"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "843720fb3dbc85303a807cda6ef1832d048ce7c2c10db6d21c5b626e12067662",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・絶対最大定格": 2,
+            "動特性・波形": 3,
+            "測定回路": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 200 ns 以上、セットアップ 50 ns 以上、ホールド 120 ns 以上。"
+        }
       }
     ]
   },
@@ -579,8 +980,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4043b",
         "DocumentId": "SCHS041D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "動特性": 3,
+            "イネーブル測定": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、セットまたはリセットから Q までの遅延は代表 150 ns、最大 300 ns。出力を高インピーダンスに切り替える時間は別に規定されている。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -594,8 +1005,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4044b",
         "DocumentId": "SCHS041D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "954e6f4997023bdbf5aa100fff053695db35ff7a839abd1bf618057e92d7d977",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "動特性": 3,
+            "イネーブル測定": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、セットまたはリセットから Q までの遅延は代表 150 ns、最大 300 ns。出力を高インピーダンスに切り替える時間は別に規定されている。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -609,8 +1030,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4045b",
         "DocumentId": "SCHS042C",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6b46e19ca83c1c82986d8d42e3314b29337a5548421991fdeb7ae2190237a04d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6b46e19ca83c1c82986d8d42e3314b29337a5548421991fdeb7ae2190237a04d",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・静特性": 2,
+            "動特性・発振条件": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、外部パルス入力から出力までの遅延は代表 2.2 µs、最大 5.5 µs。発振器を使う場合は 3 頁の RC 条件も参照する。"
+        }
       }
     ]
   },
@@ -624,8 +1054,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4046b",
         "DocumentId": "SCHS043B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "08ddf4d70b355d8ce4787e2db9565834bf65b45bd736561964ceba0017226cbe"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "08ddf4d70b355d8ce4787e2db9565834bf65b45bd736561964ceba0017226cbe",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・設計手順": 2,
+            "静特性": 3,
+            "発振特性": 4
+          },
+          "Note": "VCO 部の推奨電源は固定発振器として使う場合に 3～18 V、PLL 動作では 5～18 V。外付け抵抗・コンデンサの条件も 2 頁にある。"
+        }
       }
     ]
   },
@@ -639,8 +1079,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4047b",
         "DocumentId": "SCHS044C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "8191b7fadfbf73940b4c3a21b7477d18e44f888b6cdb25c58b42675ca02d5c72"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "8191b7fadfbf73940b4c3a21b7477d18e44f888b6cdb25c58b42675ca02d5c72",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "モード別の接続・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "外付け抵抗は 2–3 番、コンデンサは 1–3 番に接続する。自走時の周期の目安は 10・11 番が 4.40 RC、13 番が 2.20 RC。起動直後の例外は 2 頁の注を参照する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -654,8 +1104,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4048b",
         "DocumentId": "SCHS045C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "1de92916f5707c7e6480c36f4f3389389d7b6412638892d31a2ca407bca6dc24"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "1de92916f5707c7e6480c36f4f3389389d7b6412638892d31a2ca407bca6dc24",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図": 2,
+            "静特性・入力拡張": 3,
+            "機能表・動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力から出力までの遅延は代表 300 ns、最大 600 ns。拡張入力からは代表 190 ns、最大 380 ns。"
+        }
       }
     ]
   },
@@ -669,8 +1129,21 @@
         "Url": "https://www.ti.com/lit/gpn/cd4049ub",
         "DocumentId": "SCHS046L",
         "Revision": "2026-02",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "87bf3c3ed9b5008704871ba6c6191e1f774c9ba4418d19e785e4b82a0cb32a9e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "87bf3c3ed9b5008704871ba6c6191e1f774c9ba4418d19e785e4b82a0cb32a9e",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格": 5,
+            "推奨条件": 6,
+            "静特性": 8,
+            "動特性": 11,
+            "機能表": 16,
+            "電源・実装": 18
+          },
+          "Note": "6 組の入力と出力は 3 → 2、5 → 4、7 → 6、9 → 10、11 → 12、14 → 15。13・16 番は NC。電源の正極は 1 番。\n\n推奨電源は 3～18 V。VIN = VCC = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、出力の立上り遅延は最大 120 ns、立下り遅延は最大 65 ns。"
+        }
       }
     ]
   },
@@ -684,8 +1157,22 @@
         "Url": "https://www.ti.com/lit/gpn/cd4050b",
         "DocumentId": "SCHS046L",
         "Revision": "2026-02",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "87bf3c3ed9b5008704871ba6c6191e1f774c9ba4418d19e785e4b82a0cb32a9e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "87bf3c3ed9b5008704871ba6c6191e1f774c9ba4418d19e785e4b82a0cb32a9e",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子図": 3,
+            "端子表": 4,
+            "絶対最大定格": 5,
+            "推奨条件": 6,
+            "静特性": 8,
+            "動特性": 11,
+            "機能表": 16,
+            "電源・実装": 18
+          },
+          "Note": "6 組の入力と出力は 3 → 2、5 → 4、7 → 6、9 → 10、11 → 12、14 → 15。13・16 番は NC。電源の正極は 1 番。\n\n推奨電源は 3～18 V。VIN = VCC = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、出力の立上り遅延は最大 140 ns、立下り遅延は最大 110 ns。4 頁の端子表には反転との記述があるが、同じ欄の式と 16 頁の表 7-2 では非反転。動作例は後者に従う。"
+        }
       }
     ]
   },
@@ -699,8 +1186,22 @@
         "Url": "https://www.ti.com/lit/gpn/cd4051b",
         "DocumentId": "SCHS047O",
         "Revision": "2026-05",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・温度範囲": 5,
+            "オン抵抗": 6,
+            "容量・伝搬遅延": 7,
+            "交流特性": 9,
+            "選択・禁止の遅延測定": 12,
+            "信号経路": 15,
+            "チャネル選択表": 17
+          },
+          "Note": "VEE = VSS = 0 V、VDD = 5 V、入力 0 V、25 ℃ でのオン抵抗は代表 470 Ω、最大 1050 Ω。VDD = 10 V での共通端子の出力容量は代表 30 pF。"
+        }
       }
     ]
   },
@@ -714,8 +1215,23 @@
         "Url": "https://www.ti.com/lit/gpn/cd4052b",
         "DocumentId": "SCHS047O",
         "Revision": "2026-05",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子図": 3,
+            "端子表": 4,
+            "絶対最大定格・温度範囲": 5,
+            "オン抵抗": 6,
+            "容量・伝搬遅延": 7,
+            "交流特性": 9,
+            "選択・禁止の遅延測定": 12,
+            "信号経路": 15,
+            "チャネル選択表": 17
+          },
+          "Note": "VEE = VSS = 0 V、VDD = 5 V、入力 0 V、25 ℃ でのオン抵抗は代表 470 Ω、最大 1050 Ω。VDD = 10 V での共通端子の出力容量は代表 18 pF。"
+        }
       }
     ]
   },
@@ -729,8 +1245,23 @@
         "Url": "https://www.ti.com/lit/gpn/cd4053b",
         "DocumentId": "SCHS047O",
         "Revision": "2026-05",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f8e437523a059347d0a9ab4ee729b2334303681f334aeb896067d6e0af78e52d",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子図": 3,
+            "端子表": 4,
+            "絶対最大定格・温度範囲": 5,
+            "オン抵抗": 6,
+            "容量・伝搬遅延": 7,
+            "交流特性": 9,
+            "選択・禁止の遅延測定": 12,
+            "信号経路": 16,
+            "チャネル選択表": 17
+          },
+          "Note": "VEE = VSS = 0 V、VDD = 5 V、入力 0 V、25 ℃ でのオン抵抗は代表 470 Ω、最大 1050 Ω。VDD = 10 V での共通端子の出力容量は代表 9 pF。表 4-3 は A・B がともに 10 番と重複する。動作例は図 4-3 の A(11)・B(10) に従う。"
+        }
       }
     ]
   },
@@ -744,8 +1275,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4054b",
         "DocumentId": "SCHS048C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "機能図・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "推奨条件・動特性": 4
+          },
+          "Note": "VEE = −5 V、VSS = 0 V、VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、入力から出力までの遅延は代表 400 ns、最大 800 ns。4055・4056 とは別の欄を読む。"
+        }
       }
     ]
   },
@@ -759,8 +1300,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4055b",
         "DocumentId": "SCHS048C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "機能図・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "推奨条件・動特性": 4
+          },
+          "Note": "VEE = −5 V、VSS = 0 V、VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、入力から出力までの遅延は代表 650 ns、最大 1300 ns。4054 とは別の欄を読む。"
+        }
       }
     ]
   },
@@ -774,8 +1325,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4056b",
         "DocumentId": "SCHS048C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "beb8d394d1245c1d395179af3aff44f96dcdc8dc4fe3e383bf4e32d96bbad4b2",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "機能図・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "推奨条件・動特性": 4
+          },
+          "Note": "VEE = −5 V、VSS = 0 V、VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、入力から出力までの遅延は代表 650 ns、最大 1300 ns。4054 とは別の欄を読む。"
+        }
       }
     ]
   },
@@ -789,8 +1350,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=558",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 635",
         "Revision": "1980-09（印刷 557 頁、PDF 558 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 558,
+            "静特性": 559,
+            "動特性・モード表": 560,
+            "演算・命令の対応": 561
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 15 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力から和出力までの遅延は代表 1430 ns、最大 3900 ns。桁上げ入力からは最大 2550 ns。",
+          "PrintedPages": {
+            "558": "557",
+            "559": "558",
+            "560": "559",
+            "561": "560"
+          }
+        }
       }
     ]
   },
@@ -804,8 +1381,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4059a",
         "DocumentId": "SCHS109B",
         "Revision": "2003-06",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "d34bc175faeb4e9db4bbd3d0bf566c430959ed9151ef2d2ab6a5f7ac32ca9282"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "d34bc175faeb4e9db4bbd3d0bf566c430959ed9151ef2d2ab6a5f7ac32ca9282",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "動作条件・絶対最大定格・静特性": 2,
+            "動特性・ブロック図": 3,
+            "分周比の設定例": 4
+          },
+          "Note": "A 系列のこの品種では動作電源は 3～12 V、絶対最大定格の上限は 15 V。5 V・25 ℃ の動作条件ではクロック幅を 200 ns 以上にする。"
+        }
       }
     ]
   },
@@ -819,8 +1406,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4060b",
         "DocumentId": "SCHS049C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "c4170b17f1e1316a43bd4ebf2789aaea5217f25b12e80acfe8827a3216598b01"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "c4170b17f1e1316a43bd4ebf2789aaea5217f25b12e80acfe8827a3216598b01",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・RC発振特性": 4,
+            "推奨条件・静特性": 2,
+            "外部入力時の動特性": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、外部パルスから Q4 までの遅延は代表 370 ns、最大 740 ns。Qn から次段までの遅延は代表 100 ns、最大 200 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。9・10 番にはこの値を適用しない。"
+        }
       }
     ]
   },
@@ -834,8 +1430,24 @@
         "Url": "https://www.cryptomuseum.com/burst/speicher/files/CD4061A_datasheet.pdf",
         "DocumentId": "CD4061A",
         "Revision": "抜粋に改訂記号なし（印刷 383 頁、PDF 1 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "8909dbb2f4db4136623a96b4ce8dc6f33b45a7edfa77a83966032e71c39622d4"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "8909dbb2f4db4136623a96b4ce8dc6f33b45a7edfa77a83966032e71c39622d4",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "動作モード": 2,
+            "静特性": 3,
+            "読出し・書込みの時間": 4
+          },
+          "Note": "VDD = 5 V、VSS = 0 V、25 ℃、負荷 50 pF、入力の立上り・立下り各 20 ns で、読出しアクセス時間は代表 450 ns、最大 750 ns。読出しサイクルの最小値は 1200 ns。",
+          "PrintedPages": {
+            "1": "383",
+            "2": "384",
+            "3": "385",
+            "4": "386"
+          }
+        }
       }
     ]
   },
@@ -849,8 +1461,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=577",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 816",
         "Revision": "1980-09（印刷 576 頁、PDF 577 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・単相動作": 580,
+            "絶対最大定格・論理図": 577,
+            "推奨条件・クロック波形": 578,
+            "静特性": 579
+          },
+          "Note": "推奨条件表の電源範囲は単相で 3～10 V、二相で 3～12 V。単相・デューティ比 50 %、5 V・25 ℃ の推奨クロックは 0.15～500 kHz で、下限もある。",
+          "PrintedPages": {
+            "577": "576",
+            "578": "577",
+            "579": "578",
+            "580": "579"
+          }
+        }
       }
     ]
   },
@@ -864,8 +1492,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4063b",
         "DocumentId": "SCHS050C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "63b8ba99845c47cd0d8202e8730ca259ca58711c49458b821580ba243d2463c3"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "63b8ba99845c47cd0d8202e8730ca259ca58711c49458b821580ba243d2463c3",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・真理値表": 2,
+            "論理図・動特性": 3,
+            "測定回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、比較入力からの遅延は代表 625 ns、最大 1250 ns。多段接続入力からは代表 500 ns、最大 1000 ns。"
+        }
       }
     ]
   },
@@ -879,8 +1517,22 @@
         "Url": "https://www.ti.com/lit/gpn/cd4066b",
         "DocumentId": "SCHS051J",
         "Revision": "2024-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "fa9d767c96a509b8d2a25086fcc93d5ddae3b4e90e6a3f889089c788776520bd"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "fa9d767c96a509b8d2a25086fcc93d5ddae3b4e90e6a3f889089c788776520bd",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・推奨条件": 4,
+            "電気特性": 5,
+            "オン抵抗": 7,
+            "スイッチング特性": 8,
+            "測定回路": 10,
+            "機能表": 15,
+            "電源・実装": 17
+          },
+          "Note": "推奨条件表の VDD−VSS は 3～18 V、信号範囲は VSS～VDD、信号経路の連続電流は ±10 mA 以内。脚注の 24 V は絶対最大定格 20 V と矛盾するため、動作上限に採用しない。VDD = 5 V、制御入力 H、信号入力 VSS または VDD、負荷 10 kΩ（電源の中点へ接続）、25 ℃ で、オン抵抗は代表 470 Ω、最大 1050 Ω。"
+        }
       }
     ]
   },
@@ -894,8 +1546,21 @@
         "Url": "https://www.ti.com/lit/gpn/cd4067b",
         "DocumentId": "SCHS052D",
         "Revision": "2024-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子・真理値表": 4,
+            "絶対最大定格・推奨条件": 5,
+            "電気特性": 6,
+            "交流特性": 8,
+            "測定波形": 11,
+            "機能図": 12,
+            "切替時の注意": 14
+          },
+          "Note": "推奨条件表の VDD−VSS は 3～18 V、信号範囲は VSS～VDD、信号経路の連続電流は ±10 mA 以内。脚注の 24 V は絶対最大定格 20 V と矛盾するため、動作上限に採用しない。アドレスの切替時には複数のチャネルが一時的に導通し得る。信号源の競合や保持容量の電圧変化に注意する。"
+        }
       }
     ]
   },
@@ -909,8 +1574,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4068b",
         "DocumentId": "SCHS053C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "73f5f78780c4b47c9ff0e19b66d049ff9956c0a9ebe458f30f020539af30a4a7"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "73f5f78780c4b47c9ff0e19b66d049ff9956c0a9ebe458f30f020539af30a4a7",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・推奨条件・静特性": 1,
+            "内部回路・絶対最大定格・動特性": 2,
+            "測定回路": 3
+          },
+          "Note": "2～5 番と 9～12 番をまとめて 8 入力とする。1 番から AND、13 番から NAND を取り出す。6・8 番は NC。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 150 ns、最大 300 ns。絶対最大定格と遅延測定の電源条件は区別する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -924,8 +1598,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd4069ub",
         "DocumentId": "SCHS054E",
         "Revision": "2019-01",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f15ea92547b91f1c436b115bca1bcfcd095ad7397e7e6bd1e5b65715373ccef9"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f15ea92547b91f1c436b115bca1bcfcd095ad7397e7e6bd1e5b65715373ccef9",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・推奨条件": 4,
+            "静特性・動特性": 5,
+            "機能表": 13,
+            "電源・実装": 16
+          },
+          "Note": "反転する 6 組の入力と出力は 1 → 2、3 → 4、5 → 6、9 → 8、11 → 10、13 → 12。出力番号は最初の 3 組が入力番号より 1 大きく、残り 3 組は 1 小さい。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 55 ns、最大 110 ns。"
+        }
       }
     ]
   },
@@ -939,8 +1624,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4070b",
         "DocumentId": "SCHS055E",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "2c6477df1a6cc4c1418346099d389479030f76cfaf70e3274a830f96eb059cec"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2c6477df1a6cc4c1418346099d389479030f76cfaf70e3274a830f96eb059cec",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 2,
+            "内部回路・真理値表": 3,
+            "絶対最大定格・静特性": 4,
+            "動特性": 5
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で 2 入力が異なると H、一致すると L。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 140 ns、最大 280 ns。入力容量は代表 5 pF、最大 7.5 pF。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -954,8 +1649,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4071b",
         "DocumentId": "SCHS056D",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・静特性": 1,
+            "絶対最大定格・動特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で、1 本でも H があれば出力は H。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。2・3 頁には各品種の入力数に対応した内部回路がある。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -969,8 +1674,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4072b",
         "DocumentId": "SCHS056D",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・静特性": 1,
+            "絶対最大定格・動特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "2～5 番を 1 組として 1 番へ、9～12 番をもう 1 組として 13 番へ出力する。6・8 番は NC。各組で、1 本でも H があれば出力は H。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。2・3 頁には各品種の入力数に対応した内部回路がある。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -984,8 +1699,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4073b",
         "DocumentId": "SCHS057C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・動特性": 1,
+            "静特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "入力の組と出力は 1・2・8 → 9、3・4・5 → 6、11・12・13 → 10。最初の組はパッケージの両側にまたがる。各組で、全入力が H のときだけ出力は H。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -999,8 +1724,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4075b",
         "DocumentId": "SCHS056D",
         "Revision": "2003-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e6108f3d67797b70a86cefb73ddab280a0c8fdd803982ff99d7b31b9d0d077cf",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・静特性": 1,
+            "絶対最大定格・動特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "入力の組と出力は 1・2・8 → 9、3・4・5 → 6、11・12・13 → 10。最初の組はパッケージの両側にまたがる。各組で、1 本でも H があれば出力は H。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。2・3 頁には各品種の入力数に対応した内部回路がある。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1014,8 +1749,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4076b",
         "DocumentId": "SCHS058C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "37bbe9bd7fa80284a950e3ce92f5ff75a428ea140c5a9ca9364ea6acfdb42c95"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "37bbe9bd7fa80284a950e3ce92f5ff75a428ea140c5a9ca9364ea6acfdb42c95",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・真理値表": 2,
+            "動特性": 3,
+            "静特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q までの遅延は代表 300 ns、最大 600 ns。出力の有効化・無効化では負荷抵抗を 1 kΩ に変えて測定している。"
+        }
       }
     ]
   },
@@ -1029,8 +1774,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4077b",
         "DocumentId": "SCHS055E",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "2c6477df1a6cc4c1418346099d389479030f76cfaf70e3274a830f96eb059cec"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "2c6477df1a6cc4c1418346099d389479030f76cfaf70e3274a830f96eb059cec",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 2,
+            "内部回路・真理値表": 3,
+            "絶対最大定格・静特性": 4,
+            "動特性": 5
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で 2 入力が一致すると H、異なると L。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 140 ns、最大 280 ns。入力容量は代表 5 pF、最大 7.5 pF。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1044,8 +1799,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4078b",
         "DocumentId": "SCHS059C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "d1d07c50981c9d3a5c264509ddecdb2d5dc757a213f9e07e68bd1b5fc7036854"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "d1d07c50981c9d3a5c264509ddecdb2d5dc757a213f9e07e68bd1b5fc7036854",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 3,
+            "推奨条件・動特性": 1,
+            "内部回路・静特性": 2
+          },
+          "Note": "2～5 番と 9～12 番をまとめて 8 入力とする。1 番から OR、13 番から NOR を取り出す。6・8 番は NC。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 150 ns、最大 300 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1059,8 +1823,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4081b",
         "DocumentId": "SCHS057C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・動特性": 1,
+            "静特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で、全入力が H のときだけ出力は H。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1074,8 +1848,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4082b",
         "DocumentId": "SCHS057C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "239c48fa7c2851eea234e39e603ceecf02d9af8db50e33a1ff0cc07a7866a509",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "推奨条件・動特性": 1,
+            "静特性・内部回路": 2,
+            "内部回路の続き": 3
+          },
+          "Note": "2～5 番を 1 組として 1 番へ、9～12 番をもう 1 組として 13 番へ出力する。6・8 番は NC。各組で、全入力が H のときだけ出力は H。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 125 ns、最大 250 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1089,8 +1873,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4085b",
         "DocumentId": "SCHS060C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3e2b870fa173d299d07fb58c3af1d7118d16d49ea635aad07988931d38b965c1"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "3e2b870fa173d299d07fb58c3af1d7118d16d49ea635aad07988931d38b965c1",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "動特性": 3,
+            "内部回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力による出力の立下り遅延は最大 450 ns、立上り遅延は最大 620 ns。禁止入力による切替えとは時間が異なる。"
+        }
       }
     ]
   },
@@ -1104,8 +1898,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4086b",
         "DocumentId": "SCHS061C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6330fb0109abc8a31b656652506645d19d99d1ec72514d020cd5ef53fb98374f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6330fb0109abc8a31b656652506645d19d99d1ec72514d020cd5ef53fb98374f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "内部回路": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力による出力の立下り遅延は最大 450 ns、立上り遅延は最大 620 ns。禁止入力による切替えとは時間が異なる。"
+        }
       }
     ]
   },
@@ -1119,8 +1923,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4089b",
         "DocumentId": "SCHS062B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "74eea6fa4fa43bbd1e88ec0725deea100019e0d667fe4610e50129f1a927e369"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "74eea6fa4fa43bbd1e88ec0725deea100019e0d667fe4610e50129f1a927e369",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・動特性": 3,
+            "推奨条件・論理図": 2,
+            "静特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 330 ns 以上、セットまたはクリアのパルス幅 160 ns 以上、クロック周波数は 1.2 MHz 以下。"
+        }
       }
     ]
   },
@@ -1134,8 +1947,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4093b",
         "DocumentId": "SCHS115D",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "b05cb2149e56087c2bd6119f89547376ae7bd8cac5ef8e477fc243b315837065"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "b05cb2149e56087c2bd6119f89547376ae7bd8cac5ef8e477fc243b315837065",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・応用回路": 4,
+            "しきい値・ヒステリシス": 2,
+            "動特性": 3
+          },
+          "Note": "入力の組と出力は 1・2 → 3、5・6 → 4、8・9 → 10、12・13 → 11。各組で、全入力が H のときだけ出力は L。\n\nVDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 190 ns、最大 380 ns。\n\n5 V・25 ℃ で片側の入力を VDD に固定したときのしきい値は上昇時が代表 2.9 V、下降時が代表 1.9 V。両入力をまとめて駆動するとそれぞれ代表 3.3 V、2.3 V に変わる。"
+        }
       }
     ]
   },
@@ -1149,8 +1971,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4094b",
         "DocumentId": "SCHS063B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "b3838e5790c18f10752d505e97a0fd0e231bee12431adefa7c119d8b4fbb7c33"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "b3838e5790c18f10752d505e97a0fd0e231bee12431adefa7c119d8b4fbb7c33",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・真理値表": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロック幅 200 ns 以上、データのセットアップ 125 ns 以上、クロック周波数は 1.25 MHz 以下。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1164,8 +1996,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=275",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 879",
         "Revision": "1980-09（印刷 274 頁、PDF 275 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・接続例": 278,
+            "概要": 275,
+            "推奨条件・静特性": 276,
+            "動特性": 277
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではセットアップ 400 ns 以上、クロック幅 140 ns 以上、セットまたはリセットの幅 200 ns 以上。",
+          "PrintedPages": {
+            "275": "274",
+            "276": "275",
+            "277": "276",
+            "278": "277"
+          }
+        }
       }
     ]
   },
@@ -1179,8 +2027,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=275",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 879",
         "Revision": "1980-09（印刷 274 頁、PDF 275 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・接続例": 278,
+            "概要": 275,
+            "推奨条件・静特性": 276,
+            "動特性": 277
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではセットアップ 400 ns 以上、クロック幅 140 ns 以上、セットまたはリセットの幅 200 ns 以上。",
+          "PrintedPages": {
+            "275": "274",
+            "276": "275",
+            "277": "276",
+            "278": "277"
+          }
+        }
       }
     ]
   },
@@ -1194,8 +2058,22 @@
         "Url": "https://www.ti.com/lit/gpn/cd4097b",
         "DocumentId": "SCHS052D",
         "Revision": "2024-08",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f4442d198734c9d85babebb69c6d3ed3c4ecfd329947305b7543a849e33ac17e",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子番号付き回路図": 2,
+            "絶対最大定格・推奨条件": 5,
+            "電気特性": 6,
+            "交流特性": 8,
+            "測定波形": 11,
+            "機能図": 12,
+            "真理値表": 13,
+            "切替時の注意": 14
+          },
+          "Note": "推奨条件表の VDD−VSS は 3～18 V、信号範囲は VSS～VDD、信号経路の連続電流は ±10 mA 以内。脚注の 24 V は絶対最大定格 20 V と矛盾するため、動作上限に採用しない。アドレスの切替時には複数のチャネルが一時的に導通し得る。信号源の競合や保持容量の電圧変化に注意する。"
+        }
       }
     ]
   },
@@ -1209,8 +2087,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4098b",
         "DocumentId": "SCHS065C",
         "Revision": "2004-11",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "699241f92bb3178908b6f0e6ef24e57dcf26c726986c2691f97634b957197483"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "699241f92bb3178908b6f0e6ef24e57dcf26c726986c2691f97634b957197483",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "接続例・論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、外付け抵抗 5 kΩ～10 MΩ、容量 15 pF 以上でトリガから出力までの遅延は代表 250 ns、最大 500 ns。出力パルスの幅とは区別する。"
+        }
       }
     ]
   },
@@ -1224,8 +2112,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4099b",
         "DocumentId": "SCHS066C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "31b860075515c0b85d52125ca4f3b213c0e65a0051af3596311e6f531bff8136"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "31b860075515c0b85d52125ca4f3b213c0e65a0051af3596311e6f531bff8136",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・モード表": 2,
+            "静特性": 3,
+            "動特性・波形": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ での推奨最小パルス幅はデータ 200 ns、アドレス 400 ns、リセット 150 ns。4 頁の波形で書込み禁止期間を確認する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1239,8 +2137,25 @@
         "Url": "https://files.tholin.dev/Public/Datasheets/CPUs/MC14500B.pdf",
         "DocumentId": "MC14500B",
         "Revision": "Rev. 3, 1994-01（PDF 1 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "63079f7a96f01337c0beba620b56af7b8132afafce963e08d9a7e5f5e260b111"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "63079f7a96f01337c0beba620b56af7b8132afafce963e08d9a7e5f5e260b111",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 1,
+            "命令表・端子一覧": 4,
+            "電気特性": 2,
+            "動特性": 3,
+            "波形": 5
+          },
+          "Note": "5 V・25 ℃ で、X1 のクロック幅は 400 ns 以上、リセット幅は 500 ns 以上。命令入力のセットアップは 400 ns 以上、データは 200 ns 以上。",
+          "PrintedPages": {
+            "2": "307",
+            "3": "308",
+            "4": "309",
+            "5": "310"
+          }
+        }
       }
     ]
   },
@@ -1254,8 +2169,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4502b",
         "DocumentId": "SCHS067B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "96cc3979eb0d5166618fad4f2b74b7e112092034e1a35bd075f6eebce253380d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "96cc3979eb0d5166618fad4f2b74b7e112092034e1a35bd075f6eebce253380d",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "動特性・測定回路": 3
+          },
+          "Note": "推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力または禁止入力による出力の立下り遅延は最大 270 ns、立上り遅延は最大 380 ns。"
+        }
       }
     ]
   },
@@ -1269,8 +2193,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4503b",
         "DocumentId": "SCHS068C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "8035e7d37b5c955ab1b9dc0b43c604f258d72439e228d920d756ebc2300985f7"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "8035e7d37b5c955ab1b9dc0b43c604f258d72439e228d920d756ebc2300985f7",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・静特性": 2,
+            "動特性・測定回路": 3
+          },
+          "Note": "推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、出力の立上り遅延は最大 150 ns、立下り遅延は最大 110 ns。3 状態の切替時間は負荷 1 kΩ での別規定となる。"
+        }
       }
     ]
   },
@@ -1284,8 +2217,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4504b",
         "DocumentId": "SCHS069D",
         "Revision": "2004-11",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "0d7b8f8f21ac3b3aedb524b8547c14bf7bb842e06ffe86b4cffcf44fd345b5a0"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "0d7b8f8f21ac3b3aedb524b8547c14bf7bb842e06ffe86b4cffcf44fd345b5a0",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "モード別の入力・静特性": 2,
+            "推奨条件・動特性": 3,
+            "入力特性曲線": 4
+          },
+          "Note": "推奨電源範囲は 5～18 V。VCC = 5 V、VDD = 10 V、25 ℃、50 pF・200 Ω 負荷、入力の立上り・立下り各 20 ns で、出力の立下り遅延は TTL → CMOS で最大 280 ns、CMOS → CMOS で最大 240 ns。200 Ω は動特性表に記された試験負荷であり、実用の負荷は出力電流から別途決める。"
+        }
       }
     ]
   },
@@ -1299,8 +2242,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4508b",
         "DocumentId": "SCHS070B",
         "Revision": "2003-06",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "95b935c7107f64cb117e04590f09f64bbadc06b8eda662b457f002fe67e6bc63"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "95b935c7107f64cb117e04590f09f64bbadc06b8eda662b457f002fe67e6bc63",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "静特性・真理値表": 2,
+            "動特性・波形": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、ストローブから出力までの遅延は代表 130 ns、最大 260 ns。データ入力からは代表 105 ns、最大 210 ns。"
+        }
       }
     ]
   },
@@ -1314,8 +2266,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4510b",
         "DocumentId": "SCHS071B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・4510論理図": 2,
+            "静特性・4516論理図": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q までの遅延は最大 400 ns、桁上げ出力までは最大 480 ns。桁上げ入力から次の桁上げ出力までは最大 250 ns。"
+        }
       }
     ]
   },
@@ -1329,8 +2291,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4511b",
         "DocumentId": "SCHS072B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "455358b096cbbe9e24d49173ecda0c3b0b4999daa15c63d6e41d46b732a3adeb"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "455358b096cbbe9e24d49173ecda0c3b0b4999daa15c63d6e41d46b732a3adeb",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・出力電圧": 2,
+            "動特性": 3,
+            "論理図・真理値表": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ変化による出力の立下り遅延は最大 1040 ns、立上り遅延は最大 1320 ns。消灯入力とランプテスト入力には別の規定がある。\n\n5 V・25 ℃ の H 出力電圧は、流し出し電流 10 mA で最小 3.90 V、20 mA で最小 3.40 V。点灯時の電圧降下を見込んで電流制限抵抗を決める。"
+        }
       }
     ]
   },
@@ -1344,8 +2316,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4512b",
         "DocumentId": "SCHS073C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "6844e2c8796210ad056457130e7398a587e8aee282a94c418c726dbd85cbcaff"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "6844e2c8796210ad056457130e7398a587e8aee282a94c418c726dbd85cbcaff",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・静特性": 2,
+            "動特性・測定回路": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、出力までの最大遅延は選択入力 A から 400 ns、データ入力から 360 ns、禁止入力から 280 ns。出力の無効化には別の規定がある。"
+        }
       }
     ]
   },
@@ -1359,8 +2340,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4514b",
         "DocumentId": "SCHS074A",
         "Revision": "2003-06",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・デコード表": 4,
+            "静特性": 2,
+            "動特性・論理図": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、ストローブまたはデータからの遅延は代表 485 ns、最大 970 ns。禁止入力からは代表 250 ns、最大 500 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1374,8 +2364,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4515b",
         "DocumentId": "SCHS074A",
         "Revision": "2003-06",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5c2beeaa7d661a08312a179d1d4aa42623b6ec58c29375a751b079d3dd68ed20",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・デコード表": 4,
+            "静特性": 2,
+            "動特性・論理図": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、ストローブまたはデータからの遅延は代表 485 ns、最大 970 ns。禁止入力からは代表 250 ns、最大 500 ns。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1389,8 +2388,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4516b",
         "DocumentId": "SCHS071B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "fc185675c565180b635a516ccf02773e3522064d2ed744a9f42a28a21d9c602c",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・4510論理図": 2,
+            "静特性・4516論理図": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q までの遅延は最大 400 ns、桁上げ出力までは最大 480 ns。桁上げ入力から次の桁上げ出力までは最大 250 ns。"
+        }
       }
     ]
   },
@@ -1404,8 +2413,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4517b",
         "DocumentId": "SCHS075",
         "Revision": "改訂記号なし",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "19fb9c4c035e6cb4084c617c874882bf106569e0c3f9c707e1ed7d9a53f8b76d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "19fb9c4c035e6cb4084c617c874882bf106569e0c3f9c707e1ed7d9a53f8b76d",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・波形": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから 16 段目のタップまでの遅延は代表 200 ns、最大 400 ns。書込み許可による 3 状態出力の切替えは 4 頁の注も参照する。"
+        }
       }
     ]
   },
@@ -1419,8 +2438,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4518b",
         "DocumentId": "SCHS076D",
         "Revision": "2004-03",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "推奨条件・動特性": 3,
+            "論理図・波形": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨最小パルス幅はイネーブル 400 ns、クロック 200 ns、リセット 250 ns。どちらの入力で計数するかで必要な幅が変わる。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1434,8 +2463,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4520b",
         "DocumentId": "SCHS076D",
         "Revision": "2004-03",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "efc4863a328aeea1b11bf4a2fcf8c90e72e793f2cc2d9b0243a89994b3449d47",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "推奨条件・動特性": 3,
+            "論理図・波形": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨最小パルス幅はイネーブル 400 ns、クロック 200 ns、リセット 250 ns。どちらの入力で計数するかで必要な幅が変わる。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1449,8 +2488,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4521b",
         "DocumentId": "SCHS078C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "1ad2ba2a9d61117309bc7171de856983a39f8010f032a856ec96cad1905f54d5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "1ad2ba2a9d61117309bc7171de856983a39f8010f032a856ec96cad1905f54d5",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図": 2,
+            "静特性・推奨条件": 3,
+            "発振回路・動特性": 5
+          },
+          "Note": "推奨電源は 3～18 V。5 V での推奨条件は入力パルス幅 340 ns 以上、リセット幅 180 ns 以上、入力周波数 2 MHz 以下。"
+        }
       }
     ]
   },
@@ -1464,8 +2513,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd4522b",
         "DocumentId": "SCHS079C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "fd540dc4af244a5579f68469ae3becf655855fc01f5299e13d740a0fc11db1ed"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "fd540dc4af244a5579f68469ae3becf655855fc01f5299e13d740a0fc11db1ed",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "真理値表・論理図": 2,
+            "推奨条件": 3,
+            "静特性": 4,
+            "動特性": 5
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロックとプリセット許可の幅が各 250 ns 以上、マスターリセット幅が 350 ns 以上。"
+        }
       }
     ]
   },
@@ -1479,8 +2539,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4527b",
         "DocumentId": "SCHS080C",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3f7a8589572c05a57337e8ef60938d63442b25a45dd8a8683bce6262fee0d4a4"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "3f7a8589572c05a57337e8ef60938d63442b25a45dd8a8683bce6262fee0d4a4",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性": 2,
+            "動特性": 3,
+            "論理図・波形": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから禁止出力までの立下り遅延は最大 640 ns、立上り遅延は最大 500 ns。連結用入力から出力までの遅延は最大 180 ns。"
+        }
       }
     ]
   },
@@ -1494,8 +2564,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=517",
         "DocumentId": "CMOS Integrated Circuits DL-105",
         "Revision": "1978（印刷 7-468、PDF 517 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・真理値表": 517,
+            "静特性": 518,
+            "動特性・波形": 519
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF で、データ入力から Q までの遅延は代表 440 ns、最大 1320 ns。偶奇選択入力からは代表 250 ns、最大 750 ns。",
+          "PrintedPages": {
+            "517": "7-468",
+            "518": "7-469",
+            "519": "7-470"
+          }
+        }
       }
     ]
   },
@@ -1509,8 +2593,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4532b",
         "DocumentId": "SCHS082C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "863bda6f1db4d2e9a9f22316005650ab00048c0fdef6e0dc58c52efe63ab739d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "863bda6f1db4d2e9a9f22316005650ab00048c0fdef6e0dc58c52efe63ab739d",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・動特性": 2,
+            "論理図・真理値表": 3,
+            "拡張例": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力から符号出力までの遅延は代表 220 ns、最大 440 ns。グループ選択出力までは代表 170 ns、最大 340 ns。"
+        }
       }
     ]
   },
@@ -1524,8 +2618,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd4536b",
         "DocumentId": "SCHS083B",
         "Revision": "2003-03",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "a341c156ea46ab0f4025ab8d879b4f21790a81f94c949c45c1db22719380e39f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "a341c156ea46ab0f4025ab8d879b4f21790a81f94c949c45c1db22719380e39f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・ブロック図": 2,
+            "論理図": 3,
+            "論理図の続き": 4,
+            "動特性": 5
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q1 までの最大遅延は 8-BYPASS が H で 2 µs、L で 5 µs。バイパスの設定に合わせて測定する。"
+        }
       }
     ]
   },
@@ -1539,8 +2644,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd14538b",
         "DocumentId": "SCHS093C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "c113510e447409bbad0a3b74c7c90101d028ca2ade18ce42e5cdb4bc9537eb0f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "c113510e447409bbad0a3b74c7c90101d028ca2ade18ce42e5cdb4bc9537eb0f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・推奨条件・モード表": 2,
+            "静特性・論理図": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件では正負のトリガ、リセットとも入力幅は 140 ns 以上。2 頁の表で再トリガの有無に応じた配線を確認する。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1554,8 +2669,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4541b",
         "DocumentId": "SCHS085E",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "1c648629cd0ba6ed23056f1337c82dd2537f41ff444727656ee5ff8e50c77711"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "1c648629cd0ba6ed23056f1337c82dd2537f41ff444727656ee5ff8e50c77711",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 1,
+            "分周選択・機能表": 2,
+            "絶対最大定格・静特性": 3,
+            "動特性": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから Q までの最大遅延は分周比 2⁸ で 10.5 µs、2¹⁶ で 18 µs。"
+        }
       }
     ]
   },
@@ -1569,8 +2694,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4543b",
         "DocumentId": "SCHS086D",
         "Revision": "2004-04",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "659c80947b6fbf9e3e97de847d91cf638e95e7dcb92d8f8b0b7515d178e91c54"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "659c80947b6fbf9e3e97de847d91cf638e95e7dcb92d8f8b0b7515d178e91c54",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "論理図・推奨条件": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではラッチ禁止パルス幅 250 ns 以上、データのセットアップ 60 ns 以上、ホールド 25 ns 以上。"
+        }
       }
     ]
   },
@@ -1584,8 +2719,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=600",
         "DocumentId": "CMOS Integrated Circuits DL-105",
         "Revision": "1978（印刷 7-551、PDF 600 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・真理値表": 600,
+            "静特性": 601,
+            "動特性": 602,
+            "計数波形": 603
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF で、クロックから BCD 出力までの遅延は代表 900 ns、最大 1800 ns。オーバーフロー出力までは代表 600 ns、最大 1200 ns。",
+          "PrintedPages": {
+            "600": "7-551",
+            "601": "7-552",
+            "602": "7-553",
+            "603": "7-554"
+          }
+        }
       }
     ]
   },
@@ -1599,8 +2750,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=606",
         "DocumentId": "CMOS Integrated Circuits DL-105",
         "Revision": "1978（印刷 7-557、PDF 606 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・演算例": 606,
+            "静特性": 607,
+            "動特性・論理図": 608,
+            "桁数の拡張": 609
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF で、K0 から C0 までの遅延は代表 270 ns、最大 675 ns。M0 から S2 までは代表 680 ns、最大 1700 ns。",
+          "PrintedPages": {
+            "606": "7-557",
+            "607": "7-558",
+            "608": "7-559",
+            "609": "7-560"
+          }
+        }
       }
     ]
   },
@@ -1614,8 +2781,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4555b",
         "DocumentId": "SCHS087D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・動特性": 2,
+            "論理図・真理値表": 3,
+            "測定波形・応用回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、A または B から各出力までの遅延は代表 220 ns、最大 440 ns。イネーブルからは代表 200 ns、最大 400 ns。"
+        }
       }
     ]
   },
@@ -1629,8 +2806,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4556b",
         "DocumentId": "SCHS087D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "03b4cae948cc648d54394998fdbd2c3bca5e2c2e562b0441166dc00bc3cb5b00",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "静特性・動特性": 2,
+            "論理図・真理値表": 3,
+            "測定波形・応用回路": 4
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、A または B から各出力までの遅延は代表 220 ns、最大 440 ns。イネーブルからは代表 200 ns、最大 400 ns。"
+        }
       }
     ]
   },
@@ -1644,8 +2831,18 @@
         "Url": "https://www.onsemi.com/pdf/datasheet/mc14572ub-d.pdf",
         "DocumentId": "MC14572UB/D",
         "Revision": "Rev. 11",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "bb98720292aa4c033a63183182a8cd0562366dedf244cf269bffb2ca4ec3c594"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "36004d4ac874a919c1327134e991cb75a490efcff092be047479ab433fe19f09",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子・絶対最大定格": 1,
+            "論理図": 2,
+            "静特性": 3,
+            "動特性": 4
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF で伝搬遅延は代表 90 ns、最大 180 ns。出力の立上り時間は最大 360 ns、立下り時間は最大 200 ns。未使用入力は電源などの確定した論理レベルに固定し、未使用出力は開放する。"
+        }
       }
     ]
   },
@@ -1659,8 +2856,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/motorola/_dataBooks/1978_Motorola_CMOS_Data_Book.pdf#page=664",
         "DocumentId": "CMOS Integrated Circuits DL-105",
         "Revision": "1978（印刷 7-615、PDF 664 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "5756c667da665ea06f622ae2be022afea6aabba84feb0ded0a07922efe87e6f2",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 664,
+            "静特性": 665,
+            "動特性": 666,
+            "測定回路・波形": 667
+          },
+          "Note": "5 V、25 ℃、負荷 50 pF でクロックから出力までの遅延は代表 1500 ns、最大 4500 ns。3 状態の切替時間とは別に確認する。",
+          "PrintedPages": {
+            "664": "7-615",
+            "665": "7-616",
+            "666": "7-617",
+            "667": "7-618"
+          }
+        }
       }
     ]
   },
@@ -1674,8 +2887,18 @@
         "Url": "https://www.onsemi.com/pdf/datasheet/mc14584b-d.pdf",
         "DocumentId": "MC14584B/D",
         "Revision": "Rev. 10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3d62b37c0419745d9c5815b99c8832e61ef0c8445213a0b14e4504d173668ea9"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "dda0e0f18495eeb9385ae0e87f4d49ee18f77b2df1989df4f9c9cb535695a323",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子・等価回路": 2,
+            "絶対最大定格": 1,
+            "しきい値・動特性": 3,
+            "ヒステリシス・測定波形": 4
+          },
+          "Note": "反転する 6 組の入力と出力は 1 → 2、3 → 4、5 → 6、9 → 8、11 → 10、13 → 12。出力番号は最初の 3 組が入力番号より 1 大きく、残り 3 組は 1 小さい。\n\n5 V、25 ℃ の入力しきい値は上昇時が代表 2.7 V、下降時が代表 2.1 V。ヒステリシスの代表値は 0.6 V。負荷 50 pF で伝搬遅延は最大 250 ns。未使用入力は電源などの確定した論理レベルに固定し、未使用出力は開放する。"
+        }
       }
     ]
   },
@@ -1689,8 +2912,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd4585b",
         "DocumentId": "SCHS091B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "3bbcac72a36fcf4209b35d9d442aac61c072d9b9ccf73247c513dda0be71601e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "3bbcac72a36fcf4209b35d9d442aac61c072d9b9ccf73247c513dda0be71601e",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 4,
+            "真理値表・論理図": 2,
+            "静特性・動特性": 3
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、比較入力から出力までの遅延は代表 300 ns、最大 600 ns。多段接続入力からは代表 200 ns、最大 400 ns。"
+        }
       }
     ]
   },
@@ -1704,8 +2936,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd4724b",
         "DocumentId": "SCHS092C",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "04bcb1ac4d4f1997a8c687b2d85043beba64f6fc33b894dd3c5639e556c346ea"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "04bcb1ac4d4f1997a8c687b2d85043beba64f6fc33b894dd3c5639e556c346ea",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・モード表": 2,
+            "静特性": 3,
+            "動特性・波形": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件では書込み禁止入力に対するデータのセットアップ 100 ns 以上、ホールド 150 ns 以上。アドレス変更時の禁止期間は 2 頁の図を参照する。"
+        }
       }
     ]
   },
@@ -1719,8 +2961,26 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=358",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 980",
         "Revision": "1980-09（印刷 357 頁、PDF 358 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 358,
+            "論理図・波形": 359,
+            "推奨条件・真理値表": 360,
+            "静特性": 361,
+            "動特性": 362
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクロックの L 幅 450 ns 以上、H 幅 280 ns 以上。周期だけでなくデューティ比も確認する。",
+          "PrintedPages": {
+            "358": "357",
+            "359": "358",
+            "360": "359",
+            "361": "360",
+            "362": "361"
+          }
+        }
       }
     ]
   },
@@ -1734,8 +2994,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=363",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1000",
         "Revision": "1980-09（印刷 362 頁、PDF 363 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 363,
+            "静特性・動特性": 364,
+            "測定回路": 365
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、データ入力からの遅延は代表 350 ns、最大 700 ns。禁止入力からは代表 140 ns、最大 280 ns。",
+          "PrintedPages": {
+            "363": "362",
+            "364": "363",
+            "365": "364"
+          }
+        }
       }
     ]
   },
@@ -1749,8 +3023,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd40102b",
         "DocumentId": "SCHS095B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・静特性": 2,
+            "動特性": 3,
+            "40102論理図": 4,
+            "40103論理図・真理値表": 5
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから出力までの遅延は代表 300 ns、最大 600 ns。非同期プリセット許可からは代表 650 ns、最大 1300 ns。"
+        }
       }
     ]
   },
@@ -1764,8 +3049,19 @@
         "Url": "https://www.ti.com/lit/gpn/cd40103b",
         "DocumentId": "SCHS095B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f286ced2efdbfde75d2b588125e8249818078de40c1bde130b619279e672e89e",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・静特性": 2,
+            "動特性": 3,
+            "40102論理図": 4,
+            "40103論理図・真理値表": 5
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、クロックから出力までの遅延は代表 300 ns、最大 600 ns。非同期プリセット許可からは代表 650 ns、最大 1300 ns。"
+        }
       }
     ]
   },
@@ -1779,8 +3075,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=373",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1220",
         "Revision": "1980-09（印刷 372 頁、PDF 373 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・動特性": 378,
+            "推奨条件・真理値表": 374,
+            "論理図": 375,
+            "静特性": 377
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ での推奨セットアップ時間はモード選択が 400 ns 以上、直列入力が 100 ns 以上。共通資料の 40194 用リセット欄を適用しない。",
+          "PrintedPages": {
+            "378": "377",
+            "374": "373",
+            "375": "374",
+            "377": "376"
+          }
+        }
       }
     ]
   },
@@ -1794,8 +3106,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd40105b",
         "DocumentId": "SCHS096",
         "Revision": "改訂記号なし",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "8d39dfbd01c5d8f44bd04cb7f19552b446c8dac5b980cfafafa6b13141dc5bfd"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "8d39dfbd01c5d8f44bd04cb7f19552b446c8dac5b980cfafafa6b13141dc5bfd",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・動特性": 4,
+            "推奨条件・論理図": 2,
+            "静特性": 3
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではシフトインの幅 200 ns 以上、シフトアウトの幅 180 ns 以上。いずれも毎秒 150 万回以下。"
+        }
       }
     ]
   },
@@ -1809,8 +3130,22 @@
         "Url": "https://www.ti.com/lit/gpn/cd40106b",
         "DocumentId": "SCHS097F",
         "Revision": "2017-03",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "353407f22e66d14bd0d5c2aefc798601b4a917e802bab7c31340ee550bf167c1"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "353407f22e66d14bd0d5c2aefc798601b4a917e802bab7c31340ee550bf167c1",
+        "ReadingGuide": {
+          "Confidence": 95,
+          "Pages": {
+            "端子": 3,
+            "絶対最大定格・推奨条件": 4,
+            "静特性": 5,
+            "しきい値": 6,
+            "ヒステリシス": 7,
+            "動特性": 8,
+            "機能図": 13,
+            "電源・実装": 16
+          },
+          "Note": "反転する 6 組の入力と出力は 1 → 2、3 → 4、5 → 6、9 → 8、11 → 10、13 → 12。出力番号は最初の 3 組が入力番号より 1 大きく、残り 3 組は 1 小さい。\n\n推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 140 ns、最大 280 ns。同じ電源・温度でのヒステリシスは最小 0.3 V、代表 0.9 V、最大 1.6 V。"
+        }
       }
     ]
   },
@@ -1824,8 +3159,16 @@
         "Url": "https://www.ti.com/lit/gpn/cd40107b",
         "DocumentId": "SCHS098D",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "a1fcce8f3aec6ac51977ebdaf9e48de0f8a0496d69638012548e15fb0559df90"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "a1fcce8f3aec6ac51977ebdaf9e48de0f8a0496d69638012548e15fb0559df90",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・負荷の注意": 3,
+            "静特性・動特性": 2
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF、入力の立上り・立下り各 20 ns で、伝搬遅延は代表 100 ns、最大 200 ns。試験では VDD に 120 Ω でプルアップしている。実装時の抵抗は負荷と許容電流に合わせて決める。"
+        }
       }
     ]
   },
@@ -1839,8 +3182,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=392",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1011",
         "Revision": "1980-09（印刷 391 頁、PDF 392 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・静特性": 395,
+            "推奨条件・波形": 393,
+            "動特性": 394
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ では書込み許可と書込みアドレスのセットアップを各 250 ns 以上にする。データのホールドは 220 ns 以上。",
+          "PrintedPages": {
+            "395": "394",
+            "393": "392",
+            "394": "393"
+          }
+        }
       }
     ]
   },
@@ -1854,8 +3211,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd40109b",
         "DocumentId": "SCHS099B",
         "Revision": "2003-01",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "216950867b900438dded31753454f3609724276a0f6cea486c4d735006ec1a9f"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "216950867b900438dded31753454f3609724276a0f6cea486c4d735006ec1a9f",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・測定回路": 4,
+            "静特性": 2,
+            "変換方向別の動特性": 3
+          },
+          "Note": "VCC = 5 V、VDD = 10 V、25 ℃、50 pF・200 kΩ 負荷、入力の立上り・立下り各 20 ns で、データ入力による出力の立下り遅延は最大 600 ns、立上り遅延は最大 260 ns。"
+        }
       }
     ]
   },
@@ -1869,8 +3235,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40110b",
         "DocumentId": "SCHS100",
         "Revision": "改訂記号なし",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "58c2136b4c9faf63cc740c28a7ed026e7b4ae5ceb01b4ba97a88b7b23980c143"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "58c2136b4c9faf63cc740c28a7ed026e7b4ae5ceb01b4ba97a88b7b23980c143",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・推奨条件": 2,
+            "静特性": 3,
+            "論理図": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V の推奨条件では加算・減算のクロック周波数の合計を 1 MHz 以下にする。クロック幅もラッチ許可幅も 110 ns 以上が必要。"
+        }
       }
     ]
   },
@@ -1884,8 +3260,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40117b",
         "DocumentId": "SCHS101C",
         "Revision": "2003-09",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "cccb9ce58c960e2c7161bd0b7b6f0100e0a81e9efad408743d440ee4852b820b"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "cccb9ce58c960e2c7161bd0b7b6f0100e0a81e9efad408743d440ee4852b820b",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "絶対最大定格・推奨条件": 2,
+            "応用回路": 3,
+            "静特性・動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、ストローブまたはデータから出力までの遅延は立下りが代表 1.7 µs、立上りが代表 1.5 µs。いずれも代表値のみで、最大値は示されていない。"
+        }
       }
     ]
   },
@@ -1899,8 +3285,16 @@
         "Url": "https://www.ti.com/lit/gpn/cd40147b",
         "DocumentId": "SCHS102C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "cecfc75f1a09106ee29c3b79e0dcc9a59d5fb94821498576d57960d2ff5e2a9a"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "cecfc75f1a09106ee29c3b79e0dcc9a59d5fb94821498576d57960d2ff5e2a9a",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・動特性": 3,
+            "絶対最大定格・静特性": 2
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、伝搬遅延は同相出力で代表 450 ns、最大 900 ns、逆相出力で代表 425 ns、最大 850 ns。"
+        }
       }
     ]
   },
@@ -1914,8 +3308,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd40160b",
         "DocumentId": "SCHS103C",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・静特性": 4,
+            "論理図": 2,
+            "推奨条件・真理値表": 3
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクリア幅 170 ns 以上、クリア解除からクロックまで 200 ns 以上。同期クリアの 40162・40163 とは読む欄が異なる。"
+        }
       }
     ]
   },
@@ -1929,8 +3332,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd40161b",
         "DocumentId": "SCHS103C",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "b40121959110f5a5bc60be0fc2cbeb884defd6e89c78194b2f4f75f4f1d1d09a",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・静特性": 4,
+            "論理図": 2,
+            "推奨条件・真理値表": 3
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクリア幅 170 ns 以上、クリア解除からクロックまで 200 ns 以上。同期クリアの 40162・40163 とは読む欄が異なる。"
+        }
       }
     ]
   },
@@ -1944,8 +3356,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=409",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1047",
         "Revision": "1980-09（印刷 408 頁、PDF 409 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・静特性": 412,
+            "論理図": 410,
+            "推奨条件・真理値表": 411
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクリア入力のセットアップを 340 ns 以上、データとロードのセットアップを各 240 ns 以上にする。",
+          "PrintedPages": {
+            "412": "411",
+            "410": "409",
+            "411": "410"
+          }
+        }
       }
     ]
   },
@@ -1959,8 +3385,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=409",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1047",
         "Revision": "1980-09（印刷 408 頁、PDF 409 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・静特性": 412,
+            "論理図": 410,
+            "推奨条件・真理値表": 411
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではクリア入力のセットアップを 340 ns 以上、データとロードのセットアップを各 240 ns 以上にする。",
+          "PrintedPages": {
+            "412": "411",
+            "410": "409",
+            "411": "410"
+          }
+        }
       }
     ]
   },
@@ -1974,8 +3414,17 @@
         "Url": "https://www.ti.com/lit/gpn/cd40174b",
         "DocumentId": "SCHS104C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "ca2dc4be7c5d3e2ae2531e7c29c822eec6e726e0697fa43cf6eec2ddb320795d"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "ca2dc4be7c5d3e2ae2531e7c29c822eec6e726e0697fa43cf6eec2ddb320795d",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・動特性": 4,
+            "推奨条件": 2,
+            "静特性・波形": 3
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではデータのセットアップ 40 ns 以上、ホールド 80 ns 以上、クロックの H・L 各幅 130 ns 以上。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -1989,8 +3438,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40175b",
         "DocumentId": "SCHS105C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "f0854652fb727905de3451c688257688f19f6fcb8d6cec80172e144416b0f6f0"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "f0854652fb727905de3451c688257688f19f6fcb8d6cec80172e144416b0f6f0",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・論理図": 2,
+            "静特性・真理値表": 3,
+            "動特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨条件ではデータのセットアップ 120 ns 以上、ホールド 80 ns 以上、クロックの H・L 各幅 250 ns 以上。\n\n5 V 電源で入力を 0 V または 5 V とし、L 出力を 0.4 V としたときの吸い込み電流の最小値は 25 ℃ で 0.51 mA、85 ℃ で 0.42 mA。"
+        }
       }
     ]
   },
@@ -2004,8 +3463,22 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=420",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 989",
         "Revision": "1980-09（印刷 419 頁、PDF 420 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子・静特性・動特性": 422,
+            "論理図": 421,
+            "正負論理別の機能表": 423
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、桁上げ入力から F までの遅延は代表 320 ns、最大 640 ns。次の桁上げ出力までは代表 200 ns、最大 400 ns。",
+          "PrintedPages": {
+            "422": "421",
+            "421": "420",
+            "423": "422"
+          }
+        }
       }
     ]
   },
@@ -2019,8 +3492,24 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=425",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1008",
         "Revision": "1980-09（印刷 424 頁、PDF 425 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 425,
+            "推奨条件・静特性": 426,
+            "動特性": 427,
+            "多段接続": 428
+          },
+          "Note": "推奨電源は 3～18 V。VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、桁上げ入力から桁上げ出力までの遅延は代表 240 ns、最大 480 ns。",
+          "PrintedPages": {
+            "425": "424",
+            "426": "425",
+            "427": "426",
+            "428": "427"
+          }
+        }
       }
     ]
   },
@@ -2034,8 +3523,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40192b",
         "DocumentId": "SCHS106B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "真理値表・波形": 2,
+            "推奨条件・絶対最大定格": 3,
+            "静特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨最小パルス幅はリセット 480 ns、プリセット許可 240 ns、クロック 180 ns。"
+        }
       }
     ]
   },
@@ -2049,8 +3548,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40193b",
         "DocumentId": "SCHS106B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "457d83d9490c7bd542494fc36cb1c02e260904b80b7fb6ece1f05312c1669b6b",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "真理値表・波形": 2,
+            "推奨条件・絶対最大定格": 3,
+            "静特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ の推奨最小パルス幅はリセット 480 ns、プリセット許可 240 ns、クロック 180 ns。"
+        }
       }
     ]
   },
@@ -2064,8 +3573,18 @@
         "Url": "https://www.ti.com/lit/gpn/cd40194b",
         "DocumentId": "SCHS107B",
         "Revision": "2003-07",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "370852a62ea1edb7e8a872dea87d2cb57f0b70d3902a38c11ad1ec806bd1d8b7"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "370852a62ea1edb7e8a872dea87d2cb57f0b70d3902a38c11ad1ec806bd1d8b7",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子": 1,
+            "推奨条件・真理値表": 2,
+            "論理図": 3,
+            "静特性": 4
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ での推奨セットアップ時間は SELECT 0・1 が 400 ns 以上、直列入力は 100 ns 以上。モードの選択を先に安定させる。"
+        }
       }
     ]
   },
@@ -2079,8 +3598,26 @@
         "Url": "https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1980_RCA_COS_MOS_Integrated_Circuits.pdf#page=434",
         "DocumentId": "RCA COS/MOS Integrated Circuits, File No. 1007",
         "Revision": "1980-09（印刷 433 頁、PDF 434 頁）",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "e55f9cfbf186e76de7d6ee64653ba60cdefe735fa4ceb15663fd0e3555f463b5",
+        "ReadingGuide": {
+          "Confidence": 88,
+          "Pages": {
+            "端子": 434,
+            "論理図・波形": 435,
+            "推奨条件": 436,
+            "静特性": 437,
+            "動特性": 438
+          },
+          "Note": "推奨電源は 3～18 V。5 V・25 ℃ では書込み許可と書込みアドレスのセットアップを各 250 ns 以上にする。データのホールドは 220 ns 以上。",
+          "PrintedPages": {
+            "434": "433",
+            "435": "434",
+            "436": "435",
+            "437": "436",
+            "438": "437"
+          }
+        }
       }
     ]
   },
@@ -2094,8 +3631,16 @@
         "Url": "https://www.ti.com/lit/gpn/cd40257b",
         "DocumentId": "SCHS108C",
         "Revision": "2003-10",
-        "AccessedOn": "2026-12-12",
-        "Sha256": "d7bf104125b3c586c22f4c4130b3c59224c18e57c9b2523a98922c447b68dbc0"
+        "AccessedOn": "2026-12-15",
+        "Sha256": "d7bf104125b3c586c22f4c4130b3c59224c18e57c9b2523a98922c447b68dbc0",
+        "ReadingGuide": {
+          "Confidence": 90,
+          "Pages": {
+            "端子・測定回路": 3,
+            "静特性・動特性": 2
+          },
+          "Note": "VDD = 5 V、25 ℃、負荷 50 pF・200 kΩ、入力の立上り・立下り各 20 ns で、出力までの最大遅延はデータ入力から 300 ns、選択入力から 380 ns、出力禁止入力から 190 ns。"
+        }
       }
     ]
   }

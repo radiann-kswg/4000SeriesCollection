@@ -5,7 +5,7 @@ import re
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urldefrag, urlsplit
 
 from check_overview import BASE_DIR, OVERVIEW, check
 
@@ -36,6 +36,23 @@ def load():
     return items, sources
 
 
+def validate_guide(name, guide):
+    if not isinstance(guide, dict) or not isinstance(guide.get("Note"), str) or not guide["Note"].strip():
+        raise ValueError(f"{name} 資料の要点が空")
+    confidence = guide.get("Confidence")
+    if type(confidence) is not int or not 85 <= confidence <= 100:
+        raise ValueError(f"{name} 読み取り信頼度を確認")
+    pages = guide.get("Pages")
+    if not isinstance(pages, dict) or not pages or any(
+            not label.strip() or type(n) is not int or n < 1 for label, n in pages.items()):
+        raise ValueError(f"{name} PDFの項目名とページ番号を確認")
+    printed = guide.get("PrintedPages", {})
+    if not isinstance(printed, dict) or any(
+            n not in {str(p) for p in pages.values()} or not isinstance(value, str) or not value.strip()
+            for n, value in printed.items()):
+        raise ValueError(f"{name} 印刷ページとPDFページの対応を確認")
+
+
 def validate(items, records):
     index = {}
     parts = {item["PartNumber"] for item in items}
@@ -59,6 +76,8 @@ def validate(items, records):
             if not re.fullmatch("[0-9a-f]{64}", s["Sha256"]):
                 raise ValueError(f"{name} SHA-256を確認")
             date.fromisoformat(s["AccessedOn"])
+            if "ReadingGuide" in s:
+                validate_guide(name, s["ReadingGuide"])
     for item in items:
         pn = item["PartNumber"]
         if "FakeCaution" in item and not isinstance(item["FakeCaution"], bool):
@@ -72,13 +91,37 @@ def validate(items, records):
     return index
 
 
+def source_lines(source):
+    yield (f"{source['Manufacturer']} **`{source['ExactPartNumber']}`**（{source['Package']}） · "
+           f"[{source['DocumentId']}]({source['Url']})　{source['Revision']}")
+    yield ""
+    guide = source.get("ReadingGuide")
+    if not guide:
+        yield f"参照日 {source['AccessedOn']}"
+        yield ""
+        return
+    links = []
+    url = urldefrag(source["Url"]).url
+    for label, n in guide["Pages"].items():
+        printed = guide.get("PrintedPages", {}).get(str(n))
+        location = f"PDF {n} 頁" + (f"、印刷 {printed} 頁" if printed else "")
+        links.append(f"[{label}（{location}）]({url}#page={n})")
+    yield " · ".join(links)
+    yield ""
+    yield guide["Note"]
+    yield ""
+    yield f"参照日 {source['AccessedOn']} · 読み取り信頼度 {guide['Confidence']}%"
+    yield ""
+
+
 def outputs(items, sources, base=ROOT):
     with_notes = set()
     groups = defaultdict(list)
     status = []
     usage = ["# 型番別の配線チェック", "",
-             "機能照合は分類・説明・回路数・ピン数が対象。各型番の配線は別途確認する。",
-             "「動作例」から、実型番ごとの操作・期待結果・出典・未確認項目を参照できる。実機での確認状況は各記録に記す。",
+             "型番から実型番ごとの端子、動作例、電気特性や時間条件を開く。項目名のリンクは資料の該当ページを指す。",
+             "PDF が先頭で開く場合は表示した PDF 頁に移動する。データブックには印刷頁も併記した。",
+             "「動作例」から配線前の照合記録と実機での確認状況を参照できる。",
              "レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と"
              "[残り112件](../work-in-progress/2026-12-12_rarity.md)を参照。", ""]
     pcb = ["# 展示基板の準備", "", "[設計手順と雛形](README.md) · [全型番](../usage/index.md)", "",
@@ -100,9 +143,26 @@ def outputs(items, sources, base=ROOT):
         elif item.get("FakeCaution") is False:
             page += ["**贋作の心配なし**（判定時点の対象に限る）", ""]
         if item["Verified"]:
-            page += [item["Description"], ""]
+            page += [f"{item['Description']} · {item['Units']} 回路 · {item['Pins']} ピン", ""]
             packages = "、".join(s["Package"] for s in refs)
             pcb.append(f"| [{pn}](../usage/parts/{pn}/{pn}.md) | {desc} | {packages} |")
+        page += ["## データシートと動作条件", ""]
+        for source in refs:
+            page.extend(source_lines(source))
+        if not refs:
+            page += ["個別PDFは未登録。", ""]
+        record = base / "usage/parts" / pn / "verification.md"
+        if record.is_file():
+            with_notes.add(pn)
+            # 同じフォルダの照合記録から公開用の動作例だけを取り込む。
+            _, start, rest = read(record).partition("## 使いどころ\n")
+            example, end, _ = rest.partition("## 資料と照合する項目")
+            if start and end:
+                page += [start.strip(), "", example.strip(), ""]
+            page += ["[配線前の照合記録・未確認項目](verification.md)", ""]
+        else:
+            page += ["[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。", ""]
+        page += ["## 関連資料", ""]
         related = item.get("CompatiblePartNumbers")
         if related:
             page += ["74系の対応候補　" + "、".join(related) + "（置換可否は個別に照合）", ""]
@@ -111,19 +171,7 @@ def outputs(items, sources, base=ROOT):
                          f"[端子・電源の比較資料](../../../work-in-progress/2026-12-12_compatibility.md#{pn}--{related[0]})", ""]
         page += ["[レア度調査](../../../work-in-progress/2026-12-12_rarity.md) · "
                  "[ゲート類の調査](../../../work-in-progress/2026-12-12_gates_rarity.md)", "",
-                 "## 出典", ""]
-        for s in refs:
-            page.append(f"- {s['Manufacturer']} `{s['ExactPartNumber']}`（{s['Package']}）"
-                        f"[{s['DocumentId']}]({s['Url']})　{s['Revision']}　参照日 {s['AccessedOn']}")
-        if not refs:
-            page.append("個別PDFは未登録。")
-        page += ["", "## 配線前の確認", ""]
-        if (base / "usage/parts" / pn / "verification.md").is_file():
-            with_notes.add(pn)
-            page.append("[使いどころ・動作確認と照合記録](verification.md)")
-        else:
-            page.append("[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。")
-        page += ["", "このページは自動生成。資料の登録だけでは配線を確定できない。"]
+                 "このページは自動生成。動作例は資料に基づく期待結果を示す。配線前に現物の実型番と使用条件を照合する。"]
         yield Path(f"usage/parts/{pn}/{pn}.md"), "\n".join(page) + "\n"
     yield STATUS, formatted(status)
     if "4511" in with_notes and (base / "usage/parts/4511/operation.png").is_file():
