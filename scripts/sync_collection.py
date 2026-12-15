@@ -143,9 +143,9 @@ def pin_lines(pin, source, count):
     url = pin.get("url", urldefrag(source["Url"]).url)
     yield "## ピン配置と配線"
     yield ""
-    yield f"[![{variant} の端子と配線例。{pin['wires'][0].split('|')[1]}](pinout.svg)](pinout.svg)"
+    yield f"[![{variant} の端子と配線例。{pin['wires'][0].split('|')[1]}](pinout.png)](pinout.png)"
     yield ""
-    yield (f"端子図の下書き · {variant}（{package}） · "
+    yield (f"端子図 · {variant}（{package}） · "
            f"[PDF {n} 頁]({url}#page={n}) · 読み取り信頼度 {pin['confidence']}%")
     if "note" in pin:
         yield ""

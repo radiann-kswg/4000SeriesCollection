@@ -8,7 +8,7 @@ RCA CD4062AT は File No. 816 の PDF 577・580 頁（印刷 576・579 頁）に
 
 ## 再生成と検査
 
-両 Collection を隣り合わせに置く。SVG は 7400SeriesCollection の共通スクリプト、Markdown はこのリポジトリの sync_collection.py で作る。
+両 Collection を隣り合わせに置く。図の PNG は 4000SeriesStructure の pins.png と同じもの（7400SeriesCollection の共通スクリプトで照合）、Markdown はこのリポジトリの sync_collection.py で作る。
 
 ~~~sh
 python ../7400SeriesCollection/scripts/make_pin_diagrams.py --root . --write
@@ -26,4 +26,4 @@ python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/740
 
 ## 残課題
 
-4062 の DIP・QUIP 版は確認できていない。Collection の SVG は下書き。電源条件、外付け部品、未使用入力は実装する実型番で別途確認する。実機試験は未実施。
+4062 の DIP・QUIP 版は確認できていない。Collection の図は Structures の pins.png と同じ清書の PNG。電源条件、外付け部品、未使用入力は実装する実型番で別途確認する。実機試験は未実施。
