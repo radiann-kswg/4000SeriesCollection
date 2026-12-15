@@ -1,3 +1,3 @@
 {
-  "4062": "**DIP・QUIP の端子図は保留。** RCA の T 品は円形の 12 端子、K 品は平型の 16 端子。上記資料の端子番号は他の外形に転用しない。"
+  "4062": "**端子図の対象外。**　RCA の [1975 年版 File No. 816（PDF 307 頁）](https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1975_RCA_COS_MOS_Integrated_Circuits.pdf#page=307) と [1983 年版（PDF 613 頁、印刷 612）](https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1983_RCA_CMOS_Databook.pdf#page=613) で外形を照合した。[1975 年版の上面図（PDF 434 頁）](https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1975_RCA_COS_MOS_Integrated_Circuits.pdf#page=434) の CD4062AK は 16 端子のフラットパッケージ、CD4062AT は 12 端子の TO-5。どちらの番号も DIP・QUIP には転用しない。"
 }
