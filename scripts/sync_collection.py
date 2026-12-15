@@ -218,6 +218,8 @@ def outputs(items, sources, base=ROOT):
         else:
             page += ["[照合記録の雛形](../../checklist.md)をこのフォルダにコピーして記録する。", ""]
         page += ["## 関連資料", ""]
+        if pn in {"4046", "4093", "40106", "40181", "40182", "40104", "40105"}:
+            page += [f"[{pn} の構造図と解説](https://github.com/radiann-kswg/4000SeriesStructure/blob/main/parts/{pn}.md)", ""]
         related = item.get("CompatiblePartNumbers")
         if related:
             page += ["74系の対応候補　" + "、".join(related) + "（置換可否は個別に照合）", ""]
