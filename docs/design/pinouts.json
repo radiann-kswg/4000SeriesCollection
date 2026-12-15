@@ -596,10 +596,10 @@
     "part": "4057",
     "pins": "1:D1:inout 2:D4:inout 3:D2:inout 4:NEG:output 5:ZIIN:input 6:c:input 7:d:input 8:A:input 9:C:input 10:RIGHT:inout 11:BYPASS:other 12:NC:nc 13:C1:input 14:RO1:other 15:C2:input 16:OVIO:inout 17:OV:output 18:LEFT:inout 19:B:input 20:CLK:input 21:b:input 22:a:input 23:DOC:input 24:ZIOUT:output 25:VSS:ground 26:VDD:power 27:D3:inout 28:RO2:other",
     "wires": [
-      "2,27,3,1|1010を読込み1100を用意",
-      "22,21,6,7|abcdを0001にしてAND",
-      "20|立ち上がりで演算",
-      "23,2,27,3,1|出力許可後に1000を確認"
+      "23,22,21,6,7|DOC=L、命令1100で1010を取り込む",
+      "2,27,3,1,20|データ1100、命令0001でCLKを立ち上げる",
+      "22,21,6,7|外部駆動を止め、命令0000に戻す",
+      "23,2,27,3,1|DOC=Hで結果1000を読む"
     ],
     "page": 1,
     "confidence": 96,
@@ -609,7 +609,7 @@
     "document": "File No. 635 · 1973-11",
     "url": "https://cdn.hackaday.io/files/1834027846671168/CD4057AD%20-%20RCA%20COS-MOS%20Components%201975.pdf",
     "checked": "2026-12-15",
-    "note": "旧版の図 2（印刷 273 頁）で 12 番は NC と明記。25 番 VSS と 26 番 VDD は標準的な電源位置と異なる。動作の参照先は上記 1980 年版の図 9。"
+    "note": "旧版の図 2（印刷 273 頁）で 12 番は NC と明記。電源は 25 番 VSS と 26 番 VDD。単体の場合は回転用の 14 番 RO1 と 28 番 RO2 を接続する。命令は a〜d、データは D4〜D1 の順。取込みと演算にはそれぞれ CLK の立上りが必要。"
   },
   {
     "part": "4059",

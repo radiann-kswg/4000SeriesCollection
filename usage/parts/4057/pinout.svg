@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="784" viewBox="0 0 1128 784" role="img" aria-labelledby="title desc">
 <title id="title">4057　CD4057AD　CDIP-28 のピン配置と配線例</title>
-<desc id="desc">2,27,3,1 番　1010を読込み1100を用意。22,21,6,7 番　abcdを0001にしてAND。20 番　立ち上がりで演算。23,2,27,3,1 番　出力許可後に1000を確認</desc>
+<desc id="desc">23,22,21,6,7 番　DOC=L、命令1100で1010を取り込む。2,27,3,1,20 番　データ1100、命令0001でCLKを立ち上げる。22,21,6,7 番　外部駆動を止め、命令0000に戻す。23,2,27,3,1 番　DOC=Hで結果1000を読む</desc>
 <style>text{font-family:"BIZ UDPGothic","Yu Gothic UI","Noto Sans CJK JP",sans-serif;font-weight:600;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1128" height="784" rx="18" fill="#104437"/>
 <circle cx="22" cy="22" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
@@ -26,21 +26,21 @@
 <circle cx="181" cy="161" r="4" fill="#ffcd72"/>
 <text x="169" y="168" font-size="22" fill="#f6faf4" text-anchor="end">D1</text>
 <rect x="34" y="147" width="36" height="28" rx="7" fill="#ffcd72"/>
-<text x="52" y="167" font-size="19" fill="#0a3028" text-anchor="middle">AD</text>
+<text x="52" y="167" font-size="19" fill="#0a3028" text-anchor="middle">BD</text>
 <text x="241" y="211" font-size="23" fill="#f6faf4" text-anchor="middle">2</text>
 <text x="281" y="207" font-size="13" fill="#b7d5c7" text-anchor="middle">入出力</text>
 <path d="M212 203h-33" stroke="#ffcd72" stroke-width="3"/>
 <circle cx="181" cy="203" r="4" fill="#ffcd72"/>
 <text x="169" y="210" font-size="22" fill="#f6faf4" text-anchor="end">D4</text>
 <rect x="34" y="189" width="36" height="28" rx="7" fill="#ffcd72"/>
-<text x="52" y="209" font-size="19" fill="#0a3028" text-anchor="middle">AD</text>
+<text x="52" y="209" font-size="19" fill="#0a3028" text-anchor="middle">BD</text>
 <text x="241" y="253" font-size="23" fill="#f6faf4" text-anchor="middle">3</text>
 <text x="281" y="249" font-size="13" fill="#b7d5c7" text-anchor="middle">入出力</text>
 <path d="M212 245h-33" stroke="#ffcd72" stroke-width="3"/>
 <circle cx="181" cy="245" r="4" fill="#ffcd72"/>
 <text x="169" y="252" font-size="22" fill="#f6faf4" text-anchor="end">D2</text>
 <rect x="34" y="231" width="36" height="28" rx="7" fill="#ffcd72"/>
-<text x="52" y="251" font-size="19" fill="#0a3028" text-anchor="middle">AD</text>
+<text x="52" y="251" font-size="19" fill="#0a3028" text-anchor="middle">BD</text>
 <text x="241" y="295" font-size="23" fill="#f6faf4" text-anchor="middle">4</text>
 <text x="281" y="292" font-size="15" fill="#b7d5c7" text-anchor="middle">出力</text>
 <path d="M212 287h-33" stroke="#a1c1b3" stroke-width="3"/>
@@ -56,15 +56,15 @@
 <path d="M212 371h-33" stroke="#ffcd72" stroke-width="3"/>
 <path d="M210 371l-10 -6v12Z" fill="#ffcd72"/>
 <text x="169" y="378" font-size="22" fill="#f6faf4" text-anchor="end">c</text>
-<rect x="38" y="357" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="52" y="377" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
+<rect x="34" y="357" width="36" height="28" rx="7" fill="#ffcd72"/>
+<text x="52" y="377" font-size="19" fill="#0a3028" text-anchor="middle">AC</text>
 <text x="241" y="421" font-size="23" fill="#f6faf4" text-anchor="middle">7</text>
 <text x="281" y="418" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M212 413h-33" stroke="#ffcd72" stroke-width="3"/>
 <path d="M210 413l-10 -6v12Z" fill="#ffcd72"/>
 <text x="169" y="420" font-size="22" fill="#f6faf4" text-anchor="end">d</text>
-<rect x="38" y="399" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="52" y="419" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
+<rect x="34" y="399" width="36" height="28" rx="7" fill="#ffcd72"/>
+<text x="52" y="419" font-size="19" fill="#0a3028" text-anchor="middle">AC</text>
 <text x="241" y="463" font-size="23" fill="#f6faf4" text-anchor="middle">8</text>
 <text x="281" y="460" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M212 455h-33" stroke="#a1c1b3" stroke-width="3"/>
@@ -129,28 +129,28 @@
 <path d="M406 497l10 -6v12Z" fill="#ffcd72"/>
 <text x="447" y="504" font-size="22" fill="#f6faf4" text-anchor="start">CLK</text>
 <rect x="550" y="483" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="564" y="503" font-size="19" fill="#0a3028" text-anchor="middle">C</text>
+<text x="564" y="503" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
 <text x="375" y="463" font-size="23" fill="#f6faf4" text-anchor="middle">21</text>
 <text x="335" y="460" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M404 455h33" stroke="#ffcd72" stroke-width="3"/>
 <path d="M406 455l10 -6v12Z" fill="#ffcd72"/>
 <text x="447" y="462" font-size="22" fill="#f6faf4" text-anchor="start">b</text>
-<rect x="550" y="441" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="564" y="461" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
+<rect x="546" y="441" width="36" height="28" rx="7" fill="#ffcd72"/>
+<text x="564" y="461" font-size="19" fill="#0a3028" text-anchor="middle">AC</text>
 <text x="375" y="421" font-size="23" fill="#f6faf4" text-anchor="middle">22</text>
 <text x="335" y="418" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M404 413h33" stroke="#ffcd72" stroke-width="3"/>
 <path d="M406 413l10 -6v12Z" fill="#ffcd72"/>
 <text x="447" y="420" font-size="22" fill="#f6faf4" text-anchor="start">a</text>
-<rect x="550" y="399" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="564" y="419" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
+<rect x="546" y="399" width="36" height="28" rx="7" fill="#ffcd72"/>
+<text x="564" y="419" font-size="19" fill="#0a3028" text-anchor="middle">AC</text>
 <text x="375" y="379" font-size="23" fill="#f6faf4" text-anchor="middle">23</text>
 <text x="335" y="376" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M404 371h33" stroke="#ffcd72" stroke-width="3"/>
 <path d="M406 371l10 -6v12Z" fill="#ffcd72"/>
 <text x="447" y="378" font-size="22" fill="#f6faf4" text-anchor="start">DOC</text>
-<rect x="550" y="357" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="564" y="377" font-size="19" fill="#0a3028" text-anchor="middle">D</text>
+<rect x="546" y="357" width="36" height="28" rx="7" fill="#ffcd72"/>
+<text x="564" y="377" font-size="19" fill="#0a3028" text-anchor="middle">AD</text>
 <text x="375" y="337" font-size="23" fill="#f6faf4" text-anchor="middle">24</text>
 <text x="335" y="334" font-size="15" fill="#b7d5c7" text-anchor="middle">出力</text>
 <path d="M404 329h33" stroke="#a1c1b3" stroke-width="3"/>
@@ -172,7 +172,7 @@
 <circle cx="435" cy="203" r="4" fill="#ffcd72"/>
 <text x="447" y="210" font-size="22" fill="#f6faf4" text-anchor="start">D3</text>
 <rect x="546" y="189" width="36" height="28" rx="7" fill="#ffcd72"/>
-<text x="564" y="209" font-size="19" fill="#0a3028" text-anchor="middle">AD</text>
+<text x="564" y="209" font-size="19" fill="#0a3028" text-anchor="middle">BD</text>
 <text x="375" y="169" font-size="23" fill="#f6faf4" text-anchor="middle">28</text>
 <text x="335" y="166" font-size="15" fill="#b7d5c7" text-anchor="middle">専用</text>
 <path d="M404 161h33" stroke="#a1c1b3" stroke-width="3"/>
@@ -180,20 +180,20 @@
 <text x="447" y="168" font-size="22" fill="#f6faf4" text-anchor="start">RO2</text>
 <rect x="632" y="248" width="28" height="28" rx="7" fill="#ffcd72"/>
 <text x="646" y="268" font-size="19" fill="#0a3028" text-anchor="middle">A</text>
-<text x="677" y="269" font-size="20" fill="#ffcd72" text-anchor="start">2 · 27 · 3 · 1</text>
-<text x="677" y="297" font-size="21" fill="#f6faf4" text-anchor="start">1010を読込み1100を用意</text>
+<text x="677" y="269" font-size="20" fill="#ffcd72" text-anchor="start">23 · 22 · 21 · 6 · 7</text>
+<text x="677" y="297" font-size="20" fill="#f6faf4" text-anchor="start">DOC=L、命令1100で1010を取り込む</text>
 <rect x="632" y="325" width="28" height="28" rx="7" fill="#ffcd72"/>
 <text x="646" y="345" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
-<text x="677" y="346" font-size="20" fill="#ffcd72" text-anchor="start">22 · 21 · 6 · 7</text>
-<text x="677" y="374" font-size="21" fill="#f6faf4" text-anchor="start">abcdを0001にしてAND</text>
+<text x="677" y="346" font-size="20" fill="#ffcd72" text-anchor="start">2 · 27 · 3 · 1 · 20</text>
+<text x="677" y="373" font-size="17" fill="#f6faf4" text-anchor="start">データ1100、命令0001でCLKを立ち上げる</text>
 <rect x="632" y="402" width="28" height="28" rx="7" fill="#ffcd72"/>
 <text x="646" y="422" font-size="19" fill="#0a3028" text-anchor="middle">C</text>
-<text x="677" y="423" font-size="20" fill="#ffcd72" text-anchor="start">20</text>
-<text x="677" y="451" font-size="21" fill="#f6faf4" text-anchor="start">立ち上がりで演算</text>
+<text x="677" y="423" font-size="20" fill="#ffcd72" text-anchor="start">22 · 21 · 6 · 7</text>
+<text x="677" y="451" font-size="21" fill="#f6faf4" text-anchor="start">外部駆動を止め、命令0000に戻す</text>
 <rect x="632" y="479" width="28" height="28" rx="7" fill="#ffcd72"/>
 <text x="646" y="499" font-size="19" fill="#0a3028" text-anchor="middle">D</text>
 <text x="677" y="500" font-size="20" fill="#ffcd72" text-anchor="start">23 · 2 · 27 · 3 · 1</text>
-<text x="677" y="528" font-size="21" fill="#f6faf4" text-anchor="start">出力許可後に1000を確認</text>
+<text x="677" y="528" font-size="21" fill="#f6faf4" text-anchor="start">DOC=Hで結果1000を読む</text>
 <text x="677" y="577" font-size="20" fill="#87e4ed" text-anchor="start">電源・基準端子</text>
 <text x="677" y="605" font-size="21" fill="#f6faf4" text-anchor="start">25 VSS   /   26 VDD</text>
 <text x="50" y="765" font-size="17" fill="#f6faf4" text-anchor="start">番号の列は参照先。端子同士の接続は配線例の記述に従う。</text>
