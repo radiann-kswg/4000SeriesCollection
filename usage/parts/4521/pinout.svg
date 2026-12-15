@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="532" viewBox="0 0 1128 532" role="img" aria-labelledby="title desc">
 <title id="title">4521　CD4521BE　PDIP-16 のピン配置と配線例</title>
-<desc id="desc">2,9 番　リセット中はIN1の電位を固定。2 番　リセットを解除して発振を待つ。10,1 番　Q18の64周期がQ24の1周期</desc>
+<desc id="desc">2,9 番　RESET を H にし、未使用の IN1 は固定。2 番　リセットを解除して発振を待つ。10,1 番　Q18の64周期がQ24の1周期</desc>
 <style>text{font-family:"BIZ UDPGothic","Yu Gothic UI","Noto Sans CJK JP",sans-serif;font-weight:600;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1128" height="532" rx="18" fill="#104437"/>
 <circle cx="22" cy="22" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
@@ -34,21 +34,21 @@
 <text x="169" y="210" font-size="22" fill="#f6faf4" text-anchor="end">RESET</text>
 <rect x="34" y="189" width="36" height="28" rx="7" fill="#ffcd72"/>
 <text x="52" y="209" font-size="19" fill="#0a3028" text-anchor="middle">AB</text>
-<text x="241" y="253" font-size="23" fill="#f6faf4" text-anchor="middle">3</text>
-<text x="281" y="250" font-size="15" fill="#b7d5c7" text-anchor="middle">専用</text>
-<path d="M212 245h-33" stroke="#a1c1b3" stroke-width="3"/>
-<circle cx="181" cy="245" r="4" fill="#a1c1b3"/>
-<text x="169" y="252" font-size="22" fill="#f6faf4" text-anchor="end">VSS'</text>
+<text x="241" y="253" font-size="23" fill="#87e4ed" text-anchor="middle">3</text>
+<text x="281" y="250" font-size="15" fill="#b7d5c7" text-anchor="middle">基準</text>
+<path d="M212 245h-33" stroke="#87e4ed" stroke-width="3"/>
+<circle cx="181" cy="245" r="4" fill="#87e4ed"/>
+<text x="169" y="252" font-size="22" fill="#87e4ed" text-anchor="end">VSS'</text>
 <text x="241" y="295" font-size="23" fill="#f6faf4" text-anchor="middle">4</text>
 <text x="281" y="292" font-size="15" fill="#b7d5c7" text-anchor="middle">出力</text>
 <path d="M212 287h-33" stroke="#a1c1b3" stroke-width="3"/>
 <path d="M180 287l10 -6v12Z" fill="#a1c1b3"/>
 <text x="169" y="294" font-size="22" fill="#f6faf4" text-anchor="end">OUT2</text>
-<text x="241" y="337" font-size="23" fill="#f6faf4" text-anchor="middle">5</text>
-<text x="281" y="334" font-size="15" fill="#b7d5c7" text-anchor="middle">専用</text>
-<path d="M212 329h-33" stroke="#a1c1b3" stroke-width="3"/>
-<circle cx="181" cy="329" r="4" fill="#a1c1b3"/>
-<text x="169" y="336" font-size="22" fill="#f6faf4" text-anchor="end">VDD'</text>
+<text x="241" y="337" font-size="23" fill="#87e4ed" text-anchor="middle">5</text>
+<text x="281" y="334" font-size="15" fill="#b7d5c7" text-anchor="middle">電源</text>
+<path d="M212 329h-33" stroke="#87e4ed" stroke-width="3"/>
+<circle cx="181" cy="329" r="4" fill="#87e4ed"/>
+<text x="169" y="336" font-size="22" fill="#87e4ed" text-anchor="end">VDD'</text>
 <text x="241" y="379" font-size="23" fill="#f6faf4" text-anchor="middle">6</text>
 <text x="281" y="376" font-size="15" fill="#b7d5c7" text-anchor="middle">入力</text>
 <path d="M212 371h-33" stroke="#a1c1b3" stroke-width="3"/>
@@ -108,20 +108,21 @@
 <path d="M404 161h33" stroke="#87e4ed" stroke-width="3"/>
 <circle cx="435" cy="161" r="4" fill="#87e4ed"/>
 <text x="447" y="168" font-size="22" fill="#87e4ed" text-anchor="start">VDD</text>
-<rect x="632" y="161" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="646" y="181" font-size="19" fill="#0a3028" text-anchor="middle">A</text>
-<text x="677" y="182" font-size="20" fill="#ffcd72" text-anchor="start">2 · 9</text>
-<text x="677" y="210" font-size="21" fill="#f6faf4" text-anchor="start">リセット中はIN1の電位を固定</text>
-<rect x="632" y="238" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="646" y="258" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
-<text x="677" y="259" font-size="20" fill="#ffcd72" text-anchor="start">2</text>
-<text x="677" y="287" font-size="21" fill="#f6faf4" text-anchor="start">リセットを解除して発振を待つ</text>
-<rect x="632" y="315" width="28" height="28" rx="7" fill="#ffcd72"/>
-<text x="646" y="335" font-size="19" fill="#0a3028" text-anchor="middle">C</text>
-<text x="677" y="336" font-size="20" fill="#ffcd72" text-anchor="start">10 · 1</text>
-<text x="677" y="364" font-size="21" fill="#f6faf4" text-anchor="start">Q18の64周期がQ24の1周期</text>
-<text x="677" y="413" font-size="20" fill="#87e4ed" text-anchor="start">電源・基準端子</text>
-<text x="677" y="441" font-size="21" fill="#f6faf4" text-anchor="start">8 VSS   /   16 VDD</text>
+<rect x="632" y="147" width="28" height="28" rx="7" fill="#ffcd72"/>
+<text x="646" y="167" font-size="19" fill="#0a3028" text-anchor="middle">A</text>
+<text x="677" y="168" font-size="20" fill="#ffcd72" text-anchor="start">2 · 9</text>
+<text x="677" y="195" font-size="17" fill="#f6faf4" text-anchor="start">RESET を H にし、未使用の IN1 は固定</text>
+<rect x="632" y="224" width="28" height="28" rx="7" fill="#ffcd72"/>
+<text x="646" y="244" font-size="19" fill="#0a3028" text-anchor="middle">B</text>
+<text x="677" y="245" font-size="20" fill="#ffcd72" text-anchor="start">2</text>
+<text x="677" y="273" font-size="21" fill="#f6faf4" text-anchor="start">リセットを解除して発振を待つ</text>
+<rect x="632" y="301" width="28" height="28" rx="7" fill="#ffcd72"/>
+<text x="646" y="321" font-size="19" fill="#0a3028" text-anchor="middle">C</text>
+<text x="677" y="322" font-size="20" fill="#ffcd72" text-anchor="start">10 · 1</text>
+<text x="677" y="350" font-size="21" fill="#f6faf4" text-anchor="start">Q18の64周期がQ24の1周期</text>
+<text x="677" y="399" font-size="20" fill="#87e4ed" text-anchor="start">電源・基準端子</text>
+<text x="677" y="425" font-size="15" fill="#f6faf4" text-anchor="start">3 VSS'   /   5 VDD'   /   8 VSS   /   16</text>
+<text x="677" y="455" font-size="21" fill="#f6faf4" text-anchor="start"> VDD</text>
 <text x="50" y="513" font-size="17" fill="#f6faf4" text-anchor="start">番号の列は参照先。端子同士の接続は配線例の記述に従う。</text>
 <text x="1078" y="513" font-size="17" fill="#b7d5c7" text-anchor="end">資料 1 頁   /   下書き</text>
 </svg>
