@@ -28,4 +28,4 @@ python ../7400SeriesCollection/scripts/audit_tile_assembly.py --via-gap --legend
 
 - [ ] 原図での最終照合、実寸・干渉・極性確認、試作での入力電圧と輝度
 - [ ] 在庫・区分、製造データと CPL、実装回転、プレビューと見積もり
-- [ ] 発注時は [チェックリスト](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/pcb-demo/ORDER_CHECKLIST.md) を複製し、A・C の入力プルダウンと抵抗値を本仕様に置き換えて記録する
+- [ ] 発注時は [チェックリスト](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/pcb-demo/ORDER_CHECKLIST.md) を複製し、A・C の入力プルダウンと抵抗値を本仕様に置き換える。クロックの検査は該当しない。F の動作確認は [4030 の試験手順](../../usage/parts/4030/01_xor_tile.md) を使う
