@@ -118,7 +118,7 @@ def pin_lines(pin, source, count):
     pn = pin["part"]
     guide = source["ReadingGuide"]
     n = pin["page"]
-    if not any(n == page and "端子" in label for label, page in guide["Pages"].items()):
+    if "url" not in pin and not any(n == page and "端子" in label for label, page in guide["Pages"].items()):
         raise ValueError(f"{pn} 端子図の出典頁を確認")
     names = {}
     for field in pin["pins"].split():
@@ -130,17 +130,22 @@ def pin_lines(pin, source, count):
     missing = sorted(set(range(1, count + 1)) - names.keys())
     if missing != ([12] if pn == "4057" else []) or not 85 <= pin["confidence"] <= 100:
         raise ValueError(f"{pn} 端子の不足・信頼度を確認")
-    variant = source["ExactPartNumber"]
-    url = urldefrag(source["Url"]).url
+    variant = pin.get("variant", source["ExactPartNumber"])
+    package = pin.get("package", source["Package"])
+    if not package.endswith(f"DIP-{count}"):
+        raise ValueError(f"{pn} 対象外の外形")
+    url = pin.get("url", urldefrag(source["Url"]).url)
     yield "## ピン配置と配線"
     yield ""
     yield f"[![{variant} の端子と配線例。{pin['wires'][0].split('|')[1]}](pinout.svg)](pinout.svg)"
     yield ""
-    yield (f"端子図の下書き · {variant}（{source['Package']}） · "
+    yield (f"端子図の下書き · {variant}（{package}） · "
            f"[PDF {n} 頁]({url}#page={n}) · 読み取り信頼度 {pin['confidence']}%")
-    if pn == "4062":
+    if "note" in pin:
         yield ""
-        yield "T 品は円形の 12 端子。K 品は平型の 16 端子で、図の端子番号は適用できない。"
+        if "url" in pin:
+            yield f"{pin['manufacturer']} {pin['document']}（{pin['checked']} 照合）。"
+        yield pin["note"]
     if missing:
         yield ""
         yield "12 番は図 9 から役割を確認できず保留。未接続とみなさない。"
@@ -166,7 +171,8 @@ def pin_lines(pin, source, count):
 def outputs(items, sources, base=ROOT):
     rows = json.loads(read(ROOT / "docs/design/pinouts.json"))
     pinouts = {r["part"]: r for r in rows}
-    if len(rows) != len(pinouts):
+    pending = json.loads(read(ROOT / "docs/design/pinout_pending.json"))
+    if len(rows) != len(pinouts) or pinouts.keys() & pending.keys():
         raise ValueError("端子図の型番の重複")
     with_notes = set()
     groups = defaultdict(list)
@@ -205,7 +211,10 @@ def outputs(items, sources, base=ROOT):
         if not refs:
             page += ["個別PDFは未登録。", ""]
         if refs and item["Verified"]:
-            page.extend(pin_lines(pinouts[pn], refs[0], item["Pins"]))
+            if pn in pending:
+                page += ["## ピン配置と配線", "", pending[pn], ""]
+            else:
+                page.extend(pin_lines(pinouts[pn], refs[0], item["Pins"]))
         record = base / "usage/parts" / pn / "verification.md"
         if record.is_file():
             with_notes.add(pn)

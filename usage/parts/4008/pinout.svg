@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="567" viewBox="0 0 1128 567" role="img" aria-labelledby="title desc">
-<title id="title">4008　MC14008BDR2G　SOIC-16 のピン配置と配線例</title>
+<title id="title">4008　MC14008BCPG　PDIP-16 のピン配置と配線例</title>
 <desc id="desc">1,3,5,7 番　Aの全ビットをHに。15,2,4,6 番　Bの全ビットをLに。9 番　桁上げ入力をLからHへ。10,11,12,13,14 番　和は0、桁上げはH</desc>
 <style>text{font-family:"BIZ UDPGothic","Yu Gothic UI","Noto Sans CJK JP",sans-serif;font-weight:600;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1128" height="567" rx="18" fill="#104437"/>
@@ -8,8 +8,8 @@
 <circle cx="1106" cy="22" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <circle cx="1106" cy="545" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <text x="50" y="47" font-size="27" fill="#ffcd72" text-anchor="start">4008</text>
-<text x="225" y="48" font-size="30" fill="#f6faf4" text-anchor="start">onsemi  MC14008BDR2G</text>
-<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">SOIC-16</text>
+<text x="225" y="48" font-size="28" fill="#f6faf4" text-anchor="start">ON Semiconductor  MC14008BCPG</text>
+<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">PDIP-16</text>
 <rect x="28" y="76" width="560" height="441" rx="12" fill="#0a3028"/>
 <rect x="604" y="76" width="496" height="441" rx="12" fill="#0a3028"/>
 <text x="52" y="113" font-size="21" fill="#b7d5c7" text-anchor="start">上面から見る</text>
@@ -147,5 +147,5 @@
 <text x="677" y="469" font-size="20" fill="#87e4ed" text-anchor="start">電源・基準端子</text>
 <text x="677" y="497" font-size="21" fill="#f6faf4" text-anchor="start">8 VSS   /   16 VDD</text>
 <text x="50" y="548" font-size="17" fill="#f6faf4" text-anchor="start">番号の列は参照先。端子同士の接続は配線例の記述に従う。</text>
-<text x="1078" y="548" font-size="17" fill="#b7d5c7" text-anchor="end">資料 1 頁   /   下書き</text>
+<text x="1078" y="548" font-size="17" fill="#b7d5c7" text-anchor="end">資料 2 頁   /   下書き</text>
 </svg>

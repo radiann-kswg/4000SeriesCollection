@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="567" viewBox="0 0 1128 567" role="img" aria-labelledby="title desc">
-<title id="title">40161　CD40161BPWR　TSSOP-16 のピン配置と配線例</title>
+<title id="title">40161　CD40161BE　PDIP-16 のピン配置と配線例</title>
 <desc id="desc">1 番　クリアLで直ちに零。1,9,7,10 番　全てHに。2 番　クロックを10回立ち上げる。11,12,13,14 番　出力は1010</desc>
 <style>text{font-family:"BIZ UDPGothic","Yu Gothic UI","Noto Sans CJK JP",sans-serif;font-weight:600;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1128" height="567" rx="18" fill="#104437"/>
@@ -8,8 +8,8 @@
 <circle cx="1106" cy="22" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <circle cx="1106" cy="545" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <text x="50" y="47" font-size="27" fill="#ffcd72" text-anchor="start">40161</text>
-<text x="225" y="46" font-size="25" fill="#f6faf4" text-anchor="start">TI(TexasInstruments)  CD40161BPWR</text>
-<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">TSSOP-16</text>
+<text x="225" y="47" font-size="26" fill="#f6faf4" text-anchor="start">TI(TexasInstruments)  CD40161BE</text>
+<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">PDIP-16</text>
 <rect x="28" y="76" width="560" height="441" rx="12" fill="#0a3028"/>
 <rect x="604" y="76" width="496" height="441" rx="12" fill="#0a3028"/>
 <text x="52" y="113" font-size="21" fill="#b7d5c7" text-anchor="start">上面から見る</text>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="700" viewBox="0 0 1128 700" role="img" aria-labelledby="title desc">
-<title id="title">4067　CD4067BM96　SOIC-24 のピン配置と配線例</title>
+<title id="title">4067　CD4067BF　CDIP-24 のピン配置と配線例</title>
 <desc id="desc">15 番　禁止入力をLに。13,14,11,10 番　DCBAを0、8、15と変える。1,9,23,16 番　共通端子と各経路の導通を比較</desc>
 <style>text{font-family:"BIZ UDPGothic","Yu Gothic UI","Noto Sans CJK JP",sans-serif;font-weight:600;font-variant-numeric:tabular-nums}</style>
 <rect x="0" y="0" width="1128" height="700" rx="18" fill="#104437"/>
@@ -8,8 +8,8 @@
 <circle cx="1106" cy="22" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <circle cx="1106" cy="678" r="8" fill="#10271e" stroke="#ffcd72" stroke-width="4"/>
 <text x="50" y="47" font-size="27" fill="#ffcd72" text-anchor="start">4067</text>
-<text x="225" y="46" font-size="25" fill="#f6faf4" text-anchor="start">TI(TexasInstruments)  CD4067BM96</text>
-<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">SOIC-24</text>
+<text x="225" y="47" font-size="27" fill="#f6faf4" text-anchor="start">TI(TexasInstruments)  CD4067BF</text>
+<text x="1080" y="46" font-size="24" fill="#87e4ed" text-anchor="end">CDIP-24</text>
 <rect x="28" y="76" width="560" height="574" rx="12" fill="#0a3028"/>
 <rect x="604" y="76" width="496" height="574" rx="12" fill="#0a3028"/>
 <text x="52" y="113" font-size="21" fill="#b7d5c7" text-anchor="start">上面から見る</text>
