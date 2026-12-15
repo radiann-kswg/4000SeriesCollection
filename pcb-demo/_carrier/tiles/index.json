@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "generator": "scripts/specimen_4030.py",
+  "tiles": [
+    {
+      "tile": "4030",
+      "parts": [
+        "4030"
+      ],
+      "package_pins": 14,
+      "category": "04_xor_xnor_gates",
+      "description": "Quad exclusive-OR gate",
+      "description_jp": "4回路XORゲート",
+      "board": "pcb-demo/_carrier/tiles/4030/4030_tile.kicad_pcb",
+      "schematic": "pcb-demo/_carrier/tiles/4030/4030_tile.kicad_sch",
+      "pinspec": [
+        "pcb-demo/_carrier/pinspec/4030.json"
+      ],
+      "power": {
+        "vcc_contact": 20,
+        "gnd_contact": 7
+      },
+      "assembled_refs": [
+        "C1",
+        "D3",
+        "D4",
+        "D16",
+        "D17",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R21",
+        "R22",
+        "R25",
+        "R26",
+        "R34",
+        "R35",
+        "R38",
+        "R39",
+        "SW1",
+        "SW2",
+        "SW5",
+        "SW6",
+        "SW14",
+        "SW15",
+        "SW18",
+        "SW19"
+      ],
+      "contacts": [
+        {
+          "contact": 1,
+          "pin": 1,
+          "name": "A1",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW1",
+          "series_resistor": "R21",
+          "pulldown_resistor": "R1"
+        },
+        {
+          "contact": 2,
+          "pin": 2,
+          "name": "B1",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW2",
+          "series_resistor": "R22",
+          "pulldown_resistor": "R2"
+        },
+        {
+          "contact": 3,
+          "pin": 3,
+          "name": "X1",
+          "dir": "output",
+          "attr": [],
+          "cell": "led",
+          "led": {
+            "ref": "D3",
+            "resistor": "R3",
+            "color": "white",
+            "lit_when": "H"
+          }
+        },
+        {
+          "contact": 4,
+          "pin": 4,
+          "name": "X2",
+          "dir": "output",
+          "attr": [],
+          "cell": "led",
+          "led": {
+            "ref": "D4",
+            "resistor": "R4",
+            "color": "white",
+            "lit_when": "H"
+          }
+        },
+        {
+          "contact": 5,
+          "pin": 5,
+          "name": "B2",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW5",
+          "series_resistor": "R25",
+          "pulldown_resistor": "R5"
+        },
+        {
+          "contact": 6,
+          "pin": 6,
+          "name": "A2",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW6",
+          "series_resistor": "R26",
+          "pulldown_resistor": "R6"
+        },
+        {
+          "contact": 7,
+          "pin": 7,
+          "name": "VSS",
+          "dir": "ground",
+          "attr": [],
+          "cell": "ground"
+        },
+        {
+          "contact": 8,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 9,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 10,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 11,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 12,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 13,
+          "pin": null,
+          "cell": "unused"
+        },
+        {
+          "contact": 14,
+          "pin": 8,
+          "name": "A3",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW14",
+          "series_resistor": "R34",
+          "pulldown_resistor": "R14"
+        },
+        {
+          "contact": 15,
+          "pin": 9,
+          "name": "B3",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW15",
+          "series_resistor": "R35",
+          "pulldown_resistor": "R15"
+        },
+        {
+          "contact": 16,
+          "pin": 10,
+          "name": "X3",
+          "dir": "output",
+          "attr": [],
+          "cell": "led",
+          "led": {
+            "ref": "D16",
+            "resistor": "R16",
+            "color": "white",
+            "lit_when": "H"
+          }
+        },
+        {
+          "contact": 17,
+          "pin": 11,
+          "name": "X4",
+          "dir": "output",
+          "attr": [],
+          "cell": "led",
+          "led": {
+            "ref": "D17",
+            "resistor": "R17",
+            "color": "white",
+            "lit_when": "H"
+          }
+        },
+        {
+          "contact": 18,
+          "pin": 12,
+          "name": "B4",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW18",
+          "series_resistor": "R38",
+          "pulldown_resistor": "R18"
+        },
+        {
+          "contact": 19,
+          "pin": 13,
+          "name": "A4",
+          "dir": "input",
+          "attr": [],
+          "cell": "switch",
+          "switch": "SW19",
+          "series_resistor": "R39",
+          "pulldown_resistor": "R19"
+        },
+        {
+          "contact": 20,
+          "pin": 14,
+          "name": "VDD",
+          "dir": "power",
+          "attr": [],
+          "cell": "power"
+        }
+      ],
+      "device": "TC4030BP",
+      "supply_v": 5,
+      "input_series_ohm": 220,
+      "pulldown_ohm": 15000,
+      "led_ohm": 15000
+    }
+  ]
+}
