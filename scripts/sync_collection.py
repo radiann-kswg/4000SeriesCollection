@@ -134,7 +134,7 @@ def pin_lines(pin, source, count):
             raise ValueError(f"{pn} 端子 {number} を確認")
         names[i] = (name, role)
     missing = sorted(set(range(1, count + 1)) - names.keys())
-    if missing != ([12] if pn == "4057" else []) or not 85 <= pin["confidence"] <= 100:
+    if missing or not 85 <= pin["confidence"] <= 100:
         raise ValueError(f"{pn} 端子の不足・信頼度を確認")
     variant = pin.get("variant", source["ExactPartNumber"])
     package = pin.get("package", source["Package"])
@@ -152,9 +152,6 @@ def pin_lines(pin, source, count):
         if "url" in pin:
             yield f"{pin['manufacturer']} {pin['document']}（{pin['checked']} 照合）。"
         yield pin["note"]
-    if missing:
-        yield ""
-        yield "12 番は図 9 から役割を確認できず保留。未接続とみなさない。"
     yield ""
     yield "<details>"
     yield "<summary>端子名と配線例を文字で読む</summary>"
