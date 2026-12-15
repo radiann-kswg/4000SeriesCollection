@@ -2,6 +2,7 @@
   {
     "PartNumber": "4000",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 3-input NOR gate plus inverter",
     "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
     "Rarity": "Rare",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4001",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Quad 2-input NOR gate",
     "Description_JP": "4回路2入力NORゲート",
     "Rarity": "Commons",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4002",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 4-input NOR gate",
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "Normal",
@@ -39,6 +42,7 @@
   {
     "PartNumber": "4006",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "18-stage static shift register (four sections of 4 and 5 stages)",
     "Description_JP": "18段スタティックシフトレジスタ（4段・5段の4区画）",
     "Rarity": "Abolition(R+)",
@@ -50,6 +54,7 @@
   {
     "PartNumber": "4007",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Dual complementary pair plus inverter",
     "Description_JP": "相補対トランジスタ2組＋インバータ1回路",
     "Rarity": "Normal",
@@ -61,6 +66,7 @@
   {
     "PartNumber": "4008",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit full adder with parallel carry out",
     "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
     "Rarity": "Normal+",
@@ -72,6 +78,7 @@
   {
     "PartNumber": "4009",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "Normal",
@@ -83,6 +90,7 @@
   {
     "PartNumber": "4010",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Normal",
@@ -94,6 +102,7 @@
   {
     "PartNumber": "4011",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Quad 2-input NAND gate",
     "Description_JP": "4回路2入力NANDゲート",
     "Rarity": "Commons",
@@ -105,6 +114,7 @@
   {
     "PartNumber": "4012",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Dual 4-input NAND gate",
     "Description_JP": "2回路4入力NANDゲート",
     "Rarity": "Normal",
@@ -116,6 +126,7 @@
   {
     "PartNumber": "4013",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Dual D-type flip-flop with set and reset",
     "Description_JP": "2回路Dフリップフロップ（セット・リセット付き）",
     "Rarity": "Commons",
@@ -127,6 +138,7 @@
   {
     "PartNumber": "4014",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "8-stage static shift register, synchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（同期パラレル/シリアル入力、シリアル出力）",
     "Rarity": "Normal",
@@ -138,6 +150,7 @@
   {
     "PartNumber": "4015",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "Dual 4-stage static shift register, serial input, parallel output",
     "Description_JP": "2回路4段スタティックシフトレジスタ（シリアル入力、パラレル出力）",
     "Rarity": "Normal",
@@ -153,6 +166,7 @@
   {
     "PartNumber": "4016",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Normal",
@@ -168,6 +182,7 @@
   {
     "PartNumber": "4017",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade (Johnson) counter with 10 decoded outputs",
     "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
     "Rarity": "Commons",
@@ -183,6 +198,7 @@
   {
     "PartNumber": "4018",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable divide-by-N counter (5-stage Johnson)",
     "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
     "Rarity": "Normal",
@@ -194,6 +210,7 @@
   {
     "PartNumber": "4019",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Quad AND/OR select gate",
     "Description_JP": "4回路AND/ORセレクトゲート",
     "Rarity": "Normal",
@@ -205,6 +222,7 @@
   {
     "PartNumber": "4020",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "14-stage binary ripple counter",
     "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "Commons",
@@ -220,6 +238,7 @@
   {
     "PartNumber": "4021",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "8-stage static shift register, asynchronous parallel or serial input, serial output",
     "Description_JP": "8段スタティックシフトレジスタ（非同期パラレル/シリアル入力、シリアル出力）",
     "Rarity": "Normal",
@@ -231,6 +250,7 @@
   {
     "PartNumber": "4022",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Octal (Johnson) counter with 8 decoded outputs",
     "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
     "Rarity": "Normal",
@@ -246,6 +266,7 @@
   {
     "PartNumber": "4023",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Triple 3-input NAND gate",
     "Description_JP": "3回路3入力NANDゲート",
     "Rarity": "Normal",
@@ -257,6 +278,7 @@
   {
     "PartNumber": "4024",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "7-stage binary ripple counter",
     "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "Normal",
@@ -272,6 +294,7 @@
   {
     "PartNumber": "4025",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Triple 3-input NOR gate",
     "Description_JP": "3回路3入力NORゲート",
     "Rarity": "Normal",
@@ -283,6 +306,7 @@
   {
     "PartNumber": "4026",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
     "Rarity": "Normal",
@@ -294,6 +318,7 @@
   {
     "PartNumber": "4027",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Dual J-K master-slave flip-flop with set and reset",
     "Description_JP": "2回路JKマスタスレーブフリップフロップ（セット・リセット付き）",
     "Rarity": "Normal",
@@ -305,6 +330,7 @@
   {
     "PartNumber": "4028",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-decimal decoder",
     "Description_JP": "BCD→10進デコーダ",
     "Rarity": "Normal",
@@ -320,6 +346,7 @@
   {
     "PartNumber": "4029",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable up/down counter, binary or BCD-decade",
     "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
     "Rarity": "Normal",
@@ -331,6 +358,7 @@
   {
     "PartNumber": "4030",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
     "Rarity": "Normal",
@@ -342,6 +370,7 @@
   {
     "PartNumber": "4031",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "64-stage static shift register",
     "Description_JP": "64段スタティックシフトレジスタ",
     "Rarity": "Normal",
@@ -353,6 +382,7 @@
   {
     "PartNumber": "4032",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "Triple serial adder, positive logic",
     "Description_JP": "3回路シリアル加算器（正論理）",
     "Rarity": "Rare",
@@ -364,6 +394,7 @@
   {
     "PartNumber": "4033",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
     "Rarity": "Normal+",
@@ -375,6 +406,7 @@
   {
     "PartNumber": "4034",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "8-stage bidirectional parallel/serial input/output bus register",
     "Description_JP": "8段双方向バスレジスタ（パラレル/シリアル入出力）",
     "Rarity": "Normal+",
@@ -386,6 +418,7 @@
   {
     "PartNumber": "4035",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "4-stage parallel-in/parallel-out shift register with J-K serial inputs and true/complement outputs",
     "Description_JP": "4段パラレル入出力シフトレジスタ（JKシリアル入力、正相/逆相出力）",
     "Rarity": "Normal",
@@ -397,6 +430,7 @@
   {
     "PartNumber": "4037",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Triple AND/OR bi-phase pair (split-phase coding and decoding)",
     "Description_JP": "3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用）",
     "Rarity": "Rare",
@@ -408,6 +442,7 @@
   {
     "PartNumber": "4038",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "Triple serial adder, negative logic",
     "Description_JP": "3回路シリアル加算器（負論理）",
     "Rarity": "Rare",
@@ -419,6 +454,7 @@
   {
     "PartNumber": "4040",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "12-stage binary ripple counter",
     "Description_JP": "12段2進リップルカウンタ",
     "Rarity": "Normal",
@@ -434,6 +470,7 @@
   {
     "PartNumber": "4041",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Quad true/complement buffer (unbuffered)",
     "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
     "Rarity": "Normal",
@@ -445,6 +482,7 @@
   {
     "PartNumber": "4042",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Quad clocked D latch",
     "Description_JP": "4回路クロック付きDラッチ",
     "Rarity": "Normal",
@@ -456,6 +494,7 @@
   {
     "PartNumber": "4043",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Quad NOR R/S latch with 3-state outputs",
     "Description_JP": "4回路NOR型RSラッチ（3状態出力）",
     "Rarity": "Normal",
@@ -467,6 +506,7 @@
   {
     "PartNumber": "4044",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Quad NAND R/S latch with 3-state outputs",
     "Description_JP": "4回路NAND型RSラッチ（3状態出力）",
     "Rarity": "Normal",
@@ -478,6 +518,7 @@
   {
     "PartNumber": "4045",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "21-stage counter with crystal oscillator",
     "Description_JP": "水晶発振回路付き21段カウンタ",
     "Rarity": "Normal",
@@ -489,6 +530,7 @@
   {
     "PartNumber": "4046",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Micropower phase-locked loop with VCO",
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "Commons",
@@ -504,6 +546,7 @@
   {
     "PartNumber": "4047",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Low-power monostable/astable multivibrator",
     "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
     "Rarity": "Commons",
@@ -515,6 +558,7 @@
   {
     "PartNumber": "4048",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Multifunction expandable 8-input gate, 3-state output",
     "Description_JP": "機能切替式の拡張可能8入力ゲート（3状態出力）",
     "Rarity": "Normal",
@@ -526,6 +570,7 @@
   {
     "PartNumber": "4049",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "Commons",
@@ -541,6 +586,7 @@
   {
     "PartNumber": "4050",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Commons",
@@ -556,6 +602,7 @@
   {
     "PartNumber": "4051",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Single 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -571,6 +618,7 @@
   {
     "PartNumber": "4052",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Differential 4-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -586,6 +634,7 @@
   {
     "PartNumber": "4053",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Triple 2-channel analog multiplexer/demultiplexer",
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -601,6 +650,7 @@
   {
     "PartNumber": "4054",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-segment liquid-crystal display driver with strobed latch",
     "Description_JP": "4セグメント液晶ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
@@ -612,6 +662,7 @@
   {
     "PartNumber": "4055",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment decoder/driver with display-frequency output",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（表示周波数出力付き）",
     "Rarity": "Abolition(R+)",
@@ -623,6 +674,7 @@
   {
     "PartNumber": "4056",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment decoder/driver with strobed latch",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
@@ -634,6 +686,7 @@
   {
     "PartNumber": "4057",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit arithmetic logic unit (LSI)",
     "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
     "Rarity": "ManiacRare(SSR)",
@@ -645,6 +698,7 @@
   {
     "PartNumber": "4059",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Programmable divide-by-N counter",
     "Description_JP": "プログラマブルN分周カウンタ",
     "Rarity": "Normal+",
@@ -660,6 +714,7 @@
   {
     "PartNumber": "4060",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "14-stage ripple-carry binary counter/divider with oscillator",
     "Description_JP": "発振回路付き14段2進リップルカウンタ",
     "Rarity": "Commons",
@@ -675,6 +730,7 @@
   {
     "PartNumber": "4061",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "256-word by 1-bit static RAM",
     "Description_JP": "256ワード×1ビットスタティックRAM",
     "Rarity": "ManiacRare(SSR)",
@@ -686,6 +742,7 @@
   {
     "PartNumber": "4062",
     "Category": "09_registers",
+    "isDIP": false,
     "Description": "200-stage dynamic shift register",
     "Description_JP": "200段ダイナミックシフトレジスタ",
     "Rarity": "ManiacRare(SSR)",
@@ -697,6 +754,7 @@
   {
     "PartNumber": "4063",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
@@ -708,6 +766,7 @@
   {
     "PartNumber": "4066",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Commons",
@@ -723,6 +782,7 @@
   {
     "PartNumber": "4067",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Single 16-channel analog multiplexer/demultiplexer",
     "Description_JP": "16チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
@@ -738,6 +798,7 @@
   {
     "PartNumber": "4068",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "8-input NAND/AND gate",
     "Description_JP": "8入力NAND/ANDゲート",
     "Rarity": "Normal",
@@ -749,6 +810,7 @@
   {
     "PartNumber": "4069",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverter (unbuffered)",
     "Description_JP": "6回路インバータ（アンバッファ）",
     "Rarity": "Commons",
@@ -760,6 +822,7 @@
   {
     "PartNumber": "4070",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
     "Rarity": "Commons",
@@ -771,6 +834,7 @@
   {
     "PartNumber": "4071",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Quad 2-input OR gate",
     "Description_JP": "4回路2入力ORゲート",
     "Rarity": "Commons",
@@ -782,6 +846,7 @@
   {
     "PartNumber": "4072",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 4-input OR gate",
     "Description_JP": "2回路4入力ORゲート",
     "Rarity": "Normal",
@@ -797,6 +862,7 @@
   {
     "PartNumber": "4073",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Triple 3-input AND gate",
     "Description_JP": "3回路3入力ANDゲート",
     "Rarity": "Normal",
@@ -808,6 +874,7 @@
   {
     "PartNumber": "4075",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Triple 3-input OR gate",
     "Description_JP": "3回路3入力ORゲート",
     "Rarity": "Normal",
@@ -823,6 +890,7 @@
   {
     "PartNumber": "4076",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "4-bit D-type register with 3-state outputs",
     "Description_JP": "4ビットDレジスタ（3状態出力）",
     "Rarity": "Normal",
@@ -834,6 +902,7 @@
   {
     "PartNumber": "4077",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-NOR gate",
     "Description_JP": "4回路XNORゲート",
     "Rarity": "Normal",
@@ -845,6 +914,7 @@
   {
     "PartNumber": "4078",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "8-input NOR/OR gate",
     "Description_JP": "8入力NOR/ORゲート",
     "Rarity": "Normal+",
@@ -860,6 +930,7 @@
   {
     "PartNumber": "4081",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Quad 2-input AND gate",
     "Description_JP": "4回路2入力ANDゲート",
     "Rarity": "Commons",
@@ -871,6 +942,7 @@
   {
     "PartNumber": "4082",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Dual 4-input AND gate",
     "Description_JP": "2回路4入力ANDゲート",
     "Rarity": "Normal",
@@ -882,6 +954,7 @@
   {
     "PartNumber": "4085",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Dual 2-wide 2-input AND-OR-Invert gate",
     "Description_JP": "2回路2ワイド2入力AND-OR-インバートゲート",
     "Rarity": "Normal",
@@ -893,6 +966,7 @@
   {
     "PartNumber": "4086",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Expandable 4-wide 2-input AND-OR-Invert gate",
     "Description_JP": "拡張可能4ワイド2入力AND-OR-インバートゲート",
     "Rarity": "Normal",
@@ -904,6 +978,7 @@
   {
     "PartNumber": "4089",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Binary rate multiplier",
     "Description_JP": "2進レートマルチプライヤ",
     "Rarity": "Normal",
@@ -915,6 +990,7 @@
   {
     "PartNumber": "4093",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Quad 2-input NAND Schmitt trigger",
     "Description_JP": "4回路2入力NANDシュミットトリガ",
     "Rarity": "Normal",
@@ -926,6 +1002,7 @@
   {
     "PartNumber": "4094",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "8-stage shift-and-store bus register with 3-state outputs",
     "Description_JP": "8段シフト＆ストアバスレジスタ（3状態出力）",
     "Rarity": "Commons",
@@ -941,6 +1018,7 @@
   {
     "PartNumber": "4095",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Gated J-K master-slave flip-flop with set and reset, non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K非反転入力）",
     "Rarity": "Rare",
@@ -952,6 +1030,7 @@
   {
     "PartNumber": "4096",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Gated J-K master-slave flip-flop with set and reset, inverting and non-inverting J and K inputs",
     "Description_JP": "ゲート付きJKマスタスレーブフリップフロップ（セット・リセット付き、J・K反転/非反転入力）",
     "Rarity": "Rare",
@@ -963,6 +1042,7 @@
   {
     "PartNumber": "4097",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Differential 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
@@ -974,6 +1054,7 @@
   {
     "PartNumber": "4098",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Dual retriggerable monostable multivibrator with reset",
     "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
     "Rarity": "Normal",
@@ -985,6 +1066,7 @@
   {
     "PartNumber": "4099",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
     "Rarity": "Normal",
@@ -996,6 +1078,7 @@
   {
     "PartNumber": "4500",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Industrial control unit (1-bit processor)",
     "Description_JP": "工業用制御ユニット（1ビットプロセッサ）",
     "Rarity": "Rare",
@@ -1007,6 +1090,7 @@
   {
     "PartNumber": "4502",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Strobed hex inverter/buffer with 3-state outputs",
     "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
     "Rarity": "Normal",
@@ -1018,6 +1102,7 @@
   {
     "PartNumber": "4503",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
     "Rarity": "Normal",
@@ -1029,6 +1114,7 @@
   {
     "PartNumber": "4504",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
     "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
     "Rarity": "Normal",
@@ -1040,6 +1126,7 @@
   {
     "PartNumber": "4508",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Dual 4-bit latch with 3-state outputs",
     "Description_JP": "2回路4ビットラッチ（3状態出力）",
     "Rarity": "Normal+",
@@ -1051,6 +1138,7 @@
   {
     "PartNumber": "4510",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable BCD up/down counter",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
     "Rarity": "Normal",
@@ -1062,6 +1150,7 @@
   {
     "PartNumber": "4511",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment latch/decoder/driver",
     "Description_JP": "BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Commons",
@@ -1073,6 +1162,7 @@
   {
     "PartNumber": "4512",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "8-channel data selector with 3-state output",
     "Description_JP": "8チャネルデータセレクタ（3状態出力）",
     "Rarity": "Normal",
@@ -1084,6 +1174,7 @@
   {
     "PartNumber": "4514",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-bit latch/4-to-16 line decoder, outputs high on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がH）",
     "Rarity": "Normal+",
@@ -1095,6 +1186,7 @@
   {
     "PartNumber": "4515",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-bit latch/4-to-16 line decoder, outputs low on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がL）",
     "Rarity": "Normal+",
@@ -1106,6 +1198,7 @@
   {
     "PartNumber": "4516",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable binary up/down counter",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
     "Rarity": "Normal",
@@ -1117,6 +1210,7 @@
   {
     "PartNumber": "4517",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "Dual 64-stage static shift register",
     "Description_JP": "2回路64段スタティックシフトレジスタ",
     "Rarity": "Normal",
@@ -1128,6 +1222,7 @@
   {
     "PartNumber": "4518",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Dual BCD up-counter",
     "Description_JP": "2回路BCDアップカウンタ",
     "Rarity": "Normal",
@@ -1139,6 +1234,7 @@
   {
     "PartNumber": "4520",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Dual binary up-counter",
     "Description_JP": "2回路2進アップカウンタ",
     "Rarity": "Normal",
@@ -1150,6 +1246,7 @@
   {
     "PartNumber": "4521",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "24-stage frequency divider with oscillator",
     "Description_JP": "発振回路付き24段分周器",
     "Rarity": "Normal",
@@ -1161,6 +1258,7 @@
   {
     "PartNumber": "4522",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Programmable BCD divide-by-N counter",
     "Description_JP": "プログラマブルBCD N分周カウンタ",
     "Rarity": "Normal+",
@@ -1172,6 +1270,7 @@
   {
     "PartNumber": "4527",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "BCD rate multiplier",
     "Description_JP": "BCDレートマルチプライヤ",
     "Rarity": "Normal",
@@ -1183,6 +1282,7 @@
   {
     "PartNumber": "4531",
     "Category": "11_error_detection_correction",
+    "isDIP": true,
     "Description": "12-bit parity tree",
     "Description_JP": "12ビットパリティツリー",
     "Rarity": "Rare",
@@ -1194,6 +1294,7 @@
   {
     "PartNumber": "4532",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "8-bit priority encoder",
     "Description_JP": "8ビットプライオリティエンコーダ",
     "Rarity": "Normal",
@@ -1205,6 +1306,7 @@
   {
     "PartNumber": "4536",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Programmable timer (24 ripple-binary stages)",
     "Description_JP": "プログラマブルタイマ（24段2進リップル）",
     "Rarity": "Normal",
@@ -1216,6 +1318,7 @@
   {
     "PartNumber": "4538",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Dual precision retriggerable/resettable monostable multivibrator",
     "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",
     "Rarity": "Normal",
@@ -1227,6 +1330,7 @@
   {
     "PartNumber": "4541",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Programmable timer with RC oscillator",
     "Description_JP": "プログラマブルタイマ（RC発振回路内蔵）",
     "Rarity": "Normal",
@@ -1238,6 +1342,7 @@
   {
     "PartNumber": "4543",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
     "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Normal",
@@ -1249,6 +1354,7 @@
   {
     "PartNumber": "4553",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
     "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
     "Rarity": "Rare",
@@ -1260,6 +1366,7 @@
   {
     "PartNumber": "4554",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "2-bit by 2-bit parallel binary multiplier",
     "Description_JP": "2ビット×2ビット並列2進乗算器",
     "Rarity": "Rare",
@@ -1271,6 +1378,7 @@
   {
     "PartNumber": "4555",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
     "Rarity": "Normal+",
@@ -1282,6 +1390,7 @@
   {
     "PartNumber": "4556",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs low on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がL）",
     "Rarity": "Normal",
@@ -1293,6 +1402,7 @@
   {
     "PartNumber": "4572",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
     "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
     "Rarity": "Normal+",
@@ -1304,6 +1414,7 @@
   {
     "PartNumber": "4580",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力）",
     "Rarity": "Rare",
@@ -1315,6 +1426,7 @@
   {
     "PartNumber": "4584",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Normal+",
@@ -1326,6 +1438,7 @@
   {
     "PartNumber": "4585",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
@@ -1337,6 +1450,7 @@
   {
     "PartNumber": "4724",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "8-bit addressable latch",
     "Description_JP": "8ビットアドレス指定ラッチ",
     "Rarity": "Normal",
@@ -1348,6 +1462,7 @@
   {
     "PartNumber": "40100",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "32-stage static left/right shift register",
     "Description_JP": "32段スタティック左右シフトレジスタ",
     "Rarity": "ManiacRare(SSR)",
@@ -1359,6 +1474,7 @@
   {
     "PartNumber": "40101",
     "Category": "11_error_detection_correction",
+    "isDIP": true,
     "Description": "9-bit parity generator/checker",
     "Description_JP": "9ビットパリティジェネレータ/チェッカ",
     "Rarity": "Rare",
@@ -1370,6 +1486,7 @@
   {
     "PartNumber": "40102",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
     "Rarity": "Normal",
@@ -1385,6 +1502,7 @@
   {
     "PartNumber": "40103",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "8-stage presettable synchronous down counter, 8-bit binary",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
     "Rarity": "Normal",
@@ -1400,6 +1518,7 @@
   {
     "PartNumber": "40104",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "4-bit bidirectional universal shift register with 3-state outputs",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ（3状態出力）",
     "Rarity": "Rare",
@@ -1415,6 +1534,7 @@
   {
     "PartNumber": "40105",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4-bit by 16-word FIFO register",
     "Description_JP": "4ビット×16ワードFIFOレジスタ",
     "Rarity": "Normal",
@@ -1430,6 +1550,7 @@
   {
     "PartNumber": "40106",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Commons",
@@ -1441,6 +1562,7 @@
   {
     "PartNumber": "40107",
     "Category": "02_nand_and_gates",
+    "isDIP": true,
     "Description": "Dual 2-input NAND buffer/driver with open-drain outputs",
     "Description_JP": "2回路2入力NANDバッファ/ドライバ（オープンドレイン出力）",
     "Rarity": "Normal",
@@ -1452,6 +1574,7 @@
   {
     "PartNumber": "40108",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs (3-STATE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力）",
     "Rarity": "Rare",
@@ -1463,6 +1586,7 @@
   {
     "PartNumber": "40109",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
     "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",
     "Rarity": "Normal",
@@ -1474,6 +1598,7 @@
   {
     "PartNumber": "40110",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade up/down counter with latch and 7-segment display driver",
     "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
     "Rarity": "Normal",
@@ -1485,6 +1610,7 @@
   {
     "PartNumber": "40117",
     "Category": "15_interfaces_links",
+    "isDIP": true,
     "Description": "Programmable dual 4-bit bus terminator",
     "Description_JP": "プログラマブル2回路4ビットバスターミネータ",
     "Rarity": "Normal+",
@@ -1496,6 +1622,7 @@
   {
     "PartNumber": "40147",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "10-line to 4-line BCD priority encoder",
     "Description_JP": "10→4ライン BCDプライオリティエンコーダ",
     "Rarity": "Normal",
@@ -1507,6 +1634,7 @@
   {
     "PartNumber": "40160",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
@@ -1518,6 +1646,7 @@
   {
     "PartNumber": "40161",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
@@ -1529,6 +1658,7 @@
   {
     "PartNumber": "40162",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
     "Rarity": "Rare",
@@ -1540,6 +1670,7 @@
   {
     "PartNumber": "40163",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
     "Rarity": "Rare",
@@ -1551,6 +1682,7 @@
   {
     "PartNumber": "40174",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Hex D-type flip-flop",
     "Description_JP": "6回路Dフリップフロップ",
     "Rarity": "Normal",
@@ -1562,6 +1694,7 @@
   {
     "PartNumber": "40175",
     "Category": "05_flipflops_latches",
+    "isDIP": true,
     "Description": "Quad D-type flip-flop",
     "Description_JP": "4回路Dフリップフロップ",
     "Rarity": "Normal",
@@ -1573,6 +1706,7 @@
   {
     "PartNumber": "40181",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit arithmetic logic unit",
     "Description_JP": "4ビット算術論理演算ユニット（ALU）",
     "Rarity": "Rare",
@@ -1584,6 +1718,7 @@
   {
     "PartNumber": "40182",
     "Category": "18_carry_generators",
+    "isDIP": true,
     "Description": "Look-ahead carry generator",
     "Description_JP": "桁上げ先見ジェネレータ",
     "Rarity": "Rare",
@@ -1595,6 +1730,7 @@
   {
     "PartNumber": "40192",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable BCD up/down counter, dual clock with reset",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",
@@ -1606,6 +1742,7 @@
   {
     "PartNumber": "40193",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable binary up/down counter, dual clock with reset",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",
@@ -1617,6 +1754,7 @@
   {
     "PartNumber": "40194",
     "Category": "09_registers",
+    "isDIP": true,
     "Description": "4-bit bidirectional universal shift register",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",
     "Rarity": "Normal+",
@@ -1628,6 +1766,7 @@
   {
     "PartNumber": "40208",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs (ENABLE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力）",
     "Rarity": "Rare",
@@ -1639,6 +1778,7 @@
   {
     "PartNumber": "40257",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Quad 2-line-to-1-line data selector/multiplexer with 3-state outputs",
     "Description_JP": "4回路2→1データセレクタ/マルチプレクサ（3状態出力）",
     "Rarity": "Normal",

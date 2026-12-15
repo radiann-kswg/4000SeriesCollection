@@ -2,6 +2,7 @@
   {
     "PartNumber": "4019",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Quad AND/OR select gate",
     "Description_JP": "4回路AND/ORセレクトゲート",
     "Rarity": "Normal",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4051",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Single 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -28,6 +30,7 @@
   {
     "PartNumber": "4052",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Differential 4-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動4チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -43,6 +46,7 @@
   {
     "PartNumber": "4053",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Triple 2-channel analog multiplexer/demultiplexer",
     "Description_JP": "3回路2チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Commons",
@@ -58,6 +62,7 @@
   {
     "PartNumber": "4067",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Single 16-channel analog multiplexer/demultiplexer",
     "Description_JP": "16チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
@@ -73,6 +78,7 @@
   {
     "PartNumber": "4097",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Differential 8-channel analog multiplexer/demultiplexer",
     "Description_JP": "差動8チャネルアナログマルチプレクサ/デマルチプレクサ",
     "Rarity": "Normal+",
@@ -84,6 +90,7 @@
   {
     "PartNumber": "4512",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "8-channel data selector with 3-state output",
     "Description_JP": "8チャネルデータセレクタ（3状態出力）",
     "Rarity": "Normal",
@@ -95,6 +102,7 @@
   {
     "PartNumber": "40257",
     "Category": "07_data_selectors_mux_demux",
+    "isDIP": true,
     "Description": "Quad 2-line-to-1-line data selector/multiplexer with 3-state outputs",
     "Description_JP": "4回路2→1データセレクタ/マルチプレクサ（3状態出力）",
     "Rarity": "Normal",

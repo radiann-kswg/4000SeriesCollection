@@ -23,6 +23,36 @@ class CollectionTest(unittest.TestCase):
         self.assertTrue(check(self.items[:2][::-1]))
         self.assertTrue(check(self.items[:1] * 2))
 
+    def test_dip(self):
+        item = {"PartNumber": "4011"}
+        self.assertEqual(check([item]), [])
+        for value in (True, None, False):
+            self.assertEqual(check([dict(item, isDIP=value)]), [])
+        for value in (0, 1, "false", "null", []):
+            self.assertTrue(check([dict(item, isDIP=value)]))
+
+        rows = {i["PartNumber"]: i for i in self.items}
+        self.assertIs(rows["4062"]["isDIP"], False)
+        self.assertIs(rows["4067"]["isDIP"], True)
+        for pin in json.loads((ROOT / "docs/design/pinouts.json").read_text(encoding="utf-8")):
+            pn = pin["part"]
+            package = pin.get("package", self.sources[pn][0]["Package"])
+            if "DIP-" in package:
+                self.assertIs(rows[pn]["isDIP"], True, pn)
+
+    def test_local_acquisition_dip(self):
+        path = ROOT / "getstarting/4000_series_ic_collection_acquisition_history.json"
+        if not path.exists():
+            self.skipTest("入手履歴なし")
+        catalog = {i["PartNumber"]: i for i in self.items}
+        missing = object()
+        for row in json.loads(path.read_text(encoding="utf-8")):
+            if row.get("isDIP") is not None:
+                self.assertIsInstance(row["isDIP"], bool)
+            if row["PartNumber"] in catalog:
+                self.assertIs(row.get("isDIP", missing),
+                              catalog[row["PartNumber"]].get("isDIP", missing))
+
     def test_local_plans_are_disjoint_subsets(self):
         allowed = {f"4000_series_ic_purchase_{suffix}.json": values
                    for suffix, values in PLAN_RARITIES.items()}

@@ -2,6 +2,7 @@
   {
     "PartNumber": "4007",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Dual complementary pair plus inverter",
     "Description_JP": "相補対トランジスタ2組＋インバータ1回路",
     "Rarity": "Normal",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4037",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Triple AND/OR bi-phase pair (split-phase coding and decoding)",
     "Description_JP": "3回路AND/ORバイフェーズ対（スプリットフェーズ符号化・復号用）",
     "Rarity": "Rare",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4048",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Multifunction expandable 8-input gate, 3-state output",
     "Description_JP": "機能切替式の拡張可能8入力ゲート（3状態出力）",
     "Rarity": "Normal",
@@ -35,6 +38,7 @@
   {
     "PartNumber": "4500",
     "Category": "99_other",
+    "isDIP": true,
     "Description": "Industrial control unit (1-bit processor)",
     "Description_JP": "工業用制御ユニット（1ビットプロセッサ）",
     "Rarity": "Rare",

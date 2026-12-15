@@ -2,6 +2,7 @@
   {
     "PartNumber": "4030",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
     "Rarity": "Normal",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4070",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-OR gate",
     "Description_JP": "4回路XORゲート",
     "Rarity": "Commons",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4077",
     "Category": "04_xor_xnor_gates",
+    "isDIP": true,
     "Description": "Quad exclusive-NOR gate",
     "Description_JP": "4回路XNORゲート",
     "Rarity": "Normal",

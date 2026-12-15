@@ -2,6 +2,7 @@
   {
     "PartNumber": "4016",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Normal",
@@ -17,6 +18,7 @@
   {
     "PartNumber": "4046",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Micropower phase-locked loop with VCO",
     "Description_JP": "低消費電力PLL（VCO内蔵）",
     "Rarity": "Commons",
@@ -32,6 +34,7 @@
   {
     "PartNumber": "4047",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Low-power monostable/astable multivibrator",
     "Description_JP": "低消費電力単安定/無安定マルチバイブレータ",
     "Rarity": "Commons",
@@ -43,6 +46,7 @@
   {
     "PartNumber": "4066",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Quad bilateral analog switch",
     "Description_JP": "4回路双方向アナログスイッチ",
     "Rarity": "Commons",
@@ -58,6 +62,7 @@
   {
     "PartNumber": "4098",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Dual retriggerable monostable multivibrator with reset",
     "Description_JP": "2回路再トリガ可能単安定マルチバイブレータ（リセット付き）",
     "Rarity": "Normal",
@@ -69,6 +74,7 @@
   {
     "PartNumber": "4538",
     "Category": "16_analog_mixed_signal",
+    "isDIP": true,
     "Description": "Dual precision retriggerable/resettable monostable multivibrator",
     "Description_JP": "2回路高精度単安定マルチバイブレータ（再トリガ・リセット可）",
     "Rarity": "Normal",

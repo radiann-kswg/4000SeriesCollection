@@ -2,6 +2,7 @@
   {
     "PartNumber": "4061",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "256-word by 1-bit static RAM",
     "Description_JP": "256ワード×1ビットスタティックRAM",
     "Rarity": "ManiacRare(SSR)",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4580",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力）",
     "Rarity": "Rare",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "40105",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4-bit by 16-word FIFO register",
     "Description_JP": "4ビット×16ワードFIFOレジスタ",
     "Rarity": "Normal",
@@ -39,6 +42,7 @@
   {
     "PartNumber": "40108",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs (3-STATE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、3-STATE A/B 制御入力）",
     "Rarity": "Rare",
@@ -50,6 +54,7 @@
   {
     "PartNumber": "40208",
     "Category": "12_memory_storage",
+    "isDIP": true,
     "Description": "4 x 4 multiport register with 3-state outputs (ENABLE A/B control inputs)",
     "Description_JP": "4×4マルチポートレジスタ（3状態出力、ENABLE A/B 制御入力）",
     "Rarity": "Rare",

@@ -2,6 +2,7 @@
   {
     "PartNumber": "4089",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Binary rate multiplier",
     "Description_JP": "2進レートマルチプライヤ",
     "Rarity": "Normal",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4527",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "BCD rate multiplier",
     "Description_JP": "BCDレートマルチプライヤ",
     "Rarity": "Normal",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4536",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Programmable timer (24 ripple-binary stages)",
     "Description_JP": "プログラマブルタイマ（24段2進リップル）",
     "Rarity": "Normal",
@@ -35,6 +38,7 @@
   {
     "PartNumber": "4541",
     "Category": "14_system_controllers_timing",
+    "isDIP": true,
     "Description": "Programmable timer with RC oscillator",
     "Description_JP": "プログラマブルタイマ（RC発振回路内蔵）",
     "Rarity": "Normal",

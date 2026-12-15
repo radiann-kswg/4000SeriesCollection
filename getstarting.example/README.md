@@ -11,4 +11,6 @@
 | `4000_series_ic_purchase_wishlist_very_nerd.json` | ウィッシュリスト（ManiacRare(SSR) / VeryNerd(UR)） |
 | `4000_series_ic_purchase_wishlist_legendary_nerd.json` | LU 専用ウィッシュリスト（LegendaryNerd(LU)）。該当なしの場合は空配列 `[]` |
 
+入手履歴の `isDIP` は[マスター](../overview/4000_series_ic_overview.json)の同じ汎用型番の値を写す。`null` は QUIP 等のみを表し、外形が未確認ならキーを省略する。[値の定義](../README.md#詳しく)を参照。
+
 購入計画とウィッシュリストは、マスターから該当するレア度の要素を写したもの。要素の追加と削除は持ち主が行う。

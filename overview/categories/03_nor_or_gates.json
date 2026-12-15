@@ -2,6 +2,7 @@
   {
     "PartNumber": "4000",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 3-input NOR gate plus inverter",
     "Description_JP": "2回路3入力NORゲート＋インバータ1回路",
     "Rarity": "Rare",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4001",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Quad 2-input NOR gate",
     "Description_JP": "4回路2入力NORゲート",
     "Rarity": "Commons",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4002",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 4-input NOR gate",
     "Description_JP": "2回路4入力NORゲート",
     "Rarity": "Normal",
@@ -39,6 +42,7 @@
   {
     "PartNumber": "4025",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Triple 3-input NOR gate",
     "Description_JP": "3回路3入力NORゲート",
     "Rarity": "Normal",
@@ -50,6 +54,7 @@
   {
     "PartNumber": "4071",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Quad 2-input OR gate",
     "Description_JP": "4回路2入力ORゲート",
     "Rarity": "Commons",
@@ -61,6 +66,7 @@
   {
     "PartNumber": "4072",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Dual 4-input OR gate",
     "Description_JP": "2回路4入力ORゲート",
     "Rarity": "Normal",
@@ -76,6 +82,7 @@
   {
     "PartNumber": "4075",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "Triple 3-input OR gate",
     "Description_JP": "3回路3入力ORゲート",
     "Rarity": "Normal",
@@ -91,6 +98,7 @@
   {
     "PartNumber": "4078",
     "Category": "03_nor_or_gates",
+    "isDIP": true,
     "Description": "8-input NOR/OR gate",
     "Description_JP": "8入力NOR/ORゲート",
     "Rarity": "Normal+",

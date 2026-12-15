@@ -2,6 +2,7 @@
   {
     "PartNumber": "40182",
     "Category": "18_carry_generators",
+    "isDIP": true,
     "Description": "Look-ahead carry generator",
     "Description_JP": "桁上げ先見ジェネレータ",
     "Rarity": "Rare",

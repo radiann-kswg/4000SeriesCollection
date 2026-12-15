@@ -2,6 +2,7 @@
   {
     "PartNumber": "4009",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "Normal",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4010",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Normal",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4041",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Quad true/complement buffer (unbuffered)",
     "Description_JP": "4回路正相/逆相出力バッファ（アンバッファ）",
     "Rarity": "Normal",
@@ -35,6 +38,7 @@
   {
     "PartNumber": "4049",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverting buffer/converter (unbuffered)",
     "Description_JP": "6回路反転バッファ/レベル変換（アンバッファ）",
     "Rarity": "Commons",
@@ -50,6 +54,7 @@
   {
     "PartNumber": "4050",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer/converter",
     "Description_JP": "6回路非反転バッファ/レベル変換",
     "Rarity": "Commons",
@@ -65,6 +70,7 @@
   {
     "PartNumber": "4069",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex inverter (unbuffered)",
     "Description_JP": "6回路インバータ（アンバッファ）",
     "Rarity": "Commons",
@@ -76,6 +82,7 @@
   {
     "PartNumber": "4502",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Strobed hex inverter/buffer with 3-state outputs",
     "Description_JP": "ストローブ付き6回路インバータ/バッファ（3状態出力）",
     "Rarity": "Normal",
@@ -87,6 +94,7 @@
   {
     "PartNumber": "4503",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex non-inverting buffer with 3-state outputs",
     "Description_JP": "6回路非反転バッファ（3状態出力）",
     "Rarity": "Normal",
@@ -98,6 +106,7 @@
   {
     "PartNumber": "4504",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex voltage level shifter (TTL-to-CMOS or CMOS-to-CMOS)",
     "Description_JP": "6回路電圧レベル変換（TTL→CMOS、CMOS→CMOS）",
     "Rarity": "Normal",
@@ -109,6 +118,7 @@
   {
     "PartNumber": "4572",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex gate: four inverters, one 2-input NOR and one 2-input NAND",
     "Description_JP": "6回路ゲート（インバータ4・2入力NOR1・2入力NAND1）",
     "Rarity": "Normal+",
@@ -120,6 +130,7 @@
   {
     "PartNumber": "4584",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Normal+",
@@ -131,6 +142,7 @@
   {
     "PartNumber": "40106",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Hex Schmitt-trigger inverter",
     "Description_JP": "6回路シュミットトリガインバータ",
     "Rarity": "Commons",
@@ -142,6 +154,7 @@
   {
     "PartNumber": "40109",
     "Category": "01_buffers_inverters",
+    "isDIP": true,
     "Description": "Quad low-to-high voltage level shifter with 3-state outputs",
     "Description_JP": "4回路低→高電圧レベル変換（3状態出力）",
     "Rarity": "Normal",

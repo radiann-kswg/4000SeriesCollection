@@ -2,6 +2,7 @@
   {
     "PartNumber": "4531",
     "Category": "11_error_detection_correction",
+    "isDIP": true,
     "Description": "12-bit parity tree",
     "Description_JP": "12ビットパリティツリー",
     "Rarity": "Rare",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "40101",
     "Category": "11_error_detection_correction",
+    "isDIP": true,
     "Description": "9-bit parity generator/checker",
     "Description_JP": "9ビットパリティジェネレータ/チェッカ",
     "Rarity": "Rare",

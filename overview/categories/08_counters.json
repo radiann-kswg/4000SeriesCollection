@@ -2,6 +2,7 @@
   {
     "PartNumber": "4017",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade (Johnson) counter with 10 decoded outputs",
     "Description_JP": "10進ジョンソンカウンタ（10本のデコード出力）",
     "Rarity": "Commons",
@@ -17,6 +18,7 @@
   {
     "PartNumber": "4018",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable divide-by-N counter (5-stage Johnson)",
     "Description_JP": "プリセット付きN分周カウンタ（5段ジョンソン）",
     "Rarity": "Normal",
@@ -28,6 +30,7 @@
   {
     "PartNumber": "4020",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "14-stage binary ripple counter",
     "Description_JP": "14段2進リップルカウンタ",
     "Rarity": "Commons",
@@ -43,6 +46,7 @@
   {
     "PartNumber": "4022",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Octal (Johnson) counter with 8 decoded outputs",
     "Description_JP": "8進ジョンソンカウンタ（8本のデコード出力）",
     "Rarity": "Normal",
@@ -58,6 +62,7 @@
   {
     "PartNumber": "4024",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "7-stage binary ripple counter",
     "Description_JP": "7段2進リップルカウンタ",
     "Rarity": "Normal",
@@ -73,6 +78,7 @@
   {
     "PartNumber": "4026",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade counter/divider with decoded 7-segment outputs and display enable",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、表示イネーブル付き）",
     "Rarity": "Normal",
@@ -84,6 +90,7 @@
   {
     "PartNumber": "4029",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable up/down counter, binary or BCD-decade",
     "Description_JP": "プリセット付きアップ/ダウンカウンタ（2進/BCD切替）",
     "Rarity": "Normal",
@@ -95,6 +102,7 @@
   {
     "PartNumber": "4033",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade counter/divider with decoded 7-segment outputs and ripple blanking",
     "Description_JP": "10進カウンタ（7セグメントデコード出力、ゼロ消去付き）",
     "Rarity": "Normal+",
@@ -106,6 +114,7 @@
   {
     "PartNumber": "4040",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "12-stage binary ripple counter",
     "Description_JP": "12段2進リップルカウンタ",
     "Rarity": "Normal",
@@ -121,6 +130,7 @@
   {
     "PartNumber": "4045",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "21-stage counter with crystal oscillator",
     "Description_JP": "水晶発振回路付き21段カウンタ",
     "Rarity": "Normal",
@@ -132,6 +142,7 @@
   {
     "PartNumber": "4059",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Programmable divide-by-N counter",
     "Description_JP": "プログラマブルN分周カウンタ",
     "Rarity": "Normal+",
@@ -147,6 +158,7 @@
   {
     "PartNumber": "4060",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "14-stage ripple-carry binary counter/divider with oscillator",
     "Description_JP": "発振回路付き14段2進リップルカウンタ",
     "Rarity": "Commons",
@@ -162,6 +174,7 @@
   {
     "PartNumber": "4510",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable BCD up/down counter",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ",
     "Rarity": "Normal",
@@ -173,6 +186,7 @@
   {
     "PartNumber": "4516",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable binary up/down counter",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ",
     "Rarity": "Normal",
@@ -184,6 +198,7 @@
   {
     "PartNumber": "4518",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Dual BCD up-counter",
     "Description_JP": "2回路BCDアップカウンタ",
     "Rarity": "Normal",
@@ -195,6 +210,7 @@
   {
     "PartNumber": "4520",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Dual binary up-counter",
     "Description_JP": "2回路2進アップカウンタ",
     "Rarity": "Normal",
@@ -206,6 +222,7 @@
   {
     "PartNumber": "4521",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "24-stage frequency divider with oscillator",
     "Description_JP": "発振回路付き24段分周器",
     "Rarity": "Normal",
@@ -217,6 +234,7 @@
   {
     "PartNumber": "4522",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Programmable BCD divide-by-N counter",
     "Description_JP": "プログラマブルBCD N分周カウンタ",
     "Rarity": "Normal+",
@@ -228,6 +246,7 @@
   {
     "PartNumber": "4553",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Three-digit BCD counter with output latches and multiplexed outputs",
     "Description_JP": "3桁BCDカウンタ（出力ラッチ、時分割多重出力）",
     "Rarity": "Rare",
@@ -239,6 +258,7 @@
   {
     "PartNumber": "40102",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "8-stage presettable synchronous down counter, 2-decade BCD",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（2桁BCD）",
     "Rarity": "Normal",
@@ -254,6 +274,7 @@
   {
     "PartNumber": "40103",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "8-stage presettable synchronous down counter, 8-bit binary",
     "Description_JP": "8段プリセット付き同期ダウンカウンタ（8ビット2進）",
     "Rarity": "Normal",
@@ -269,6 +290,7 @@
   {
     "PartNumber": "40110",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Decade up/down counter with latch and 7-segment display driver",
     "Description_JP": "10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き）",
     "Rarity": "Normal",
@@ -280,6 +302,7 @@
   {
     "PartNumber": "40160",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit decade counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
@@ -291,6 +314,7 @@
   {
     "PartNumber": "40161",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit binary counter, asynchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（非同期クリア）",
     "Rarity": "Normal+",
@@ -302,6 +326,7 @@
   {
     "PartNumber": "40162",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit decade counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット10進カウンタ（同期クリア）",
     "Rarity": "Rare",
@@ -313,6 +338,7 @@
   {
     "PartNumber": "40163",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Synchronous programmable 4-bit binary counter, synchronous clear",
     "Description_JP": "同期プログラマブル4ビット2進カウンタ（同期クリア）",
     "Rarity": "Rare",
@@ -324,6 +350,7 @@
   {
     "PartNumber": "40192",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable BCD up/down counter, dual clock with reset",
     "Description_JP": "プリセット付きBCDアップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",
@@ -335,6 +362,7 @@
   {
     "PartNumber": "40193",
     "Category": "08_counters",
+    "isDIP": true,
     "Description": "Presettable binary up/down counter, dual clock with reset",
     "Description_JP": "プリセット付き2進アップ/ダウンカウンタ（デュアルクロック、リセット付き）",
     "Rarity": "Normal",

@@ -2,6 +2,7 @@
   {
     "PartNumber": "4008",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit full adder with parallel carry out",
     "Description_JP": "4ビット全加算器（桁上げ先見出力付き）",
     "Rarity": "Normal+",
@@ -13,6 +14,7 @@
   {
     "PartNumber": "4032",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "Triple serial adder, positive logic",
     "Description_JP": "3回路シリアル加算器（正論理）",
     "Rarity": "Rare",
@@ -24,6 +26,7 @@
   {
     "PartNumber": "4038",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "Triple serial adder, negative logic",
     "Description_JP": "3回路シリアル加算器（負論理）",
     "Rarity": "Rare",
@@ -35,6 +38,7 @@
   {
     "PartNumber": "4057",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit arithmetic logic unit (LSI)",
     "Description_JP": "4ビット算術論理演算ユニット（ALU、LSI）",
     "Rarity": "ManiacRare(SSR)",
@@ -46,6 +50,7 @@
   {
     "PartNumber": "4063",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
@@ -57,6 +62,7 @@
   {
     "PartNumber": "4554",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "2-bit by 2-bit parallel binary multiplier",
     "Description_JP": "2ビット×2ビット並列2進乗算器",
     "Rarity": "Rare",
@@ -68,6 +74,7 @@
   {
     "PartNumber": "4585",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit magnitude comparator",
     "Description_JP": "4ビット大小比較器",
     "Rarity": "Normal",
@@ -79,6 +86,7 @@
   {
     "PartNumber": "40181",
     "Category": "10_arithmetic",
+    "isDIP": true,
     "Description": "4-bit arithmetic logic unit",
     "Description_JP": "4ビット算術論理演算ユニット（ALU）",
     "Rarity": "Rare",

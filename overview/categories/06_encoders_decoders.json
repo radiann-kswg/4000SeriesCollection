@@ -2,6 +2,7 @@
   {
     "PartNumber": "4028",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-decimal decoder",
     "Description_JP": "BCD→10進デコーダ",
     "Rarity": "Normal",
@@ -17,6 +18,7 @@
   {
     "PartNumber": "4054",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-segment liquid-crystal display driver with strobed latch",
     "Description_JP": "4セグメント液晶ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
@@ -28,6 +30,7 @@
   {
     "PartNumber": "4055",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment decoder/driver with display-frequency output",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（表示周波数出力付き）",
     "Rarity": "Abolition(R+)",
@@ -39,6 +42,7 @@
   {
     "PartNumber": "4056",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment decoder/driver with strobed latch",
     "Description_JP": "BCD→7セグメントデコーダ/ドライバ（ストローブ付きラッチ）",
     "Rarity": "Normal",
@@ -50,6 +54,7 @@
   {
     "PartNumber": "4511",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment latch/decoder/driver",
     "Description_JP": "BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Commons",
@@ -61,6 +66,7 @@
   {
     "PartNumber": "4514",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-bit latch/4-to-16 line decoder, outputs high on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がH）",
     "Rarity": "Normal+",
@@ -72,6 +78,7 @@
   {
     "PartNumber": "4515",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "4-bit latch/4-to-16 line decoder, outputs low on select",
     "Description_JP": "4ビットラッチ付き4→16デコーダ（選択出力がL）",
     "Rarity": "Normal+",
@@ -83,6 +90,7 @@
   {
     "PartNumber": "4532",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "8-bit priority encoder",
     "Description_JP": "8ビットプライオリティエンコーダ",
     "Rarity": "Normal",
@@ -94,6 +102,7 @@
   {
     "PartNumber": "4543",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "BCD-to-7-segment latch/decoder/driver for liquid-crystal displays",
     "Description_JP": "液晶用BCD→7セグメントラッチ/デコーダ/ドライバ",
     "Rarity": "Normal",
@@ -105,6 +114,7 @@
   {
     "PartNumber": "4555",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs high on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がH）",
     "Rarity": "Normal+",
@@ -116,6 +126,7 @@
   {
     "PartNumber": "4556",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "Dual binary 1-of-4 decoder/demultiplexer, outputs low on select",
     "Description_JP": "2回路2→4デコーダ/デマルチプレクサ（選択出力がL）",
     "Rarity": "Normal",
@@ -127,6 +138,7 @@
   {
     "PartNumber": "40147",
     "Category": "06_encoders_decoders",
+    "isDIP": true,
     "Description": "10-line to 4-line BCD priority encoder",
     "Description_JP": "10→4ライン BCDプライオリティエンコーダ",
     "Rarity": "Normal",
