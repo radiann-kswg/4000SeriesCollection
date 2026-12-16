@@ -5,7 +5,7 @@
     "isDIP": true,
     "Description": "Programmable dual 4-bit bus terminator",
     "Description_JP": "プログラマブル2回路4ビットバスターミネータ",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 2,
     "Pins": 14,
     "WikipediaCategory": "",

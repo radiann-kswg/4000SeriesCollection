@@ -101,7 +101,7 @@
     "isDIP": true,
     "Description": "8-input NOR/OR gate",
     "Description_JP": "8入力NOR/ORゲート",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 14,
     "WikipediaCategory": "Logic gates",

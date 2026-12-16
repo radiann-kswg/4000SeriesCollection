@@ -173,7 +173,7 @@
     "isDIP": true,
     "Description": "4-bit bidirectional universal shift register",
     "Description_JP": "4ビット双方向ユニバーサルシフトレジスタ",
-    "Rarity": "Normal+",
+    "Rarity": "Normal",
     "Units": 1,
     "Pins": 16,
     "WikipediaCategory": "Shift registers",
