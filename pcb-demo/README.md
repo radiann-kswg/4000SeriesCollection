@@ -4,7 +4,7 @@
 
 [型番別の確認先](index.md)から出典を引ける。配線済みの試作設計は [4030 単体タイル](_carrier/README.md) と [機械可読一覧](_carrier/tiles/index.json) にある。未通電・発注保留。
 
-![4011を例に、実型番から資料と配線を確認し展示基板を準備する](../docs/design/collection.svg)
+![展示基板の準備の順。4011 を例に、照合の記録、雛形の複製、部品と配線の照合、一時コピーでの ERC・DRC と記録。発注は所有者が別に決める](../docs/design/images/pcb_demo_flow.png)
 
 ## KiCad の雛形
 
