@@ -34,6 +34,14 @@
 
 74 系のバス駆動の比較図は [7400 系の図の読み方](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/design/usage.md)にある。
 
+## 動作例と構造を読み比べる
+
+動作例は端子に出る変化、[4000SeriesStructure](../../structures/README.md) の構造は信号の通り道を書く。同じ動作を二つの入口から読むと、選択入力の組がどの経路を閉じるのか、禁止入力がどこに効くのかを結び付けられる。
+
+[![4051 の読み比べ。左は使用例（INH と CBA の組で共通端子が CH0、CH5、開放）と主な端子、中央は機能モデル（8 本から 1 本を選ぶ双方向スイッチ）、右は 4000SeriesStructure の parts/4051.md と双方向スイッチの構造。下に読む順と、禁止は選択と別の入口という注意](images/reading_compare_4051.png)](../../usage/parts/4051/4051.md)
+
+左の使用例で CBA と INH の組の行き先を見て、右の構造（[parts/4051.md](../../structures/parts/4051.md)）で閉じる 1 本と禁止の経路をたどり、最後に資料で電源の範囲とオン抵抗の条件を読む。中央の機能モデルは論理の見取り図で、チップ内の配置や配線ではない。74 系の例（74x54）は [7400 系の図の読み方](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/design/usage.md)にある。
+
 ## 記号の読み方
 
 | 表記 | 読み方 |
