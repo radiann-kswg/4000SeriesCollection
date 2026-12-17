@@ -191,7 +191,7 @@ def outputs(items, sources, base=ROOT):
              "[4008](parts/4008/4008.md) のように動作例と端子図で外形が違う場合は、"
              "端子図の実型番と資料を先に確かめる。[4062](parts/4062/4062.md) は DIP・QUIP の図を掲載していない。", "",
              "レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と"
-             "[残り112件](../work-in-progress/2026-12-12_rarity.md)を参照。", ""]
+             "[残り112件](../work-in-progress/2026-12-12_rarity.md) · [供給状況による再評価](../work-in-progress/2026-12-16_rarity-lifecycle.md)を参照。", ""]
     pcb = ["# 展示基板の準備", "", "[設計手順と雛形](README.md) · [全型番](../usage/index.md)", "",
            "機能を照合した型番から、配線の確認先と出典のパッケージを引ける。設計・製造の可否は未判定。", "",
            "| 型番 | 機能 | 出典にあるパッケージ |", "|---|---|---|"]

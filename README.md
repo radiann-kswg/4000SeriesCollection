@@ -9,7 +9,7 @@
 | 目的 | 入口 |
 |---|---|
 | 型番や機能で探す | [型番別ページの一覧](usage/index.md) · [分類別 JSON](overview/categories/) · [マスター](overview/4000_series_ic_overview.json) |
-| レア度の根拠を見る | [ゲート類 28 件](work-in-progress/2026-12-12_gates_rarity.md) · [残り 112 件](work-in-progress/2026-12-12_rarity.md) |
+| レア度の根拠を見る | [ゲート類 28 件](work-in-progress/2026-12-12_gates_rarity.md) · [残り 112 件](work-in-progress/2026-12-12_rarity.md) · [供給状況による再評価](work-in-progress/2026-12-16_rarity-lifecycle.md) |
 | 実型番から資料を探す | [収集状況](datasheets/4000_series_ic_datasheet_collection_status.json) · [出典・版・SHA-256](datasheets/datasheet_sources.json) |
 | 動作条件を原本で確かめる | [4011 の入力電圧と伝搬遅延](usage/parts/4011/4011.md) · [4053 のオン抵抗と端子表の注意点](usage/parts/4053/4053.md) · [40104 のセットアップ時間](usage/parts/40104/40104.md) |
 | 配線を確認する | [照合記録の雛形](usage/checklist.md) · [4011 の例](usage/parts/4011/4011.md) |

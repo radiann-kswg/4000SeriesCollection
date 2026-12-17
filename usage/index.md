@@ -10,7 +10,7 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 
 [4051](parts/4051/4051.md) ではチャネル番号と物理端子番号を区別する。[4008](parts/4008/4008.md) のように動作例と端子図で外形が違う場合は、端子図の実型番と資料を先に確かめる。[4062](parts/4062/4062.md) は DIP・QUIP の図を掲載していない。
 
-レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と[残り112件](../work-in-progress/2026-12-12_rarity.md)を参照。
+レア度の根拠は[ゲート28件](../work-in-progress/2026-12-12_gates_rarity.md)と[残り112件](../work-in-progress/2026-12-12_rarity.md) · [供給状況による再評価](../work-in-progress/2026-12-16_rarity-lifecycle.md)を参照。
 
 [図の読み方](../docs/design/usage.md) · [4511 で表示を保持する](parts/4511/verification.md)
 
@@ -61,7 +61,7 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 | [4071](parts/4071/4071.md) · [動作例](parts/4071/verification.md) | 4回路2入力ORゲート | Commons | 1 |
 | [4072](parts/4072/4072.md) · [動作例](parts/4072/verification.md) | 2回路4入力ORゲート | Normal | 1 |
 | [4075](parts/4075/4075.md) · [動作例](parts/4075/verification.md) | 3回路3入力ORゲート | Normal | 1 |
-| [4078](parts/4078/4078.md) · [動作例](parts/4078/verification.md) | 8入力NOR/ORゲート | Normal+ | 1 |
+| [4078](parts/4078/4078.md) · [動作例](parts/4078/verification.md) | 8入力NOR/ORゲート | Normal | 1 |
 
 ## [04_xor_xnor_gates](../overview/categories/04_xor_xnor_gates.json)（3件）
 
@@ -129,7 +129,7 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 | [4024](parts/4024/4024.md) · [動作例](parts/4024/verification.md) | 7段2進リップルカウンタ | Normal | 1 |
 | [4026](parts/4026/4026.md) · [動作例](parts/4026/verification.md) | 10進カウンタ（7セグメントデコード出力、表示イネーブル付き） | Normal | 1 |
 | [4029](parts/4029/4029.md) · [動作例](parts/4029/verification.md) | プリセット付きアップ/ダウンカウンタ（2進/BCD切替） | Normal | 1 |
-| [4033](parts/4033/4033.md) · [動作例](parts/4033/verification.md) | 10進カウンタ（7セグメントデコード出力、ゼロ消去付き） | Normal+ | 1 |
+| [4033](parts/4033/4033.md) · [動作例](parts/4033/verification.md) | 10進カウンタ（7セグメントデコード出力、ゼロ消去付き） | Normal | 1 |
 | [4040](parts/4040/4040.md) · [動作例](parts/4040/verification.md) | 12段2進リップルカウンタ | Normal | 1 |
 | [4045](parts/4045/4045.md) · [動作例](parts/4045/verification.md) | 水晶発振回路付き21段カウンタ | Normal | 1 |
 | [4059](parts/4059/4059.md) · [動作例](parts/4059/verification.md) | プログラマブルN分周カウンタ | Normal+ | 1 |
@@ -139,12 +139,12 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 | [4518](parts/4518/4518.md) · [動作例](parts/4518/verification.md) | 2回路BCDアップカウンタ | Normal | 1 |
 | [4520](parts/4520/4520.md) · [動作例](parts/4520/verification.md) | 2回路2進アップカウンタ | Normal | 1 |
 | [4521](parts/4521/4521.md) · [動作例](parts/4521/verification.md) | 発振回路付き24段分周器 | Normal | 1 |
-| [4522](parts/4522/4522.md) · [動作例](parts/4522/verification.md) | プログラマブルBCD N分周カウンタ | Normal+ | 1 |
-| [4553](parts/4553/4553.md) · [動作例](parts/4553/verification.md) | 3桁BCDカウンタ（出力ラッチ、時分割多重出力） | Rare | 1 |
+| [4522](parts/4522/4522.md) · [動作例](parts/4522/verification.md) | プログラマブルBCD N分周カウンタ | Normal | 1 |
+| [4553](parts/4553/4553.md) · [動作例](parts/4553/verification.md) | 3桁BCDカウンタ（出力ラッチ、時分割多重出力） | Abolition(R+) | 1 |
 | [40102](parts/40102/40102.md) · [動作例](parts/40102/verification.md) | 8段プリセット付き同期ダウンカウンタ（2桁BCD） | Normal | 1 |
 | [40103](parts/40103/40103.md) · [動作例](parts/40103/verification.md) | 8段プリセット付き同期ダウンカウンタ（8ビット2進） | Normal | 1 |
 | [40110](parts/40110/40110.md) · [動作例](parts/40110/verification.md) | 10進アップ/ダウンカウンタ（ラッチ・7セグメント表示ドライバ付き） | Normal | 1 |
-| [40160](parts/40160/40160.md) · [動作例](parts/40160/verification.md) | 同期プログラマブル4ビット10進カウンタ（非同期クリア） | Normal+ | 1 |
+| [40160](parts/40160/40160.md) · [動作例](parts/40160/verification.md) | 同期プログラマブル4ビット10進カウンタ（非同期クリア） | Normal | 1 |
 | [40161](parts/40161/40161.md) · [動作例](parts/40161/verification.md) | 同期プログラマブル4ビット2進カウンタ（非同期クリア） | Normal+ | 1 |
 | [40162](parts/40162/40162.md) · [動作例](parts/40162/verification.md) | 同期プログラマブル4ビット10進カウンタ（同期クリア） | Rare | 1 |
 | [40163](parts/40163/40163.md) · [動作例](parts/40163/verification.md) | 同期プログラマブル4ビット2進カウンタ（同期クリア） | Rare | 1 |
@@ -168,7 +168,7 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 | [4517](parts/4517/4517.md) · [動作例](parts/4517/verification.md) | 2回路64段スタティックシフトレジスタ | Normal | 1 |
 | [40100](parts/40100/40100.md) · [動作例](parts/40100/verification.md) | 32段スタティック左右シフトレジスタ | ManiacRare(SSR) | 1 |
 | [40104](parts/40104/40104.md) · [動作例](parts/40104/verification.md) | 4ビット双方向ユニバーサルシフトレジスタ（3状態出力） | Rare | 1 |
-| [40194](parts/40194/40194.md) · [動作例](parts/40194/verification.md) | 4ビット双方向ユニバーサルシフトレジスタ | Normal+ | 1 |
+| [40194](parts/40194/40194.md) · [動作例](parts/40194/verification.md) | 4ビット双方向ユニバーサルシフトレジスタ | Normal | 1 |
 
 ## [10_arithmetic](../overview/categories/10_arithmetic.json)（8件）
 
@@ -213,7 +213,7 @@ PDF が先頭で開く場合は表示した PDF 頁に移動する。データ�
 
 | 型番 | 機能または参考分類 | レア度 | 出典数 |
 |---|---|---|---:|
-| [40117](parts/40117/40117.md) · [動作例](parts/40117/verification.md) | プログラマブル2回路4ビットバスターミネータ | Normal+ | 1 |
+| [40117](parts/40117/40117.md) · [動作例](parts/40117/verification.md) | プログラマブル2回路4ビットバスターミネータ | Normal | 1 |
 
 ## [16_analog_mixed_signal](../overview/categories/16_analog_mixed_signal.json)（6件）
 
