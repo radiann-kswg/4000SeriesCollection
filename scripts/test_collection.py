@@ -76,7 +76,7 @@ class CollectionTest(unittest.TestCase):
                 if "Rarity" in item:
                     self.assertEqual(item["Rarity"], catalog[pn]["Rarity"], pn)
 
-                if "FakeCaution" in item:
+                if item.get("FakeCaution") is not None:
                     self.assertIsInstance(item["FakeCaution"], bool, pn)
                 if "FakeCaution" in catalog[pn]:
                     self.assertIs(item.get("FakeCaution"), catalog[pn]["FakeCaution"], pn)
@@ -91,7 +91,10 @@ class CollectionTest(unittest.TestCase):
             row = dict(item, FakeCaution=value)
             self.assertEqual(check([row]), [])
             self.assertIn(label, dict(outputs([row], self.sources))[path])
+        self.assertEqual(check([dict(item, FakeCaution=None)]), [])
+        self.assertNotIn("贋作", dict(outputs([dict(item, FakeCaution=None)], self.sources))[path])
         self.assertTrue(check([dict(item, FakeCaution="false")]))
+        self.assertTrue(check([dict(item, FakeCaution=0)]))
 
     def test_numeric_part_numbers(self):
         parts = [{"PartNumber": pn} for pn in ("4002", "4511", "4724", "40103", "40257")]

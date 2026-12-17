@@ -80,8 +80,8 @@ def validate(items, records):
                 validate_guide(name, s["ReadingGuide"])
     for item in items:
         pn = item["PartNumber"]
-        if "FakeCaution" in item and not isinstance(item["FakeCaution"], bool):
-            raise ValueError(f"{pn} FakeCaution が真偽値でない")
+        if item.get("FakeCaution") is not None and not isinstance(item["FakeCaution"], bool):
+            raise ValueError(f"{pn} FakeCaution は true、null、false のいずれかを指定")
         if type(item["Verified"]) is not bool:
             raise ValueError(f"{pn} Verified が真偽値でない")
         if item["Verified"] and pn not in index:

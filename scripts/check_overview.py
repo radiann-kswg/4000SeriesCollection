@@ -4,6 +4,7 @@
 - PartNumber は `4002`・`4511`・`40103` の形で、重複が無く、番号の昇順に並んでいる
 - Rarity は空か、決められた 10 区分のどれか
 - isDIP は真偽値または null。外形が未確認ならキーを省略する
+- FakeCaution は三値。true は注意が必要、null は未判定、false は注意不要。省略も未判定
 - Verified が true の要素は Category・Description・Description_JP が埋まっている（Rarity は別の調査で埋める）
 - --crossref に 7400SeriesCollection のマスターを渡すと、互換番号が両側で一致するかを確かめる
 
@@ -48,8 +49,8 @@ def check(items):
         rarity = item.get("Rarity", "")
         if rarity and rarity not in RARITIES:
             errors.append(f"{part}: Rarity {rarity!r} は区分に無い")
-        if "FakeCaution" in item and not isinstance(item["FakeCaution"], bool):
-            errors.append(f"{part}: FakeCaution が真偽値でない")
+        if item.get("FakeCaution") is not None and not isinstance(item["FakeCaution"], bool):
+            errors.append(f"{part}: FakeCaution は true、null、false のいずれかを指定")
         if item.get("isDIP") is not None and type(item["isDIP"]) is not bool:
             errors.append(f"{part}: isDIP は true、null、false のいずれかを指定")
         if item.get("Verified"):
