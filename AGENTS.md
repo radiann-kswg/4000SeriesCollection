@@ -172,3 +172,8 @@ CMOS 4000 シリーズ（4000B・4000UB と、同じ番号体系の 4500 番台�
 - `Verified` が `true` なのに、調査記録に一次資料の参照（実型番・資料番号・URL・参照日）が無い要素を指摘する。
 - レア度の根拠が販売店 1 件だけ、または一次資料でない情報だけなのに「未照合」と書いていないものを指摘する。
 - データシートの本文・図表の転載、PDF 本体、`getstarting/` の中身の追加を指摘する。
+
+## 台帳・根拠の保存先
+
+- 保存ルールの正本は [コレクション台帳と照合根拠の保存ルール](../7400SeriesCollection/docs/ledger-storage.md)。非公開の作業記録・真贋記録・公開用雛形の置き方も同じ正本を参照する。系列固有の項目と照合手順はこのファイルに従う。
+- 単独チェックアウトでは [7400SeriesCollection の共通ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md) を参照する。
