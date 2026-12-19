@@ -121,7 +121,7 @@ CMOS 4000 シリーズ（4000B・4000UB と、同じ番号体系の 4500 番台�
 
 - 対応は両方のマスターに持つ。7400 側の `CompatiblePartNumbers` に `4002`、こちらの `CompatiblePartNumbers` に `74x4002`。片方を変えたら、もう片方も同じ作業で直す。
 - 突き合わせは `python3 scripts/check_overview.py --crossref <7400 側のマスター>` で行う。
-- 7400SeriesCollection はこのリポジトリを `series4000/` にサブモジュールとして持つ（片方向）。このリポジトリは 7400SeriesCollection と 7400SeriesStructures をサブモジュールにしない（入れ子の重複を避ける）。7400 系の構造資料は URL で参照する。
+- 7400SeriesCollection はこのリポジトリを `series4000/` にサブモジュールとして持つ（片方向）。このリポジトリは 7400SeriesCollection と 7400SeriesStructure をサブモジュールにしない（入れ子の重複を避ける）。7400 系の構造資料は URL で参照する。
 - 同じ番号でも機能・端子・定格が違うことがある（例: 4061、4046、40105）。置き換えの可否は実型番の資料で照合し、違いは `CompatibilityNotes` に書く。
 
 ---
