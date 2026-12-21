@@ -1,3 +1,5 @@
+<a href="https://github.com/radiann-kswg/LustrousTechnica_Instrument"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/LustrousTechnica-Instrument-light.svg"><img src="docs/brand/LustrousTechnica-Instrument.svg" alt="LustrousTechnica Instrument" width="64" align="right"></picture></a>
+
 # 4000SeriesCollection
 
 **CMOS 4000 シリーズ（4000B・4000UB、4500 番台、40100 番台）のロジック IC を、型番ひとつから調べられる収集データベース。** 機能、小口での入手のしやすさ（レア度）、メーカー資料の出典、配線の確認先、同じ番号を引き継いだ 74 系品との対応を、数字だけの汎用型番（4011 など）でつなぎます。**[型番一覧を開く](usage/index.md)**
@@ -155,3 +157,5 @@ python scripts/check_datasheet_sources.py --part 4011 --cached --page 1
 ## ライセンス
 
 リポジトリ本体は [MIT License](LICENSE)。`SOUL.md`（会話用のロールプレイプロンプト）は対象外で、条件は [ROLEPLAY-LICENSE.md](ROLEPLAY-LICENSE.md) にあります。
+
+ラストラステクニカ・インストゥルメントのロゴ（[`docs/brand/`](docs/brand/README.md)）はこのリポジトリの MIT License の対象に含まず、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。
