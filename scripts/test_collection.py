@@ -13,6 +13,20 @@ from sync_collection import ROOT, STATUS, load, outputs, sync, validate
 
 
 class CollectionTest(unittest.TestCase):
+    def test_rarity_enum_matches_catalog_and_purchase_groups(self):
+        grouped = [grade for group in PLAN_RARITIES.values() for grade in group]
+        schema = json.loads((ROOT / "schemas/rarity.enum.json").read_text(encoding="utf-8"))
+        self.assertCountEqual(schema["enum"], grouped)
+        self.assertEqual(len(set(schema["enum"])), 10)
+        names = schema["x-enumNames"]
+        self.assertEqual(len(names), len(set(names)))
+        self.assertEqual(len(names), len(schema["enum"]))
+        self.assertTrue(all(name.isidentifier() for name in names))
+        self.assertNotIn("Rare+", schema["enum"])
+        self.assertIn("Abolition(R+)", schema["enum"])
+        catalog = self.items
+        self.assertTrue(all(r["Rarity"] in schema["enum"] for r in catalog))
+
     def setUp(self):
         self.items, self.sources = load()
 
