@@ -1,6 +1,6 @@
 # レアリティ査定手順
 
-7400・4000・VariousDIP 共通。日本の個人が少数を入手できるかを、照合した時点で評価する。最初に各系列の AGENTS.md と[保存ルール](ledger-storage.md)を読む。
+7400・4000・VariousDIP 共通。日本の個人が少数を入手できるかを、照合した時点で評価する。最初に各系列の AGENTS.md と[保存ルール](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md)を読む。
 
 ## 1　判定の単位を選ぶ
 
@@ -16,6 +16,8 @@
 4. 販売店の「廃止品」「現品限り」は掲載品の証拠として記録する。メーカーの現行表示と併存し得る。欠品・非掲載・古い PDF だけでは廃止を確定できない。一次資料なし、販売店一件のみ、資料の矛盾は未照合点を明記する。
 5. メーカー名、完全型番、外形、資料番号・版・ページ、URL、参照日（JST）、販売条件、判定理由を記録する。古いデータブックは印刷ページと PDF ページを併記し、画像を目視する。読み取り信頼度 85% 未満は本人確認まで保留する。
 
+販売ページでは、代替品一覧や類似品の数量が本文の先頭に出ることがある。在庫欄・価格欄がどの注文型番に属するかを確認する。出荷メーカーが変わり得る商品と、メーカー指定の単品を分ける。検索結果の抜粋に依存する場合はその旨を残し、購入直前に販売元で再確認する。
+
 ## 3　初回分類と再査定
 
 [10区分の列挙定義](../schemas/rarity.enum.json)を使う。列の順番を数値の点数として計算しない。
@@ -28,7 +30,7 @@
 | SuperRare / Maniac(SR+) | 極めてまれな流通品／一般流通を外れた収集家向けの品 |
 | ManiacRare(SSR) | 現行メーカーや通常流通を確認できず、専門調達の情報に限られる品 |
 | VeryNerd(UR) | 小口で極めて入手しにくい品 |
-| LegendaryNerd(LU) | [74x508 の調査](../work-in-progress/2026-12-13_legendary_nerd.md)と同等以上に入手が難しい品 |
+| LegendaryNerd(LU) | [74x508 の調査](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/work-in-progress/2026-12-13_legendary_nerd.md)と同等以上に入手が難しい品 |
 
 LU はメーカー資料で品種を確認した上で、同番号の他系列・外形を含めても小口販売や具体的な調達数量が見つからない場合に限る。見積時の数量も反証候補。互換品・別番号やテスターの対応表を販売実績に含めない。単独メーカーの希少性だけで LU にしない。
 
@@ -40,14 +42,14 @@ LU はメーカー資料で品種を確認した上で、同番号の他系列�
 | Rare 系 | Rare | Abolition(R+) |
 | SuperRare 系 | SuperRare | Maniac(SR+) |
 
-- 十分な小口在庫による例外は SR / SR+ のみ。別日または独立した店で実在庫と購入条件を再確認し、根拠を提示する。[前回の24個案](../work-in-progress/2026-12-16_rarity-lifecycle.md)は未採用。
+- 十分な小口在庫による例外は SR / SR+ のみ。別日または独立した店で実在庫と購入条件を再確認し、根拠を提示する。[前回の24個案](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/work-in-progress/2026-12-16_rarity-lifecycle.md)は未採用。
 - この再査定では Commons と SSR・UR・LU を固定し、矛盾は例外として記録する。固定区分を実型番に付けるには小口入手性を別に確認する。上位分類はメーカーによる廃止の証明にはならない。
 - 不明、混在、最終購入期間中は既存の汎用評価を維持する。新しい実型番評価は保留理由を残す。メーカー未特定、型番未確認、機能不明も保留。未調査分と区別する。
 
 ## 4　記録と検証
 
-- [入手履歴 v2](ledger-storage.md)の根拠は各系列の非公開 `getstarting/rarity-evidence/` に置く。日付・判定・根拠リンクを照合し、更新前に差分数、更新後に再実行で差分なし、旧項目・個数・三値判定・注文・購入予定が不変であることを確認する。
+- [入手履歴 v2](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/ledger-storage.md)の根拠は各系列の非公開 `getstarting/rarity-evidence/` に置く。日付・判定・根拠リンクを照合し、更新前に差分数、更新後に再実行で差分なし、旧項目・個数・三値判定・注文・購入予定が不変であることを確認する。
 - 公開番号を変える場合は対象・変更前後の件数・理由・保留を先に提示し、承認範囲だけマスター、分類、型番ページと目次に同期する。系列別の検査と `git diff --check` を実施する。私物情報や照合表は公開しない。
 - 購入計画の追加・移管、監視条件、サブモジュール、公開作業は独立した依頼として扱う。購入計画の分類には汎用評価を使う。
 
-[2026-12-16 の調査指示](../work-in-progress/2026-12-16_rarity-lifecycle-research-prompt.md)の例は当時の記録。保存形式と保存先は現在の共通ルールを優先する。
+[2026-12-16 の調査指示](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/work-in-progress/2026-12-16_rarity-lifecycle-research-prompt.md)の例は当時の記録。保存形式と保存先は現在の共通ルールを優先する。
