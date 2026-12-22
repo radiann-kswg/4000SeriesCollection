@@ -2,11 +2,35 @@
   {
     "PartNumber": "4011",
     "isDIP": true,
-    "GetStartingECS_JP": ["（購入先）"],
-    "Comments": ["（入手メモ。個数は「実型番 ×N」の形で書く）"],
-    "GottenItemsMN_B": ["CD4011BE"],
+    "GetStartingECS_JP": [
+      "（購入先）"
+    ],
+    "Comments": [
+      "（入手メモ。個数は「実型番 ×N」の形で書く）"
+    ],
+    "GottenItemsMN_B": [
+      "CD4011BE"
+    ],
     "GottenItemsMN_UB": [],
     "GottenItemsMN_Other": [],
-    "GottenItemsMaker": {"CD4011BE": ["TI"]}
+    "GottenItemsMaker": {
+      "CD4011BE": [
+        "TI"
+      ]
+    },
+    "GottenItemsCheck": {
+      "CD4011BE": {
+        "ItemState": "owner",
+        "FakeCaution": null,
+        "isConfirmated": null,
+        "SubRarity": {
+          "TI": null
+        }
+      }
+    },
+    "FakeCaution": null,
+    "isConfirmated": null,
+    "LedgerVersion": 2,
+    "Rarity": "Commons"
   }
 ]
